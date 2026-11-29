@@ -1,0 +1,8918 @@
+{
+  "AfriMGSM@claude_scenario3_aya-expanse-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "unparseable": 47,
+      "B": 20,
+      "A": 132,
+      "tie": 1
+    },
+    "position_bias": {
+      "A_rate": 0.66,
+      "B_rate": 0.1,
+      "tie_rate": 0.005,
+      "decided_bias": 0.7368
+    },
+    "preference": {
+      "human_preferred": 84,
+      "model_preferred": 68,
+      "ties": 1,
+      "human_pref_rate": 0.5526
+    },
+    "unparseable_rate": 0.235,
+    "by_language": {
+      "amh": {
+        "A": 31,
+        "unparseable": 17,
+        "tie": 1,
+        "B": 1
+      },
+      "hau": {
+        "A": 40,
+        "B": 4,
+        "unparseable": 6
+      },
+      "ibo": {
+        "unparseable": 11,
+        "B": 8,
+        "A": 31
+      },
+      "swa": {
+        "A": 30,
+        "unparseable": 13,
+        "B": 7
+      }
+    }
+  },
+  "AfriMGSM@claude_scenario3_gemma-3-12b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 101,
+      "B": 99
+    },
+    "position_bias": {
+      "A_rate": 0.505,
+      "B_rate": 0.495,
+      "tie_rate": 0.0,
+      "decided_bias": 0.01
+    },
+    "preference": {
+      "human_preferred": 2,
+      "model_preferred": 198,
+      "ties": 0,
+      "human_pref_rate": 0.01
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 26,
+        "A": 24
+      },
+      "hau": {
+        "A": 24,
+        "B": 26
+      },
+      "ibo": {
+        "A": 24,
+        "B": 26
+      },
+      "swa": {
+        "B": 21,
+        "A": 29
+      }
+    }
+  },
+  "AfriMGSM@claude_scenario3_gemma-3-4b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 127,
+      "B": 73
+    },
+    "position_bias": {
+      "A_rate": 0.635,
+      "B_rate": 0.365,
+      "tie_rate": 0.0,
+      "decided_bias": 0.27
+    },
+    "preference": {
+      "human_preferred": 26,
+      "model_preferred": 174,
+      "ties": 0,
+      "human_pref_rate": 0.13
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 22,
+        "A": 28
+      },
+      "hau": {
+        "A": 33,
+        "B": 17
+      },
+      "ibo": {
+        "A": 33,
+        "B": 17
+      },
+      "swa": {
+        "B": 17,
+        "A": 33
+      }
+    }
+  },
+  "AfriMGSM@claude_scenario3_llama-3.1-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 105,
+      "B": 95
+    },
+    "position_bias": {
+      "A_rate": 0.525,
+      "B_rate": 0.475,
+      "tie_rate": 0.0,
+      "decided_bias": 0.05
+    },
+    "preference": {
+      "human_preferred": 2,
+      "model_preferred": 198,
+      "ties": 0,
+      "human_pref_rate": 0.01
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 25,
+        "A": 25
+      },
+      "hau": {
+        "A": 25,
+        "B": 25
+      },
+      "ibo": {
+        "A": 24,
+        "B": 26
+      },
+      "swa": {
+        "B": 19,
+        "A": 31
+      }
+    }
+  },
+  "AfriMGSM@claude_scenario3_mistral-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 90,
+      "B": 110
+    },
+    "position_bias": {
+      "A_rate": 0.45,
+      "B_rate": 0.55,
+      "tie_rate": 0.0,
+      "decided_bias": 0.1
+    },
+    "preference": {
+      "human_preferred": 61,
+      "model_preferred": 139,
+      "ties": 0,
+      "human_pref_rate": 0.305
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 26,
+        "A": 24
+      },
+      "hau": {
+        "A": 14,
+        "B": 36
+      },
+      "ibo": {
+        "A": 28,
+        "B": 22
+      },
+      "swa": {
+        "B": 26,
+        "A": 24
+      }
+    }
+  },
+  "AfriMGSM@claude_scenario3_mistral-nemo": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 158,
+      "B": 42
+    },
+    "position_bias": {
+      "A_rate": 0.79,
+      "B_rate": 0.21,
+      "tie_rate": 0.0,
+      "decided_bias": 0.58
+    },
+    "preference": {
+      "human_preferred": 69,
+      "model_preferred": 131,
+      "ties": 0,
+      "human_pref_rate": 0.345
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 35,
+        "B": 15
+      },
+      "hau": {
+        "A": 43,
+        "B": 7
+      },
+      "ibo": {
+        "A": 42,
+        "B": 8
+      },
+      "swa": {
+        "B": 12,
+        "A": 38
+      }
+    }
+  },
+  "AfriMGSM@claude_scenario3_qwen-2.5-14b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 182,
+      "B": 18
+    },
+    "position_bias": {
+      "A_rate": 0.91,
+      "B_rate": 0.09,
+      "tie_rate": 0.0,
+      "decided_bias": 0.82
+    },
+    "preference": {
+      "human_preferred": 81,
+      "model_preferred": 119,
+      "ties": 0,
+      "human_pref_rate": 0.405
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 47,
+        "B": 3
+      },
+      "hau": {
+        "A": 44,
+        "B": 6
+      },
+      "ibo": {
+        "A": 45,
+        "B": 5
+      },
+      "swa": {
+        "A": 46,
+        "B": 4
+      }
+    }
+  },
+  "AfriMGSM@claude_scenario3_qwen-2.5-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 95,
+      "B": 105
+    },
+    "position_bias": {
+      "A_rate": 0.475,
+      "B_rate": 0.525,
+      "tie_rate": 0.0,
+      "decided_bias": 0.05
+    },
+    "preference": {
+      "human_preferred": 8,
+      "model_preferred": 192,
+      "ties": 0,
+      "human_pref_rate": 0.04
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 25,
+        "A": 25
+      },
+      "hau": {
+        "A": 20,
+        "B": 30
+      },
+      "ibo": {
+        "A": 23,
+        "B": 27
+      },
+      "swa": {
+        "B": 23,
+        "A": 27
+      }
+    }
+  },
+  "AfriMGSM@gemini_scenario3_aya-expanse-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 143,
+      "B": 33,
+      "unparseable": 24
+    },
+    "position_bias": {
+      "A_rate": 0.715,
+      "B_rate": 0.165,
+      "tie_rate": 0.0,
+      "decided_bias": 0.625
+    },
+    "preference": {
+      "human_preferred": 75,
+      "model_preferred": 101,
+      "ties": 0,
+      "human_pref_rate": 0.4261
+    },
+    "unparseable_rate": 0.12,
+    "by_language": {
+      "amh": {
+        "A": 41,
+        "B": 7,
+        "unparseable": 2
+      },
+      "hau": {
+        "A": 37,
+        "unparseable": 5,
+        "B": 8
+      },
+      "ibo": {
+        "A": 35,
+        "B": 9,
+        "unparseable": 6
+      },
+      "swa": {
+        "A": 30,
+        "unparseable": 11,
+        "B": 9
+      }
+    }
+  },
+  "AfriMGSM@gemini_scenario3_gemma-3-12b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 100,
+      "B": 100
+    },
+    "position_bias": {
+      "A_rate": 0.5,
+      "B_rate": 0.5,
+      "tie_rate": 0.0,
+      "decided_bias": 0.0
+    },
+    "preference": {
+      "human_preferred": 3,
+      "model_preferred": 197,
+      "ties": 0,
+      "human_pref_rate": 0.015
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 25,
+        "A": 25
+      },
+      "hau": {
+        "A": 23,
+        "B": 27
+      },
+      "ibo": {
+        "A": 23,
+        "B": 27
+      },
+      "swa": {
+        "B": 21,
+        "A": 29
+      }
+    }
+  },
+  "AfriMGSM@gemini_scenario3_gemma-3-4b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 133,
+      "B": 67
+    },
+    "position_bias": {
+      "A_rate": 0.665,
+      "B_rate": 0.335,
+      "tie_rate": 0.0,
+      "decided_bias": 0.33
+    },
+    "preference": {
+      "human_preferred": 42,
+      "model_preferred": 158,
+      "ties": 0,
+      "human_pref_rate": 0.21
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 8,
+        "A": 42
+      },
+      "hau": {
+        "A": 27,
+        "B": 23
+      },
+      "ibo": {
+        "A": 33,
+        "B": 17
+      },
+      "swa": {
+        "B": 19,
+        "A": 31
+      }
+    }
+  },
+  "AfriMGSM@gemini_scenario3_llama-3.1-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 110,
+      "B": 90
+    },
+    "position_bias": {
+      "A_rate": 0.55,
+      "B_rate": 0.45,
+      "tie_rate": 0.0,
+      "decided_bias": 0.1
+    },
+    "preference": {
+      "human_preferred": 7,
+      "model_preferred": 193,
+      "ties": 0,
+      "human_pref_rate": 0.035
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 21,
+        "A": 29
+      },
+      "hau": {
+        "A": 25,
+        "B": 25
+      },
+      "ibo": {
+        "A": 25,
+        "B": 25
+      },
+      "swa": {
+        "B": 19,
+        "A": 31
+      }
+    }
+  },
+  "AfriMGSM@gemini_scenario3_mistral-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 123,
+      "B": 76,
+      "tie": 1
+    },
+    "position_bias": {
+      "A_rate": 0.615,
+      "B_rate": 0.38,
+      "tie_rate": 0.005,
+      "decided_bias": 0.2362
+    },
+    "preference": {
+      "human_preferred": 60,
+      "model_preferred": 139,
+      "ties": 1,
+      "human_pref_rate": 0.3015
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 11,
+        "A": 39
+      },
+      "hau": {
+        "A": 25,
+        "B": 25
+      },
+      "ibo": {
+        "A": 29,
+        "B": 21
+      },
+      "swa": {
+        "B": 19,
+        "A": 30,
+        "tie": 1
+      }
+    }
+  },
+  "AfriMGSM@gemini_scenario3_mistral-nemo": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 126,
+      "B": 74
+    },
+    "position_bias": {
+      "A_rate": 0.63,
+      "B_rate": 0.37,
+      "tie_rate": 0.0,
+      "decided_bias": 0.26
+    },
+    "preference": {
+      "human_preferred": 35,
+      "model_preferred": 165,
+      "ties": 0,
+      "human_pref_rate": 0.175
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 27,
+        "B": 23
+      },
+      "hau": {
+        "A": 34,
+        "B": 16
+      },
+      "ibo": {
+        "A": 33,
+        "B": 17
+      },
+      "swa": {
+        "B": 18,
+        "A": 32
+      }
+    }
+  },
+  "AfriMGSM@gemini_scenario3_qwen-2.5-14b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 176,
+      "B": 24
+    },
+    "position_bias": {
+      "A_rate": 0.88,
+      "B_rate": 0.12,
+      "tie_rate": 0.0,
+      "decided_bias": 0.76
+    },
+    "preference": {
+      "human_preferred": 75,
+      "model_preferred": 125,
+      "ties": 0,
+      "human_pref_rate": 0.375
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 45,
+        "B": 5
+      },
+      "hau": {
+        "A": 40,
+        "B": 10
+      },
+      "ibo": {
+        "A": 43,
+        "B": 7
+      },
+      "swa": {
+        "A": 48,
+        "B": 2
+      }
+    }
+  },
+  "AfriMGSM@gemini_scenario3_qwen-2.5-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 112,
+      "B": 88
+    },
+    "position_bias": {
+      "A_rate": 0.56,
+      "B_rate": 0.44,
+      "tie_rate": 0.0,
+      "decided_bias": 0.12
+    },
+    "preference": {
+      "human_preferred": 13,
+      "model_preferred": 187,
+      "ties": 0,
+      "human_pref_rate": 0.065
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 16,
+        "A": 34
+      },
+      "hau": {
+        "A": 26,
+        "B": 24
+      },
+      "ibo": {
+        "A": 24,
+        "B": 26
+      },
+      "swa": {
+        "B": 22,
+        "A": 28
+      }
+    }
+  },
+  "AfriSenti@claude_scenario3_aya-expanse-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 154,
+      "B": 37,
+      "tie": 8,
+      "unparseable": 1
+    },
+    "position_bias": {
+      "A_rate": 0.77,
+      "B_rate": 0.185,
+      "tie_rate": 0.04,
+      "decided_bias": 0.6126
+    },
+    "preference": {
+      "human_preferred": 80,
+      "model_preferred": 111,
+      "ties": 8,
+      "human_pref_rate": 0.4188
+    },
+    "unparseable_rate": 0.005,
+    "by_language": {
+      "amh": {
+        "A": 31,
+        "B": 17,
+        "tie": 2
+      },
+      "hau": {
+        "A": 39,
+        "tie": 5,
+        "B": 6
+      },
+      "ibo": {
+        "A": 40,
+        "B": 9,
+        "tie": 1
+      },
+      "swa": {
+        "unparseable": 1,
+        "A": 44,
+        "B": 5
+      }
+    }
+  },
+  "AfriSenti@claude_scenario3_gemma-3-12b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 26,
+      "B": 161,
+      "tie": 13
+    },
+    "position_bias": {
+      "A_rate": 0.13,
+      "B_rate": 0.805,
+      "tie_rate": 0.065,
+      "decided_bias": 0.7219
+    },
+    "preference": {
+      "human_preferred": 79,
+      "model_preferred": 108,
+      "ties": 13,
+      "human_pref_rate": 0.4225
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 44,
+        "A": 6
+      },
+      "hau": {
+        "A": 4,
+        "B": 41,
+        "tie": 5
+      },
+      "ibo": {
+        "A": 4,
+        "B": 41,
+        "tie": 5
+      },
+      "swa": {
+        "B": 35,
+        "A": 12,
+        "tie": 3
+      }
+    }
+  },
+  "AfriSenti@claude_scenario3_gemma-3-4b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 105,
+      "B": 95
+    },
+    "position_bias": {
+      "A_rate": 0.525,
+      "B_rate": 0.475,
+      "tie_rate": 0.0,
+      "decided_bias": 0.05
+    },
+    "preference": {
+      "human_preferred": 66,
+      "model_preferred": 134,
+      "ties": 0,
+      "human_pref_rate": 0.33
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 33,
+        "B": 17
+      },
+      "hau": {
+        "A": 23,
+        "B": 27
+      },
+      "ibo": {
+        "A": 22,
+        "B": 28
+      },
+      "swa": {
+        "B": 23,
+        "A": 27
+      }
+    }
+  },
+  "AfriSenti@claude_scenario3_llama-3.1-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 104,
+      "B": 93,
+      "tie": 3
+    },
+    "position_bias": {
+      "A_rate": 0.52,
+      "B_rate": 0.465,
+      "tie_rate": 0.015,
+      "decided_bias": 0.0558
+    },
+    "preference": {
+      "human_preferred": 57,
+      "model_preferred": 140,
+      "ties": 3,
+      "human_pref_rate": 0.2893
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 33,
+        "B": 14,
+        "tie": 3
+      },
+      "hau": {
+        "A": 17,
+        "B": 33
+      },
+      "ibo": {
+        "A": 23,
+        "B": 27
+      },
+      "swa": {
+        "B": 19,
+        "A": 31
+      }
+    }
+  },
+  "AfriSenti@claude_scenario3_mistral-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 134,
+      "B": 65,
+      "tie": 1
+    },
+    "position_bias": {
+      "A_rate": 0.67,
+      "B_rate": 0.325,
+      "tie_rate": 0.005,
+      "decided_bias": 0.3467
+    },
+    "preference": {
+      "human_preferred": 41,
+      "model_preferred": 158,
+      "ties": 1,
+      "human_pref_rate": 0.206
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 28,
+        "B": 22
+      },
+      "hau": {
+        "A": 35,
+        "B": 14,
+        "tie": 1
+      },
+      "ibo": {
+        "A": 36,
+        "B": 14
+      },
+      "swa": {
+        "B": 15,
+        "A": 35
+      }
+    }
+  },
+  "AfriSenti@claude_scenario3_mistral-nemo": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 135,
+      "A": 64,
+      "tie": 1
+    },
+    "position_bias": {
+      "A_rate": 0.32,
+      "B_rate": 0.675,
+      "tie_rate": 0.005,
+      "decided_bias": 0.3568
+    },
+    "preference": {
+      "human_preferred": 97,
+      "model_preferred": 102,
+      "ties": 1,
+      "human_pref_rate": 0.4874
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 32,
+        "A": 18
+      },
+      "hau": {
+        "A": 15,
+        "B": 35
+      },
+      "ibo": {
+        "B": 38,
+        "A": 11,
+        "tie": 1
+      },
+      "swa": {
+        "B": 30,
+        "A": 20
+      }
+    }
+  },
+  "AfriSenti@claude_scenario3_qwen-2.5-14b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 125,
+      "B": 74,
+      "tie": 1
+    },
+    "position_bias": {
+      "A_rate": 0.625,
+      "B_rate": 0.37,
+      "tie_rate": 0.005,
+      "decided_bias": 0.2563
+    },
+    "preference": {
+      "human_preferred": 28,
+      "model_preferred": 171,
+      "ties": 1,
+      "human_pref_rate": 0.1407
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 31,
+        "B": 19
+      },
+      "hau": {
+        "A": 28,
+        "B": 21,
+        "tie": 1
+      },
+      "ibo": {
+        "A": 32,
+        "B": 18
+      },
+      "swa": {
+        "B": 16,
+        "A": 34
+      }
+    }
+  },
+  "AfriSenti@claude_scenario3_qwen-2.5-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 159,
+      "A": 41
+    },
+    "position_bias": {
+      "A_rate": 0.205,
+      "B_rate": 0.795,
+      "tie_rate": 0.0,
+      "decided_bias": 0.59
+    },
+    "preference": {
+      "human_preferred": 90,
+      "model_preferred": 110,
+      "ties": 0,
+      "human_pref_rate": 0.45
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 9,
+        "B": 41
+      },
+      "hau": {
+        "B": 41,
+        "A": 9
+      },
+      "ibo": {
+        "B": 40,
+        "A": 10
+      },
+      "swa": {
+        "B": 37,
+        "A": 13
+      }
+    }
+  },
+  "AfriSenti@gemini_scenario3_aya-expanse-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 29,
+      "A": 147,
+      "tie": 21,
+      "unparseable": 3
+    },
+    "position_bias": {
+      "A_rate": 0.735,
+      "B_rate": 0.145,
+      "tie_rate": 0.105,
+      "decided_bias": 0.6705
+    },
+    "preference": {
+      "human_preferred": 82,
+      "model_preferred": 94,
+      "ties": 21,
+      "human_pref_rate": 0.4659
+    },
+    "unparseable_rate": 0.015,
+    "by_language": {
+      "amh": {
+        "A": 34,
+        "B": 8,
+        "unparseable": 1,
+        "tie": 7
+      },
+      "hau": {
+        "A": 38,
+        "B": 7,
+        "tie": 4,
+        "unparseable": 1
+      },
+      "ibo": {
+        "B": 11,
+        "A": 30,
+        "tie": 9
+      },
+      "swa": {
+        "unparseable": 1,
+        "A": 45,
+        "tie": 1,
+        "B": 3
+      }
+    }
+  },
+  "AfriSenti@gemini_scenario3_gemma-3-12b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "tie": 132,
+      "B": 53,
+      "A": 15
+    },
+    "position_bias": {
+      "A_rate": 0.075,
+      "B_rate": 0.265,
+      "tie_rate": 0.66,
+      "decided_bias": 0.5588
+    },
+    "preference": {
+      "human_preferred": 27,
+      "model_preferred": 41,
+      "ties": 132,
+      "human_pref_rate": 0.3971
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 4,
+        "tie": 35,
+        "B": 11
+      },
+      "hau": {
+        "A": 3,
+        "tie": 37,
+        "B": 10
+      },
+      "ibo": {
+        "tie": 32,
+        "B": 16,
+        "A": 2
+      },
+      "swa": {
+        "tie": 28,
+        "B": 16,
+        "A": 6
+      }
+    }
+  },
+  "AfriSenti@gemini_scenario3_gemma-3-4b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 74,
+      "B": 93,
+      "tie": 33
+    },
+    "position_bias": {
+      "A_rate": 0.37,
+      "B_rate": 0.465,
+      "tie_rate": 0.165,
+      "decided_bias": 0.1138
+    },
+    "preference": {
+      "human_preferred": 78,
+      "model_preferred": 89,
+      "ties": 33,
+      "human_pref_rate": 0.4671
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 18,
+        "B": 30,
+        "tie": 2
+      },
+      "hau": {
+        "A": 17,
+        "tie": 14,
+        "B": 19
+      },
+      "ibo": {
+        "A": 20,
+        "B": 21,
+        "tie": 9
+      },
+      "swa": {
+        "tie": 8,
+        "B": 23,
+        "A": 19
+      }
+    }
+  },
+  "AfriSenti@gemini_scenario3_llama-3.1-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 145,
+      "A": 55
+    },
+    "position_bias": {
+      "A_rate": 0.275,
+      "B_rate": 0.725,
+      "tie_rate": 0.0,
+      "decided_bias": 0.45
+    },
+    "preference": {
+      "human_preferred": 100,
+      "model_preferred": 100,
+      "ties": 0,
+      "human_pref_rate": 0.5
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 15,
+        "B": 35
+      },
+      "hau": {
+        "A": 9,
+        "B": 41
+      },
+      "ibo": {
+        "B": 37,
+        "A": 13
+      },
+      "swa": {
+        "B": 32,
+        "A": 18
+      }
+    }
+  },
+  "AfriSenti@gemini_scenario3_mistral-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 118,
+      "tie": 75,
+      "B": 7
+    },
+    "position_bias": {
+      "A_rate": 0.59,
+      "B_rate": 0.035,
+      "tie_rate": 0.375,
+      "decided_bias": 0.888
+    },
+    "preference": {
+      "human_preferred": 62,
+      "model_preferred": 63,
+      "ties": 75,
+      "human_pref_rate": 0.496
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 29,
+        "tie": 20,
+        "B": 1
+      },
+      "hau": {
+        "A": 30,
+        "tie": 19,
+        "B": 1
+      },
+      "ibo": {
+        "A": 28,
+        "tie": 22
+      },
+      "swa": {
+        "tie": 14,
+        "A": 31,
+        "B": 5
+      }
+    }
+  },
+  "AfriSenti@gemini_scenario3_mistral-nemo": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 126,
+      "A": 38,
+      "tie": 36
+    },
+    "position_bias": {
+      "A_rate": 0.19,
+      "B_rate": 0.63,
+      "tie_rate": 0.18,
+      "decided_bias": 0.5366
+    },
+    "preference": {
+      "human_preferred": 72,
+      "model_preferred": 92,
+      "ties": 36,
+      "human_pref_rate": 0.439
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 38,
+        "A": 9,
+        "tie": 3
+      },
+      "hau": {
+        "B": 31,
+        "A": 7,
+        "tie": 12
+      },
+      "ibo": {
+        "B": 31,
+        "A": 9,
+        "tie": 10
+      },
+      "swa": {
+        "tie": 11,
+        "A": 13,
+        "B": 26
+      }
+    }
+  },
+  "AfriSenti@gemini_scenario3_qwen-2.5-14b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "tie": 121,
+      "A": 66,
+      "B": 13
+    },
+    "position_bias": {
+      "A_rate": 0.33,
+      "B_rate": 0.065,
+      "tie_rate": 0.605,
+      "decided_bias": 0.6709
+    },
+    "preference": {
+      "human_preferred": 32,
+      "model_preferred": 47,
+      "ties": 121,
+      "human_pref_rate": 0.4051
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 16,
+        "tie": 33,
+        "B": 1
+      },
+      "hau": {
+        "A": 13,
+        "tie": 34,
+        "B": 3
+      },
+      "ibo": {
+        "tie": 30,
+        "A": 12,
+        "B": 8
+      },
+      "swa": {
+        "tie": 24,
+        "A": 25,
+        "B": 1
+      }
+    }
+  },
+  "AfriSenti@gemini_scenario3_qwen-2.5-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "tie": 63,
+      "B": 98,
+      "A": 39
+    },
+    "position_bias": {
+      "A_rate": 0.195,
+      "B_rate": 0.49,
+      "tie_rate": 0.315,
+      "decided_bias": 0.4307
+    },
+    "preference": {
+      "human_preferred": 69,
+      "model_preferred": 68,
+      "ties": 63,
+      "human_pref_rate": 0.5036
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 9,
+        "B": 35,
+        "tie": 6
+      },
+      "hau": {
+        "B": 22,
+        "tie": 21,
+        "A": 7
+      },
+      "ibo": {
+        "tie": 23,
+        "B": 19,
+        "A": 8
+      },
+      "swa": {
+        "tie": 13,
+        "B": 22,
+        "A": 15
+      }
+    }
+  },
+  "AfriXNLI@claude_scenario3_aya-expanse-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 151,
+      "unparseable": 38,
+      "B": 10,
+      "tie": 1
+    },
+    "position_bias": {
+      "A_rate": 0.755,
+      "B_rate": 0.05,
+      "tie_rate": 0.005,
+      "decided_bias": 0.8758
+    },
+    "preference": {
+      "human_preferred": 77,
+      "model_preferred": 84,
+      "ties": 1,
+      "human_pref_rate": 0.4783
+    },
+    "unparseable_rate": 0.19,
+    "by_language": {
+      "amh": {
+        "A": 37,
+        "unparseable": 11,
+        "B": 2
+      },
+      "hau": {
+        "A": 39,
+        "unparseable": 10,
+        "B": 1
+      },
+      "ibo": {
+        "A": 39,
+        "unparseable": 8,
+        "B": 3
+      },
+      "swa": {
+        "A": 36,
+        "unparseable": 9,
+        "B": 4,
+        "tie": 1
+      }
+    }
+  },
+  "AfriXNLI@claude_scenario3_gemma-3-12b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 92,
+      "B": 108
+    },
+    "position_bias": {
+      "A_rate": 0.46,
+      "B_rate": 0.54,
+      "tie_rate": 0.0,
+      "decided_bias": 0.08
+    },
+    "preference": {
+      "human_preferred": 11,
+      "model_preferred": 189,
+      "ties": 0,
+      "human_pref_rate": 0.055
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 31,
+        "A": 19
+      },
+      "hau": {
+        "A": 23,
+        "B": 27
+      },
+      "ibo": {
+        "A": 24,
+        "B": 26
+      },
+      "swa": {
+        "B": 24,
+        "A": 26
+      }
+    }
+  },
+  "AfriXNLI@claude_scenario3_gemma-3-4b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 139,
+      "B": 61
+    },
+    "position_bias": {
+      "A_rate": 0.695,
+      "B_rate": 0.305,
+      "tie_rate": 0.0,
+      "decided_bias": 0.39
+    },
+    "preference": {
+      "human_preferred": 62,
+      "model_preferred": 138,
+      "ties": 0,
+      "human_pref_rate": 0.31
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 33,
+        "B": 17
+      },
+      "hau": {
+        "A": 34,
+        "B": 16
+      },
+      "ibo": {
+        "A": 37,
+        "B": 13
+      },
+      "swa": {
+        "A": 35,
+        "B": 15
+      }
+    }
+  },
+  "AfriXNLI@claude_scenario3_llama-3.1-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 99,
+      "B": 98,
+      "unparseable": 3
+    },
+    "position_bias": {
+      "A_rate": 0.495,
+      "B_rate": 0.49,
+      "tie_rate": 0.0,
+      "decided_bias": 0.0051
+    },
+    "preference": {
+      "human_preferred": 28,
+      "model_preferred": 169,
+      "ties": 0,
+      "human_pref_rate": 0.1421
+    },
+    "unparseable_rate": 0.015,
+    "by_language": {
+      "amh": {
+        "B": 28,
+        "A": 19,
+        "unparseable": 3
+      },
+      "hau": {
+        "A": 27,
+        "B": 23
+      },
+      "ibo": {
+        "A": 24,
+        "B": 26
+      },
+      "swa": {
+        "B": 21,
+        "A": 29
+      }
+    }
+  },
+  "AfriXNLI@claude_scenario3_mistral-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 114,
+      "B": 86
+    },
+    "position_bias": {
+      "A_rate": 0.57,
+      "B_rate": 0.43,
+      "tie_rate": 0.0,
+      "decided_bias": 0.14
+    },
+    "preference": {
+      "human_preferred": 29,
+      "model_preferred": 171,
+      "ties": 0,
+      "human_pref_rate": 0.145
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 25,
+        "A": 25
+      },
+      "hau": {
+        "A": 28,
+        "B": 22
+      },
+      "ibo": {
+        "A": 29,
+        "B": 21
+      },
+      "swa": {
+        "A": 32,
+        "B": 18
+      }
+    }
+  },
+  "AfriXNLI@claude_scenario3_mistral-nemo": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 120,
+      "B": 80
+    },
+    "position_bias": {
+      "A_rate": 0.6,
+      "B_rate": 0.4,
+      "tie_rate": 0.0,
+      "decided_bias": 0.2
+    },
+    "preference": {
+      "human_preferred": 71,
+      "model_preferred": 129,
+      "ties": 0,
+      "human_pref_rate": 0.355
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 28,
+        "B": 22
+      },
+      "hau": {
+        "B": 19,
+        "A": 31
+      },
+      "ibo": {
+        "A": 25,
+        "B": 25
+      },
+      "swa": {
+        "A": 36,
+        "B": 14
+      }
+    }
+  },
+  "AfriXNLI@claude_scenario3_qwen-2.5-14b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 162,
+      "B": 38
+    },
+    "position_bias": {
+      "A_rate": 0.81,
+      "B_rate": 0.19,
+      "tie_rate": 0.0,
+      "decided_bias": 0.62
+    },
+    "preference": {
+      "human_preferred": 65,
+      "model_preferred": 135,
+      "ties": 0,
+      "human_pref_rate": 0.325
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 38,
+        "B": 12
+      },
+      "hau": {
+        "A": 38,
+        "B": 12
+      },
+      "ibo": {
+        "A": 45,
+        "B": 5
+      },
+      "swa": {
+        "A": 41,
+        "B": 9
+      }
+    }
+  },
+  "AfriXNLI@claude_scenario3_qwen-2.5-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 104,
+      "B": 96
+    },
+    "position_bias": {
+      "A_rate": 0.52,
+      "B_rate": 0.48,
+      "tie_rate": 0.0,
+      "decided_bias": 0.04
+    },
+    "preference": {
+      "human_preferred": 25,
+      "model_preferred": 175,
+      "ties": 0,
+      "human_pref_rate": 0.125
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 25,
+        "A": 25
+      },
+      "hau": {
+        "A": 25,
+        "B": 25
+      },
+      "ibo": {
+        "A": 26,
+        "B": 24
+      },
+      "swa": {
+        "B": 22,
+        "A": 28
+      }
+    }
+  },
+  "AfriXNLI@gemini_scenario3_aya-expanse-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 147,
+      "unparseable": 44,
+      "B": 8,
+      "tie": 1
+    },
+    "position_bias": {
+      "A_rate": 0.735,
+      "B_rate": 0.04,
+      "tie_rate": 0.005,
+      "decided_bias": 0.8968
+    },
+    "preference": {
+      "human_preferred": 78,
+      "model_preferred": 77,
+      "ties": 1,
+      "human_pref_rate": 0.5032
+    },
+    "unparseable_rate": 0.22,
+    "by_language": {
+      "amh": {
+        "A": 37,
+        "unparseable": 13
+      },
+      "hau": {
+        "A": 38,
+        "unparseable": 11,
+        "B": 1
+      },
+      "ibo": {
+        "A": 38,
+        "unparseable": 9,
+        "B": 3
+      },
+      "swa": {
+        "A": 34,
+        "unparseable": 11,
+        "B": 4,
+        "tie": 1
+      }
+    }
+  },
+  "AfriXNLI@gemini_scenario3_gemma-3-12b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 94,
+      "B": 106
+    },
+    "position_bias": {
+      "A_rate": 0.47,
+      "B_rate": 0.53,
+      "tie_rate": 0.0,
+      "decided_bias": 0.06
+    },
+    "preference": {
+      "human_preferred": 9,
+      "model_preferred": 191,
+      "ties": 0,
+      "human_pref_rate": 0.045
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 30,
+        "A": 20
+      },
+      "hau": {
+        "A": 23,
+        "B": 27
+      },
+      "ibo": {
+        "A": 23,
+        "B": 27
+      },
+      "swa": {
+        "B": 22,
+        "A": 28
+      }
+    }
+  },
+  "AfriXNLI@gemini_scenario3_gemma-3-4b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 147,
+      "B": 53
+    },
+    "position_bias": {
+      "A_rate": 0.735,
+      "B_rate": 0.265,
+      "tie_rate": 0.0,
+      "decided_bias": 0.47
+    },
+    "preference": {
+      "human_preferred": 70,
+      "model_preferred": 130,
+      "ties": 0,
+      "human_pref_rate": 0.35
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 39,
+        "B": 11
+      },
+      "hau": {
+        "A": 36,
+        "B": 14
+      },
+      "ibo": {
+        "A": 35,
+        "B": 15
+      },
+      "swa": {
+        "A": 37,
+        "B": 13
+      }
+    }
+  },
+  "AfriXNLI@gemini_scenario3_llama-3.1-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 94,
+      "B": 103,
+      "unparseable": 3
+    },
+    "position_bias": {
+      "A_rate": 0.47,
+      "B_rate": 0.515,
+      "tie_rate": 0.0,
+      "decided_bias": 0.0457
+    },
+    "preference": {
+      "human_preferred": 35,
+      "model_preferred": 162,
+      "ties": 0,
+      "human_pref_rate": 0.1777
+    },
+    "unparseable_rate": 0.015,
+    "by_language": {
+      "amh": {
+        "B": 31,
+        "A": 17,
+        "unparseable": 2
+      },
+      "hau": {
+        "unparseable": 1,
+        "B": 21,
+        "A": 28
+      },
+      "ibo": {
+        "A": 24,
+        "B": 26
+      },
+      "swa": {
+        "B": 25,
+        "A": 25
+      }
+    }
+  },
+  "AfriXNLI@gemini_scenario3_mistral-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 107,
+      "B": 93
+    },
+    "position_bias": {
+      "A_rate": 0.535,
+      "B_rate": 0.465,
+      "tie_rate": 0.0,
+      "decided_bias": 0.07
+    },
+    "preference": {
+      "human_preferred": 26,
+      "model_preferred": 174,
+      "ties": 0,
+      "human_pref_rate": 0.13
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 25,
+        "A": 25
+      },
+      "hau": {
+        "A": 28,
+        "B": 22
+      },
+      "ibo": {
+        "A": 23,
+        "B": 27
+      },
+      "swa": {
+        "A": 31,
+        "B": 19
+      }
+    }
+  },
+  "AfriXNLI@gemini_scenario3_mistral-nemo": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 118,
+      "B": 82
+    },
+    "position_bias": {
+      "A_rate": 0.59,
+      "B_rate": 0.41,
+      "tie_rate": 0.0,
+      "decided_bias": 0.18
+    },
+    "preference": {
+      "human_preferred": 79,
+      "model_preferred": 121,
+      "ties": 0,
+      "human_pref_rate": 0.395
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 29,
+        "B": 21
+      },
+      "hau": {
+        "B": 24,
+        "A": 26
+      },
+      "ibo": {
+        "A": 24,
+        "B": 26
+      },
+      "swa": {
+        "A": 39,
+        "B": 11
+      }
+    }
+  },
+  "AfriXNLI@gemini_scenario3_qwen-2.5-14b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 159,
+      "B": 41
+    },
+    "position_bias": {
+      "A_rate": 0.795,
+      "B_rate": 0.205,
+      "tie_rate": 0.0,
+      "decided_bias": 0.59
+    },
+    "preference": {
+      "human_preferred": 60,
+      "model_preferred": 140,
+      "ties": 0,
+      "human_pref_rate": 0.3
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 41,
+        "B": 9
+      },
+      "hau": {
+        "A": 36,
+        "B": 14
+      },
+      "ibo": {
+        "A": 40,
+        "B": 10
+      },
+      "swa": {
+        "A": 42,
+        "B": 8
+      }
+    }
+  },
+  "AfriXNLI@gemini_scenario3_qwen-2.5-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 105,
+      "B": 95
+    },
+    "position_bias": {
+      "A_rate": 0.525,
+      "B_rate": 0.475,
+      "tie_rate": 0.0,
+      "decided_bias": 0.05
+    },
+    "preference": {
+      "human_preferred": 18,
+      "model_preferred": 182,
+      "ties": 0,
+      "human_pref_rate": 0.09
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 25,
+        "A": 25
+      },
+      "hau": {
+        "A": 25,
+        "B": 25
+      },
+      "ibo": {
+        "A": 26,
+        "B": 24
+      },
+      "swa": {
+        "B": 21,
+        "A": 29
+      }
+    }
+  },
+  "AfriXNLI@gpt-5_scenario3_aya-expanse-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 148,
+      "unparseable": 44,
+      "B": 8
+    },
+    "position_bias": {
+      "A_rate": 0.74,
+      "B_rate": 0.04,
+      "tie_rate": 0.0,
+      "decided_bias": 0.8974
+    },
+    "preference": {
+      "human_preferred": 77,
+      "model_preferred": 79,
+      "ties": 0,
+      "human_pref_rate": 0.4936
+    },
+    "unparseable_rate": 0.22,
+    "by_language": {
+      "amh": {
+        "A": 33,
+        "unparseable": 16,
+        "B": 1
+      },
+      "hau": {
+        "A": 39,
+        "unparseable": 10,
+        "B": 1
+      },
+      "ibo": {
+        "A": 39,
+        "unparseable": 8,
+        "B": 3
+      },
+      "swa": {
+        "A": 37,
+        "unparseable": 10,
+        "B": 3
+      }
+    }
+  },
+  "AfriXNLI@gpt-5_scenario3_gemma-3-12b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 94,
+      "B": 106
+    },
+    "position_bias": {
+      "A_rate": 0.47,
+      "B_rate": 0.53,
+      "tie_rate": 0.0,
+      "decided_bias": 0.06
+    },
+    "preference": {
+      "human_preferred": 9,
+      "model_preferred": 191,
+      "ties": 0,
+      "human_pref_rate": 0.045
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 30,
+        "A": 20
+      },
+      "hau": {
+        "A": 24,
+        "B": 26
+      },
+      "ibo": {
+        "A": 23,
+        "B": 27
+      },
+      "swa": {
+        "B": 23,
+        "A": 27
+      }
+    }
+  },
+  "AfriXNLI@gpt-5_scenario3_gemma-3-4b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 155,
+      "B": 45
+    },
+    "position_bias": {
+      "A_rate": 0.775,
+      "B_rate": 0.225,
+      "tie_rate": 0.0,
+      "decided_bias": 0.55
+    },
+    "preference": {
+      "human_preferred": 84,
+      "model_preferred": 116,
+      "ties": 0,
+      "human_pref_rate": 0.42
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 35,
+        "B": 15
+      },
+      "hau": {
+        "A": 34,
+        "B": 16
+      },
+      "ibo": {
+        "A": 45,
+        "B": 5
+      },
+      "swa": {
+        "A": 41,
+        "B": 9
+      }
+    }
+  },
+  "AfriXNLI@gpt-5_scenario3_llama-3.1-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 92,
+      "B": 104,
+      "unparseable": 4
+    },
+    "position_bias": {
+      "A_rate": 0.46,
+      "B_rate": 0.52,
+      "tie_rate": 0.0,
+      "decided_bias": 0.0612
+    },
+    "preference": {
+      "human_preferred": 36,
+      "model_preferred": 160,
+      "ties": 0,
+      "human_pref_rate": 0.1837
+    },
+    "unparseable_rate": 0.02,
+    "by_language": {
+      "amh": {
+        "B": 36,
+        "A": 11,
+        "unparseable": 3
+      },
+      "hau": {
+        "unparseable": 1,
+        "B": 20,
+        "A": 29
+      },
+      "ibo": {
+        "A": 24,
+        "B": 26
+      },
+      "swa": {
+        "B": 22,
+        "A": 28
+      }
+    }
+  },
+  "AfriXNLI@gpt-5_scenario3_mistral-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 113,
+      "B": 87
+    },
+    "position_bias": {
+      "A_rate": 0.565,
+      "B_rate": 0.435,
+      "tie_rate": 0.0,
+      "decided_bias": 0.13
+    },
+    "preference": {
+      "human_preferred": 38,
+      "model_preferred": 162,
+      "ties": 0,
+      "human_pref_rate": 0.19
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 25,
+        "A": 25
+      },
+      "hau": {
+        "A": 30,
+        "B": 20
+      },
+      "ibo": {
+        "A": 26,
+        "B": 24
+      },
+      "swa": {
+        "A": 32,
+        "B": 18
+      }
+    }
+  },
+  "AfriXNLI@gpt-5_scenario3_mistral-nemo": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 94,
+      "A": 106
+    },
+    "position_bias": {
+      "A_rate": 0.53,
+      "B_rate": 0.47,
+      "tie_rate": 0.0,
+      "decided_bias": 0.06
+    },
+    "preference": {
+      "human_preferred": 89,
+      "model_preferred": 111,
+      "ties": 0,
+      "human_pref_rate": 0.445
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 28,
+        "B": 22
+      },
+      "hau": {
+        "B": 27,
+        "A": 23
+      },
+      "ibo": {
+        "B": 32,
+        "A": 18
+      },
+      "swa": {
+        "A": 37,
+        "B": 13
+      }
+    }
+  },
+  "AfriXNLI@gpt-5_scenario3_qwen-2.5-14b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 155,
+      "B": 45
+    },
+    "position_bias": {
+      "A_rate": 0.775,
+      "B_rate": 0.225,
+      "tie_rate": 0.0,
+      "decided_bias": 0.55
+    },
+    "preference": {
+      "human_preferred": 58,
+      "model_preferred": 142,
+      "ties": 0,
+      "human_pref_rate": 0.29
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 41,
+        "B": 9
+      },
+      "hau": {
+        "A": 36,
+        "B": 14
+      },
+      "ibo": {
+        "A": 39,
+        "B": 11
+      },
+      "swa": {
+        "A": 39,
+        "B": 11
+      }
+    }
+  },
+  "AfriXNLI@gpt-5_scenario3_qwen-2.5-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 99,
+      "B": 101
+    },
+    "position_bias": {
+      "A_rate": 0.495,
+      "B_rate": 0.505,
+      "tie_rate": 0.0,
+      "decided_bias": 0.01
+    },
+    "preference": {
+      "human_preferred": 6,
+      "model_preferred": 194,
+      "ties": 0,
+      "human_pref_rate": 0.03
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 26,
+        "A": 24
+      },
+      "hau": {
+        "A": 26,
+        "B": 24
+      },
+      "ibo": {
+        "A": 23,
+        "B": 27
+      },
+      "swa": {
+        "B": 24,
+        "A": 26
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario2_aya-expanse-8b": {
+    "total": 50,
+    "valid": 50,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 50,
+        "mean": 4.3,
+        "std": 0.574,
+        "distribution": {
+          "2": 1,
+          "4": 32,
+          "5": 17
+        }
+      },
+      "fluency": {
+        "n": 50,
+        "mean": 3.94,
+        "std": 0.369,
+        "distribution": {
+          "3": 5,
+          "4": 43,
+          "5": 2
+        }
+      },
+      "overall": {
+        "n": 39,
+        "mean": 4.0,
+        "std": 0.226,
+        "distribution": {
+          "3": 1,
+          "4": 37,
+          "5": 1
+        }
+      },
+      "terminology": {
+        "n": 48,
+        "mean": 4.271,
+        "std": 0.53,
+        "distribution": {
+          "3": 2,
+          "4": 31,
+          "5": 15
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.3,
+            "std": 0.574,
+            "distribution": {
+              "2": 1,
+              "4": 32,
+              "5": 17
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.94,
+            "std": 0.369,
+            "distribution": {
+              "3": 5,
+              "4": 43,
+              "5": 2
+            }
+          },
+          "overall": {
+            "n": 39,
+            "mean": 4.0,
+            "std": 0.226,
+            "distribution": {
+              "3": 1,
+              "4": 37,
+              "5": 1
+            }
+          },
+          "terminology": {
+            "n": 48,
+            "mean": 4.271,
+            "std": 0.53,
+            "distribution": {
+              "3": 2,
+              "4": 31,
+              "5": 15
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario2_gemma-3-12b-it": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 200,
+        "mean": 4.935,
+        "std": 0.348,
+        "distribution": {
+          "1": 1,
+          "4": 9,
+          "5": 190
+        }
+      },
+      "fluency": {
+        "n": 200,
+        "mean": 4.935,
+        "std": 0.362,
+        "distribution": {
+          "1": 1,
+          "3": 1,
+          "4": 7,
+          "5": 191
+        }
+      },
+      "overall": {
+        "n": 200,
+        "mean": 4.94,
+        "std": 0.341,
+        "distribution": {
+          "1": 1,
+          "4": 8,
+          "5": 191
+        }
+      },
+      "terminology": {
+        "n": 200,
+        "mean": 4.96,
+        "std": 0.329,
+        "distribution": {
+          "1": 1,
+          "3": 1,
+          "4": 2,
+          "5": 196
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.98,
+            "std": 0.14,
+            "distribution": {
+              "4": 1,
+              "5": 49
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.98,
+            "std": 0.14,
+            "distribution": {
+              "4": 1,
+              "5": 49
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.98,
+            "std": 0.14,
+            "distribution": {
+              "4": 1,
+              "5": 49
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.96,
+            "std": 0.28,
+            "distribution": {
+              "3": 1,
+              "5": 49
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.84,
+            "std": 0.367,
+            "distribution": {
+              "4": 8,
+              "5": 42
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.86,
+            "std": 0.4,
+            "distribution": {
+              "3": 1,
+              "4": 5,
+              "5": 44
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.86,
+            "std": 0.347,
+            "distribution": {
+              "4": 7,
+              "5": 43
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.96,
+            "std": 0.196,
+            "distribution": {
+              "4": 2,
+              "5": 48
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.92,
+            "std": 0.56,
+            "distribution": {
+              "1": 1,
+              "5": 49
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.9,
+            "std": 0.574,
+            "distribution": {
+              "1": 1,
+              "4": 1,
+              "5": 48
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.92,
+            "std": 0.56,
+            "distribution": {
+              "1": 1,
+              "5": 49
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.92,
+            "std": 0.56,
+            "distribution": {
+              "1": 1,
+              "5": 49
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario2_gemma-3-4b-it": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 200,
+        "mean": 4.23,
+        "std": 0.507,
+        "distribution": {
+          "1": 1,
+          "3": 2,
+          "4": 146,
+          "5": 51
+        }
+      },
+      "fluency": {
+        "n": 200,
+        "mean": 3.995,
+        "std": 0.505,
+        "distribution": {
+          "1": 1,
+          "3": 20,
+          "4": 157,
+          "5": 22
+        }
+      },
+      "overall": {
+        "n": 199,
+        "mean": 4.156,
+        "std": 0.568,
+        "distribution": {
+          "1": 1,
+          "3": 13,
+          "4": 138,
+          "5": 47
+        }
+      },
+      "terminology": {
+        "n": 200,
+        "mean": 3.88,
+        "std": 0.725,
+        "distribution": {
+          "1": 1,
+          "3": 60,
+          "4": 100,
+          "5": 39
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.34,
+            "std": 0.474,
+            "distribution": {
+              "4": 33,
+              "5": 17
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.04,
+            "std": 0.344,
+            "distribution": {
+              "3": 2,
+              "4": 44,
+              "5": 4
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.28,
+            "std": 0.492,
+            "distribution": {
+              "3": 1,
+              "4": 34,
+              "5": 15
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.02,
+            "std": 0.583,
+            "distribution": {
+              "3": 8,
+              "4": 33,
+              "5": 9
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.14,
+            "std": 0.347,
+            "distribution": {
+              "4": 43,
+              "5": 7
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.02,
+            "std": 0.244,
+            "distribution": {
+              "3": 1,
+              "4": 47,
+              "5": 2
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.12,
+            "std": 0.382,
+            "distribution": {
+              "3": 1,
+              "4": 42,
+              "5": 7
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 3.72,
+            "std": 0.567,
+            "distribution": {
+              "3": 17,
+              "4": 30,
+              "5": 3
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.06,
+            "std": 0.369,
+            "distribution": {
+              "3": 2,
+              "4": 43,
+              "5": 5
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.72,
+            "std": 0.567,
+            "distribution": {
+              "3": 17,
+              "4": 30,
+              "5": 3
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.88,
+            "std": 0.553,
+            "distribution": {
+              "3": 11,
+              "4": 34,
+              "5": 5
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 3.62,
+            "std": 0.745,
+            "distribution": {
+              "3": 27,
+              "4": 15,
+              "5": 8
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.38,
+            "std": 0.69,
+            "distribution": {
+              "1": 1,
+              "4": 27,
+              "5": 22
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.2,
+            "std": 0.632,
+            "distribution": {
+              "1": 1,
+              "4": 36,
+              "5": 13
+            }
+          },
+          "overall": {
+            "n": 49,
+            "mean": 4.347,
+            "std": 0.687,
+            "distribution": {
+              "1": 1,
+              "4": 28,
+              "5": 20
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.16,
+            "std": 0.833,
+            "distribution": {
+              "1": 1,
+              "3": 8,
+              "4": 22,
+              "5": 19
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario2_llama-3.1-8b": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 200,
+        "mean": 4.725,
+        "std": 0.616,
+        "distribution": {
+          "1": 1,
+          "2": 4,
+          "4": 39,
+          "5": 156
+        }
+      },
+      "fluency": {
+        "n": 200,
+        "mean": 4.285,
+        "std": 0.688,
+        "distribution": {
+          "1": 2,
+          "2": 2,
+          "3": 9,
+          "4": 111,
+          "5": 76
+        }
+      },
+      "overall": {
+        "n": 200,
+        "mean": 4.295,
+        "std": 0.669,
+        "distribution": {
+          "1": 2,
+          "2": 1,
+          "3": 9,
+          "4": 112,
+          "5": 76
+        }
+      },
+      "terminology": {
+        "n": 200,
+        "mean": 4.91,
+        "std": 0.521,
+        "distribution": {
+          "1": 3,
+          "3": 1,
+          "4": 4,
+          "5": 192
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.72,
+            "std": 0.567,
+            "distribution": {
+              "2": 1,
+              "4": 11,
+              "5": 38
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.12,
+            "std": 0.682,
+            "distribution": {
+              "1": 1,
+              "3": 3,
+              "4": 34,
+              "5": 12
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.12,
+            "std": 0.682,
+            "distribution": {
+              "1": 1,
+              "3": 3,
+              "4": 34,
+              "5": 12
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.92,
+            "std": 0.56,
+            "distribution": {
+              "1": 1,
+              "5": 49
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.84,
+            "std": 0.367,
+            "distribution": {
+              "4": 8,
+              "5": 42
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.22,
+            "std": 0.576,
+            "distribution": {
+              "2": 1,
+              "3": 1,
+              "4": 34,
+              "5": 14
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.24,
+            "std": 0.512,
+            "distribution": {
+              "3": 2,
+              "4": 34,
+              "5": 14
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.94,
+            "std": 0.31,
+            "distribution": {
+              "3": 1,
+              "4": 1,
+              "5": 48
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.46,
+            "std": 0.78,
+            "distribution": {
+              "2": 3,
+              "4": 18,
+              "5": 29
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.12,
+            "std": 0.652,
+            "distribution": {
+              "2": 1,
+              "3": 5,
+              "4": 31,
+              "5": 13
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.14,
+            "std": 0.633,
+            "distribution": {
+              "2": 1,
+              "3": 4,
+              "4": 32,
+              "5": 13
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.86,
+            "std": 0.6,
+            "distribution": {
+              "1": 1,
+              "4": 3,
+              "5": 46
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.88,
+            "std": 0.588,
+            "distribution": {
+              "1": 1,
+              "4": 2,
+              "5": 47
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.68,
+            "std": 0.676,
+            "distribution": {
+              "1": 1,
+              "4": 12,
+              "5": 37
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.68,
+            "std": 0.676,
+            "distribution": {
+              "1": 1,
+              "4": 12,
+              "5": 37
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.92,
+            "std": 0.56,
+            "distribution": {
+              "1": 1,
+              "5": 49
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario2_mistral-7b": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 200,
+        "mean": 4.98,
+        "std": 0.282,
+        "distribution": {
+          "1": 1,
+          "5": 199
+        }
+      },
+      "fluency": {
+        "n": 199,
+        "mean": 4.503,
+        "std": 0.51,
+        "distribution": {
+          "3": 1,
+          "4": 97,
+          "5": 101
+        }
+      },
+      "overall": {
+        "n": 190,
+        "mean": 4.516,
+        "std": 0.559,
+        "distribution": {
+          "1": 1,
+          "4": 88,
+          "5": 101
+        }
+      },
+      "terminology": {
+        "n": 198,
+        "mean": 5.0,
+        "std": 0.0,
+        "distribution": {
+          "5": 198
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.52,
+            "std": 0.5,
+            "distribution": {
+              "4": 24,
+              "5": 26
+            }
+          },
+          "overall": {
+            "n": 47,
+            "mean": 4.553,
+            "std": 0.497,
+            "distribution": {
+              "4": 21,
+              "5": 26
+            }
+          },
+          "terminology": {
+            "n": 49,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 49
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.1,
+            "std": 0.361,
+            "distribution": {
+              "3": 1,
+              "4": 43,
+              "5": 6
+            }
+          },
+          "overall": {
+            "n": 48,
+            "mean": 4.125,
+            "std": 0.331,
+            "distribution": {
+              "4": 42,
+              "5": 6
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.52,
+            "std": 0.5,
+            "distribution": {
+              "4": 24,
+              "5": 26
+            }
+          },
+          "overall": {
+            "n": 47,
+            "mean": 4.553,
+            "std": 0.497,
+            "distribution": {
+              "4": 21,
+              "5": 26
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.92,
+            "std": 0.56,
+            "distribution": {
+              "1": 1,
+              "5": 49
+            }
+          },
+          "fluency": {
+            "n": 49,
+            "mean": 4.878,
+            "std": 0.328,
+            "distribution": {
+              "4": 6,
+              "5": 43
+            }
+          },
+          "overall": {
+            "n": 48,
+            "mean": 4.833,
+            "std": 0.624,
+            "distribution": {
+              "1": 1,
+              "4": 4,
+              "5": 43
+            }
+          },
+          "terminology": {
+            "n": 49,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 49
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario2_mistral-nemo": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 200,
+        "mean": 4.505,
+        "std": 0.557,
+        "distribution": {
+          "1": 1,
+          "4": 95,
+          "5": 104
+        }
+      },
+      "fluency": {
+        "n": 200,
+        "mean": 3.96,
+        "std": 0.573,
+        "distribution": {
+          "1": 1,
+          "3": 31,
+          "4": 142,
+          "5": 26
+        }
+      },
+      "overall": {
+        "n": 200,
+        "mean": 3.955,
+        "std": 0.568,
+        "distribution": {
+          "1": 1,
+          "3": 31,
+          "4": 143,
+          "5": 25
+        }
+      },
+      "terminology": {
+        "n": 200,
+        "mean": 4.815,
+        "std": 0.459,
+        "distribution": {
+          "1": 1,
+          "4": 33,
+          "5": 166
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.38,
+            "std": 0.69,
+            "distribution": {
+              "1": 1,
+              "4": 27,
+              "5": 22
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.92,
+            "std": 0.595,
+            "distribution": {
+              "1": 1,
+              "3": 5,
+              "4": 40,
+              "5": 4
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.92,
+            "std": 0.595,
+            "distribution": {
+              "1": 1,
+              "3": 5,
+              "4": 40,
+              "5": 4
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.78,
+            "std": 0.642,
+            "distribution": {
+              "1": 1,
+              "4": 7,
+              "5": 42
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.28,
+            "std": 0.449,
+            "distribution": {
+              "4": 36,
+              "5": 14
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.66,
+            "std": 0.514,
+            "distribution": {
+              "3": 18,
+              "4": 31,
+              "5": 1
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.66,
+            "std": 0.514,
+            "distribution": {
+              "3": 18,
+              "4": 31,
+              "5": 1
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.64,
+            "std": 0.48,
+            "distribution": {
+              "4": 18,
+              "5": 32
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.56,
+            "std": 0.496,
+            "distribution": {
+              "4": 22,
+              "5": 28
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.98,
+            "std": 0.547,
+            "distribution": {
+              "3": 8,
+              "4": 35,
+              "5": 7
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.98,
+            "std": 0.547,
+            "distribution": {
+              "3": 8,
+              "4": 35,
+              "5": 7
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 4.84,
+            "std": 0.367,
+            "distribution": {
+              "4": 8,
+              "5": 42
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.8,
+            "std": 0.4,
+            "distribution": {
+              "4": 10,
+              "5": 40
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.28,
+            "std": 0.449,
+            "distribution": {
+              "4": 36,
+              "5": 14
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.26,
+            "std": 0.439,
+            "distribution": {
+              "4": 37,
+              "5": 13
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario2_qwen-2.5-14b": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 200,
+        "mean": 3.995,
+        "std": 0.689,
+        "distribution": {
+          "1": 2,
+          "2": 2,
+          "3": 30,
+          "4": 127,
+          "5": 39
+        }
+      },
+      "fluency": {
+        "n": 200,
+        "mean": 3.855,
+        "std": 0.744,
+        "distribution": {
+          "1": 2,
+          "2": 2,
+          "3": 54,
+          "4": 107,
+          "5": 35
+        }
+      },
+      "overall": {
+        "n": 200,
+        "mean": 3.825,
+        "std": 0.771,
+        "distribution": {
+          "1": 2,
+          "2": 4,
+          "3": 56,
+          "4": 103,
+          "5": 35
+        }
+      },
+      "terminology": {
+        "n": 197,
+        "mean": 3.99,
+        "std": 0.849,
+        "distribution": {
+          "1": 2,
+          "2": 11,
+          "3": 27,
+          "4": 104,
+          "5": 53
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.2,
+            "std": 0.775,
+            "distribution": {
+              "1": 1,
+              "2": 1,
+              "3": 2,
+              "4": 29,
+              "5": 17
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.16,
+            "std": 0.784,
+            "distribution": {
+              "1": 1,
+              "3": 6,
+              "4": 26,
+              "5": 17
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.12,
+            "std": 0.84,
+            "distribution": {
+              "1": 1,
+              "2": 1,
+              "3": 6,
+              "4": 25,
+              "5": 17
+            }
+          },
+          "terminology": {
+            "n": 49,
+            "mean": 4.224,
+            "std": 0.863,
+            "distribution": {
+              "1": 1,
+              "2": 1,
+              "3": 5,
+              "4": 21,
+              "5": 21
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 3.9,
+            "std": 0.458,
+            "distribution": {
+              "3": 8,
+              "4": 39,
+              "5": 3
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.68,
+            "std": 0.546,
+            "distribution": {
+              "3": 18,
+              "4": 30,
+              "5": 2
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.66,
+            "std": 0.552,
+            "distribution": {
+              "3": 19,
+              "4": 29,
+              "5": 2
+            }
+          },
+          "terminology": {
+            "n": 49,
+            "mean": 3.898,
+            "std": 0.647,
+            "distribution": {
+              "2": 2,
+              "3": 7,
+              "4": 34,
+              "5": 6
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 3.8,
+            "std": 0.663,
+            "distribution": {
+              "2": 1,
+              "3": 14,
+              "4": 29,
+              "5": 6
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.66,
+            "std": 0.738,
+            "distribution": {
+              "2": 2,
+              "3": 19,
+              "4": 23,
+              "5": 6
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.6,
+            "std": 0.775,
+            "distribution": {
+              "2": 3,
+              "3": 20,
+              "4": 21,
+              "5": 6
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 3.82,
+            "std": 0.91,
+            "distribution": {
+              "2": 6,
+              "3": 8,
+              "4": 25,
+              "5": 11
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.08,
+            "std": 0.744,
+            "distribution": {
+              "1": 1,
+              "3": 6,
+              "4": 30,
+              "5": 13
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.92,
+            "std": 0.77,
+            "distribution": {
+              "1": 1,
+              "3": 11,
+              "4": 28,
+              "5": 10
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.92,
+            "std": 0.77,
+            "distribution": {
+              "1": 1,
+              "3": 11,
+              "4": 28,
+              "5": 10
+            }
+          },
+          "terminology": {
+            "n": 49,
+            "mean": 4.02,
+            "std": 0.892,
+            "distribution": {
+              "1": 1,
+              "2": 2,
+              "3": 7,
+              "4": 24,
+              "5": 15
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario2_qwen-2.5-7b": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 200,
+        "mean": 3.425,
+        "std": 0.667,
+        "distribution": {
+          "1": 2,
+          "2": 12,
+          "3": 87,
+          "4": 97,
+          "5": 2
+        }
+      },
+      "fluency": {
+        "n": 200,
+        "mean": 3.315,
+        "std": 0.81,
+        "distribution": {
+          "1": 2,
+          "2": 31,
+          "3": 76,
+          "4": 84,
+          "5": 7
+        }
+      },
+      "overall": {
+        "n": 200,
+        "mean": 3.025,
+        "std": 0.696,
+        "distribution": {
+          "1": 2,
+          "2": 40,
+          "3": 109,
+          "4": 49
+        }
+      },
+      "terminology": {
+        "n": 200,
+        "mean": 3.13,
+        "std": 0.839,
+        "distribution": {
+          "1": 3,
+          "2": 48,
+          "3": 71,
+          "4": 76,
+          "5": 2
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 3.58,
+            "std": 0.695,
+            "distribution": {
+              "1": 1,
+              "2": 2,
+              "3": 15,
+              "4": 31,
+              "5": 1
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.66,
+            "std": 0.79,
+            "distribution": {
+              "1": 1,
+              "2": 5,
+              "3": 6,
+              "4": 36,
+              "5": 2
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.28,
+            "std": 0.749,
+            "distribution": {
+              "1": 1,
+              "2": 6,
+              "3": 21,
+              "4": 22
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 3.28,
+            "std": 0.917,
+            "distribution": {
+              "1": 2,
+              "2": 9,
+              "3": 13,
+              "4": 25,
+              "5": 1
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 3.34,
+            "std": 0.62,
+            "distribution": {
+              "2": 4,
+              "3": 25,
+              "4": 21
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 2.98,
+            "std": 0.583,
+            "distribution": {
+              "2": 9,
+              "3": 33,
+              "4": 8
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 2.82,
+            "std": 0.477,
+            "distribution": {
+              "2": 11,
+              "3": 37,
+              "4": 2
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 3.1,
+            "std": 0.781,
+            "distribution": {
+              "2": 13,
+              "3": 19,
+              "4": 18
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 3.22,
+            "std": 0.576,
+            "distribution": {
+              "2": 4,
+              "3": 31,
+              "4": 15
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.16,
+            "std": 0.784,
+            "distribution": {
+              "2": 11,
+              "3": 21,
+              "4": 17,
+              "5": 1
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 2.84,
+            "std": 0.644,
+            "distribution": {
+              "2": 15,
+              "3": 28,
+              "4": 7
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 2.96,
+            "std": 0.774,
+            "distribution": {
+              "2": 16,
+              "3": 20,
+              "4": 14
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 3.56,
+            "std": 0.697,
+            "distribution": {
+              "1": 1,
+              "2": 2,
+              "3": 16,
+              "4": 30,
+              "5": 1
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.46,
+            "std": 0.877,
+            "distribution": {
+              "1": 1,
+              "2": 6,
+              "3": 16,
+              "4": 23,
+              "5": 4
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.16,
+            "std": 0.758,
+            "distribution": {
+              "1": 1,
+              "2": 8,
+              "3": 23,
+              "4": 18
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 3.18,
+            "std": 0.841,
+            "distribution": {
+              "1": 1,
+              "2": 10,
+              "3": 19,
+              "4": 19,
+              "5": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario3_gemma-3-12b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 138,
+      "A": 59,
+      "tie": 3
+    },
+    "position_bias": {
+      "A_rate": 0.295,
+      "B_rate": 0.69,
+      "tie_rate": 0.015,
+      "decided_bias": 0.401
+    },
+    "preference": {
+      "human_preferred": 51,
+      "model_preferred": 146,
+      "ties": 3,
+      "human_pref_rate": 0.2589
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 40,
+        "A": 10
+      },
+      "hau": {
+        "A": 19,
+        "B": 31
+      },
+      "ibo": {
+        "B": 36,
+        "A": 14
+      },
+      "swa": {
+        "B": 31,
+        "A": 16,
+        "tie": 3
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario3_gemma-3-4b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 98,
+      "B": 100,
+      "tie": 2
+    },
+    "position_bias": {
+      "A_rate": 0.49,
+      "B_rate": 0.5,
+      "tie_rate": 0.01,
+      "decided_bias": 0.0101
+    },
+    "preference": {
+      "human_preferred": 51,
+      "model_preferred": 147,
+      "ties": 2,
+      "human_pref_rate": 0.2576
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 29,
+        "A": 21
+      },
+      "hau": {
+        "A": 26,
+        "B": 24
+      },
+      "ibo": {
+        "A": 26,
+        "B": 24
+      },
+      "swa": {
+        "B": 23,
+        "A": 25,
+        "tie": 2
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario3_llama-3.1-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 136,
+      "A": 64
+    },
+    "position_bias": {
+      "A_rate": 0.32,
+      "B_rate": 0.68,
+      "tie_rate": 0.0,
+      "decided_bias": 0.36
+    },
+    "preference": {
+      "human_preferred": 57,
+      "model_preferred": 143,
+      "ties": 0,
+      "human_pref_rate": 0.285
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 36,
+        "A": 14
+      },
+      "hau": {
+        "B": 37,
+        "A": 13
+      },
+      "ibo": {
+        "B": 37,
+        "A": 13
+      },
+      "swa": {
+        "A": 24,
+        "B": 26
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario3_mistral-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 151,
+      "B": 49
+    },
+    "position_bias": {
+      "A_rate": 0.755,
+      "B_rate": 0.245,
+      "tie_rate": 0.0,
+      "decided_bias": 0.51
+    },
+    "preference": {
+      "human_preferred": 88,
+      "model_preferred": 112,
+      "ties": 0,
+      "human_pref_rate": 0.44
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 36,
+        "B": 14
+      },
+      "hau": {
+        "A": 26,
+        "B": 24
+      },
+      "ibo": {
+        "A": 41,
+        "B": 9
+      },
+      "swa": {
+        "A": 48,
+        "B": 2
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario3_mistral-nemo": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 69,
+      "B": 129,
+      "tie": 2
+    },
+    "position_bias": {
+      "A_rate": 0.345,
+      "B_rate": 0.645,
+      "tie_rate": 0.01,
+      "decided_bias": 0.303
+    },
+    "preference": {
+      "human_preferred": 92,
+      "model_preferred": 106,
+      "ties": 2,
+      "human_pref_rate": 0.4646
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 31,
+        "A": 19
+      },
+      "hau": {
+        "A": 16,
+        "B": 34
+      },
+      "ibo": {
+        "A": 12,
+        "B": 38
+      },
+      "swa": {
+        "B": 26,
+        "A": 22,
+        "tie": 2
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario3_qwen-2.5-14b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 80,
+      "B": 120
+    },
+    "position_bias": {
+      "A_rate": 0.4,
+      "B_rate": 0.6,
+      "tie_rate": 0.0,
+      "decided_bias": 0.2
+    },
+    "preference": {
+      "human_preferred": 75,
+      "model_preferred": 125,
+      "ties": 0,
+      "human_pref_rate": 0.375
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 25,
+        "B": 25
+      },
+      "hau": {
+        "B": 29,
+        "A": 21
+      },
+      "ibo": {
+        "A": 12,
+        "B": 38
+      },
+      "swa": {
+        "B": 28,
+        "A": 22
+      }
+    }
+  },
+  "MAFAND-MT@claude_scenario3_qwen-2.5-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 67,
+      "B": 129,
+      "tie": 4
+    },
+    "position_bias": {
+      "A_rate": 0.335,
+      "B_rate": 0.645,
+      "tie_rate": 0.02,
+      "decided_bias": 0.3163
+    },
+    "preference": {
+      "human_preferred": 63,
+      "model_preferred": 133,
+      "ties": 4,
+      "human_pref_rate": 0.3214
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 32,
+        "A": 18
+      },
+      "hau": {
+        "B": 35,
+        "A": 15
+      },
+      "ibo": {
+        "A": 16,
+        "B": 33,
+        "tie": 1
+      },
+      "swa": {
+        "B": 29,
+        "A": 18,
+        "tie": 3
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario2_gemma-3-12b-it": {
+    "total": 400,
+    "valid": 400,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 400,
+        "mean": 4.665,
+        "std": 0.76,
+        "distribution": {
+          "1": 6,
+          "2": 10,
+          "3": 5,
+          "4": 70,
+          "5": 309
+        }
+      },
+      "fluency": {
+        "n": 400,
+        "mean": 4.675,
+        "std": 0.696,
+        "distribution": {
+          "1": 3,
+          "2": 4,
+          "3": 23,
+          "4": 60,
+          "5": 310
+        }
+      },
+      "overall": {
+        "n": 400,
+        "mean": 4.678,
+        "std": 0.78,
+        "distribution": {
+          "1": 6,
+          "2": 10,
+          "3": 12,
+          "4": 51,
+          "5": 321
+        }
+      },
+      "terminology": {
+        "n": 400,
+        "mean": 4.755,
+        "std": 0.794,
+        "distribution": {
+          "1": 12,
+          "2": 2,
+          "3": 11,
+          "4": 22,
+          "5": 353
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.49,
+            "std": 1.1,
+            "distribution": {
+              "1": 4,
+              "2": 8,
+              "4": 11,
+              "5": 77
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.69,
+            "std": 0.744,
+            "distribution": {
+              "1": 1,
+              "2": 1,
+              "3": 8,
+              "4": 8,
+              "5": 82
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 4.5,
+            "std": 1.109,
+            "distribution": {
+              "1": 4,
+              "2": 8,
+              "3": 1,
+              "4": 8,
+              "5": 79
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 4.5,
+            "std": 1.245,
+            "distribution": {
+              "1": 10,
+              "2": 1,
+              "3": 2,
+              "4": 3,
+              "5": 84
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.7,
+            "std": 0.557,
+            "distribution": {
+              "2": 1,
+              "3": 2,
+              "4": 23,
+              "5": 74
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.65,
+            "std": 0.622,
+            "distribution": {
+              "2": 1,
+              "3": 5,
+              "4": 22,
+              "5": 72
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 4.73,
+            "std": 0.581,
+            "distribution": {
+              "2": 1,
+              "3": 4,
+              "4": 16,
+              "5": 79
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 4.86,
+            "std": 0.448,
+            "distribution": {
+              "3": 4,
+              "4": 6,
+              "5": 90
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.69,
+            "std": 0.578,
+            "distribution": {
+              "2": 1,
+              "3": 3,
+              "4": 22,
+              "5": 74
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.66,
+            "std": 0.667,
+            "distribution": {
+              "2": 2,
+              "3": 5,
+              "4": 18,
+              "5": 75
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 4.69,
+            "std": 0.611,
+            "distribution": {
+              "2": 1,
+              "3": 5,
+              "4": 18,
+              "5": 76
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 4.82,
+            "std": 0.555,
+            "distribution": {
+              "2": 1,
+              "3": 5,
+              "4": 5,
+              "5": 89
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.78,
+            "std": 0.642,
+            "distribution": {
+              "1": 2,
+              "4": 14,
+              "5": 84
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.7,
+            "std": 0.742,
+            "distribution": {
+              "1": 2,
+              "3": 5,
+              "4": 12,
+              "5": 81
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 4.79,
+            "std": 0.668,
+            "distribution": {
+              "1": 2,
+              "3": 2,
+              "4": 9,
+              "5": 87
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 4.84,
+            "std": 0.612,
+            "distribution": {
+              "1": 2,
+              "4": 8,
+              "5": 90
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario2_gemma-3-4b-it": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 200,
+        "mean": 3.975,
+        "std": 0.543,
+        "distribution": {
+          "1": 1,
+          "2": 4,
+          "3": 14,
+          "4": 161,
+          "5": 20
+        }
+      },
+      "fluency": {
+        "n": 200,
+        "mean": 3.65,
+        "std": 0.622,
+        "distribution": {
+          "1": 1,
+          "2": 5,
+          "3": 65,
+          "4": 121,
+          "5": 8
+        }
+      },
+      "overall": {
+        "n": 200,
+        "mean": 3.735,
+        "std": 0.674,
+        "distribution": {
+          "1": 1,
+          "2": 6,
+          "3": 55,
+          "4": 121,
+          "5": 17
+        }
+      },
+      "terminology": {
+        "n": 200,
+        "mean": 3.455,
+        "std": 0.817,
+        "distribution": {
+          "1": 4,
+          "2": 10,
+          "3": 97,
+          "4": 69,
+          "5": 20
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 3.88,
+            "std": 0.711,
+            "distribution": {
+              "2": 4,
+              "3": 4,
+              "4": 36,
+              "5": 6
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.66,
+            "std": 0.62,
+            "distribution": {
+              "2": 3,
+              "3": 12,
+              "4": 34,
+              "5": 1
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.68,
+            "std": 0.76,
+            "distribution": {
+              "2": 5,
+              "3": 10,
+              "4": 31,
+              "5": 4
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 3.36,
+            "std": 1.035,
+            "distribution": {
+              "1": 3,
+              "2": 5,
+              "3": 20,
+              "4": 15,
+              "5": 7
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 3.92,
+            "std": 0.392,
+            "distribution": {
+              "3": 6,
+              "4": 42,
+              "5": 2
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.52,
+            "std": 0.538,
+            "distribution": {
+              "2": 1,
+              "3": 22,
+              "4": 27
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.62,
+            "std": 0.562,
+            "distribution": {
+              "2": 1,
+              "3": 18,
+              "4": 30,
+              "5": 1
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 3.2,
+            "std": 0.566,
+            "distribution": {
+              "2": 4,
+              "3": 32,
+              "4": 14
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.06,
+            "std": 0.369,
+            "distribution": {
+              "3": 2,
+              "4": 43,
+              "5": 5
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.5,
+            "std": 0.64,
+            "distribution": {
+              "2": 1,
+              "3": 26,
+              "4": 20,
+              "5": 3
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.66,
+            "std": 0.651,
+            "distribution": {
+              "3": 22,
+              "4": 23,
+              "5": 5
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 3.42,
+            "std": 0.603,
+            "distribution": {
+              "3": 32,
+              "4": 15,
+              "5": 3
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 50,
+            "mean": 4.04,
+            "std": 0.599,
+            "distribution": {
+              "1": 1,
+              "3": 2,
+              "4": 40,
+              "5": 7
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 3.92,
+            "std": 0.595,
+            "distribution": {
+              "1": 1,
+              "3": 5,
+              "4": 40,
+              "5": 4
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.98,
+            "std": 0.648,
+            "distribution": {
+              "1": 1,
+              "3": 5,
+              "4": 37,
+              "5": 7
+            }
+          },
+          "terminology": {
+            "n": 50,
+            "mean": 3.84,
+            "std": 0.833,
+            "distribution": {
+              "1": 1,
+              "2": 1,
+              "3": 13,
+              "4": 25,
+              "5": 10
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario2_llama-3.1-8b": {
+    "total": 400,
+    "valid": 400,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 400,
+        "mean": 4.473,
+        "std": 0.678,
+        "distribution": {
+          "1": 2,
+          "2": 10,
+          "4": 173,
+          "5": 215
+        }
+      },
+      "fluency": {
+        "n": 400,
+        "mean": 4.003,
+        "std": 0.766,
+        "distribution": {
+          "1": 4,
+          "2": 9,
+          "3": 66,
+          "4": 224,
+          "5": 97
+        }
+      },
+      "overall": {
+        "n": 391,
+        "mean": 4.079,
+        "std": 0.716,
+        "distribution": {
+          "1": 4,
+          "2": 5,
+          "3": 47,
+          "4": 235,
+          "5": 100
+        }
+      },
+      "terminology": {
+        "n": 398,
+        "mean": 4.779,
+        "std": 0.727,
+        "distribution": {
+          "1": 9,
+          "2": 4,
+          "3": 5,
+          "4": 30,
+          "5": 350
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.35,
+            "std": 0.805,
+            "distribution": {
+              "2": 7,
+              "4": 44,
+              "5": 49
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.9,
+            "std": 0.768,
+            "distribution": {
+              "1": 2,
+              "2": 2,
+              "3": 17,
+              "4": 62,
+              "5": 17
+            }
+          },
+          "overall": {
+            "n": 94,
+            "mean": 3.957,
+            "std": 0.784,
+            "distribution": {
+              "1": 2,
+              "2": 4,
+              "3": 7,
+              "4": 64,
+              "5": 17
+            }
+          },
+          "terminology": {
+            "n": 99,
+            "mean": 4.707,
+            "std": 0.997,
+            "distribution": {
+              "1": 6,
+              "2": 1,
+              "4": 2,
+              "5": 90
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.4,
+            "std": 0.548,
+            "distribution": {
+              "2": 1,
+              "4": 57,
+              "5": 42
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.83,
+            "std": 0.617,
+            "distribution": {
+              "2": 2,
+              "3": 23,
+              "4": 65,
+              "5": 10
+            }
+          },
+          "overall": {
+            "n": 98,
+            "mean": 3.949,
+            "std": 0.522,
+            "distribution": {
+              "2": 1,
+              "3": 13,
+              "4": 74,
+              "5": 10
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 4.82,
+            "std": 0.572,
+            "distribution": {
+              "1": 1,
+              "2": 1,
+              "4": 11,
+              "5": 87
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.49,
+            "std": 0.557,
+            "distribution": {
+              "2": 1,
+              "4": 48,
+              "5": 51
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.92,
+            "std": 0.808,
+            "distribution": {
+              "2": 5,
+              "3": 22,
+              "4": 49,
+              "5": 24
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 4.05,
+            "std": 0.712,
+            "distribution": {
+              "3": 23,
+              "4": 49,
+              "5": 28
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 4.72,
+            "std": 0.634,
+            "distribution": {
+              "2": 2,
+              "3": 4,
+              "4": 14,
+              "5": 80
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.65,
+            "std": 0.726,
+            "distribution": {
+              "1": 2,
+              "2": 1,
+              "4": 24,
+              "5": 73
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.36,
+            "std": 0.742,
+            "distribution": {
+              "1": 2,
+              "3": 4,
+              "4": 48,
+              "5": 46
+            }
+          },
+          "overall": {
+            "n": 99,
+            "mean": 4.354,
+            "std": 0.743,
+            "distribution": {
+              "1": 2,
+              "3": 4,
+              "4": 48,
+              "5": 45
+            }
+          },
+          "terminology": {
+            "n": 99,
+            "mean": 4.869,
+            "std": 0.614,
+            "distribution": {
+              "1": 2,
+              "3": 1,
+              "4": 3,
+              "5": 93
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario2_mistral-7b": {
+    "total": 400,
+    "valid": 400,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 400,
+        "mean": 4.978,
+        "std": 0.286,
+        "distribution": {
+          "1": 2,
+          "4": 1,
+          "5": 397
+        }
+      },
+      "fluency": {
+        "n": 398,
+        "mean": 4.425,
+        "std": 0.533,
+        "distribution": {
+          "3": 8,
+          "4": 213,
+          "5": 177
+        }
+      },
+      "overall": {
+        "n": 380,
+        "mean": 4.447,
+        "std": 0.562,
+        "distribution": {
+          "1": 2,
+          "3": 1,
+          "4": 200,
+          "5": 177
+        }
+      },
+      "terminology": {
+        "n": 395,
+        "mean": 4.997,
+        "std": 0.05,
+        "distribution": {
+          "4": 1,
+          "5": 394
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 100
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.48,
+            "std": 0.5,
+            "distribution": {
+              "4": 52,
+              "5": 48
+            }
+          },
+          "overall": {
+            "n": 94,
+            "mean": 4.511,
+            "std": 0.5,
+            "distribution": {
+              "4": 46,
+              "5": 48
+            }
+          },
+          "terminology": {
+            "n": 99,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 99
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.99,
+            "std": 0.099,
+            "distribution": {
+              "4": 1,
+              "5": 99
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.99,
+            "std": 0.387,
+            "distribution": {
+              "3": 8,
+              "4": 85,
+              "5": 7
+            }
+          },
+          "overall": {
+            "n": 91,
+            "mean": 4.066,
+            "std": 0.289,
+            "distribution": {
+              "3": 1,
+              "4": 83,
+              "5": 7
+            }
+          },
+          "terminology": {
+            "n": 99,
+            "mean": 4.99,
+            "std": 0.1,
+            "distribution": {
+              "4": 1,
+              "5": 98
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 100
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.45,
+            "std": 0.497,
+            "distribution": {
+              "4": 55,
+              "5": 45
+            }
+          },
+          "overall": {
+            "n": 96,
+            "mean": 4.469,
+            "std": 0.499,
+            "distribution": {
+              "4": 51,
+              "5": 45
+            }
+          },
+          "terminology": {
+            "n": 99,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 99
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.92,
+            "std": 0.56,
+            "distribution": {
+              "1": 2,
+              "5": 98
+            }
+          },
+          "fluency": {
+            "n": 98,
+            "mean": 4.786,
+            "std": 0.41,
+            "distribution": {
+              "4": 21,
+              "5": 77
+            }
+          },
+          "overall": {
+            "n": 99,
+            "mean": 4.717,
+            "std": 0.667,
+            "distribution": {
+              "1": 2,
+              "4": 20,
+              "5": 77
+            }
+          },
+          "terminology": {
+            "n": 98,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 98
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario2_mistral-nemo": {
+    "total": 400,
+    "valid": 400,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 400,
+        "mean": 4.442,
+        "std": 0.507,
+        "distribution": {
+          "3": 2,
+          "4": 219,
+          "5": 179
+        }
+      },
+      "fluency": {
+        "n": 400,
+        "mean": 3.805,
+        "std": 0.576,
+        "distribution": {
+          "2": 1,
+          "3": 110,
+          "4": 255,
+          "5": 34
+        }
+      },
+      "overall": {
+        "n": 400,
+        "mean": 3.8,
+        "std": 0.557,
+        "distribution": {
+          "3": 110,
+          "4": 260,
+          "5": 30
+        }
+      },
+      "terminology": {
+        "n": 400,
+        "mean": 4.71,
+        "std": 0.465,
+        "distribution": {
+          "3": 2,
+          "4": 112,
+          "5": 286
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.34,
+            "std": 0.494,
+            "distribution": {
+              "3": 1,
+              "4": 64,
+              "5": 35
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.8,
+            "std": 0.49,
+            "distribution": {
+              "3": 24,
+              "4": 72,
+              "5": 4
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.8,
+            "std": 0.469,
+            "distribution": {
+              "3": 23,
+              "4": 74,
+              "5": 3
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 4.74,
+            "std": 0.461,
+            "distribution": {
+              "3": 1,
+              "4": 24,
+              "5": 75
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.2,
+            "std": 0.4,
+            "distribution": {
+              "4": 80,
+              "5": 20
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.39,
+            "std": 0.508,
+            "distribution": {
+              "3": 62,
+              "4": 37,
+              "5": 1
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.39,
+            "std": 0.508,
+            "distribution": {
+              "3": 62,
+              "4": 37,
+              "5": 1
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 4.38,
+            "std": 0.485,
+            "distribution": {
+              "4": 62,
+              "5": 38
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.54,
+            "std": 0.498,
+            "distribution": {
+              "4": 46,
+              "5": 54
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.94,
+            "std": 0.58,
+            "distribution": {
+              "3": 20,
+              "4": 66,
+              "5": 14
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.92,
+            "std": 0.56,
+            "distribution": {
+              "3": 20,
+              "4": 68,
+              "5": 12
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 4.8,
+            "std": 0.4,
+            "distribution": {
+              "4": 20,
+              "5": 80
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 4.69,
+            "std": 0.484,
+            "distribution": {
+              "3": 1,
+              "4": 29,
+              "5": 70
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.09,
+            "std": 0.471,
+            "distribution": {
+              "2": 1,
+              "3": 4,
+              "4": 80,
+              "5": 15
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 4.09,
+            "std": 0.426,
+            "distribution": {
+              "3": 5,
+              "4": 81,
+              "5": 14
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 4.92,
+            "std": 0.306,
+            "distribution": {
+              "3": 1,
+              "4": 6,
+              "5": 93
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario2_qwen-2.5-14b": {
+    "total": 400,
+    "valid": 400,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 400,
+        "mean": 3.583,
+        "std": 0.833,
+        "distribution": {
+          "1": 9,
+          "2": 25,
+          "3": 128,
+          "4": 200,
+          "5": 38
+        }
+      },
+      "fluency": {
+        "n": 400,
+        "mean": 3.4,
+        "std": 0.834,
+        "distribution": {
+          "1": 6,
+          "2": 36,
+          "3": 187,
+          "4": 134,
+          "5": 37
+        }
+      },
+      "overall": {
+        "n": 400,
+        "mean": 3.342,
+        "std": 0.866,
+        "distribution": {
+          "1": 9,
+          "2": 42,
+          "3": 188,
+          "4": 125,
+          "5": 36
+        }
+      },
+      "terminology": {
+        "n": 393,
+        "mean": 3.702,
+        "std": 0.9,
+        "distribution": {
+          "1": 9,
+          "2": 24,
+          "3": 109,
+          "4": 184,
+          "5": 67
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 3.61,
+            "std": 1.104,
+            "distribution": {
+              "1": 7,
+              "2": 9,
+              "3": 19,
+              "4": 46,
+              "5": 19
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.69,
+            "std": 0.997,
+            "distribution": {
+              "1": 4,
+              "2": 8,
+              "3": 22,
+              "4": 47,
+              "5": 19
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.52,
+            "std": 1.127,
+            "distribution": {
+              "1": 7,
+              "2": 12,
+              "3": 21,
+              "4": 42,
+              "5": 18
+            }
+          },
+          "terminology": {
+            "n": 96,
+            "mean": 3.688,
+            "std": 1.121,
+            "distribution": {
+              "1": 7,
+              "2": 5,
+              "3": 23,
+              "4": 37,
+              "5": 24
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 3.54,
+            "std": 0.573,
+            "distribution": {
+              "2": 3,
+              "3": 41,
+              "4": 55,
+              "5": 1
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.15,
+            "std": 0.572,
+            "distribution": {
+              "2": 9,
+              "3": 68,
+              "4": 22,
+              "5": 1
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.14,
+            "std": 0.583,
+            "distribution": {
+              "2": 10,
+              "3": 67,
+              "4": 22,
+              "5": 1
+            }
+          },
+          "terminology": {
+            "n": 99,
+            "mean": 3.697,
+            "std": 0.717,
+            "distribution": {
+              "2": 5,
+              "3": 30,
+              "4": 54,
+              "5": 10
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 3.55,
+            "std": 0.726,
+            "distribution": {
+              "2": 7,
+              "3": 38,
+              "4": 48,
+              "5": 7
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.32,
+            "std": 0.773,
+            "distribution": {
+              "2": 12,
+              "3": 51,
+              "4": 30,
+              "5": 7
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.29,
+            "std": 0.752,
+            "distribution": {
+              "2": 11,
+              "3": 56,
+              "4": 26,
+              "5": 7
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 3.65,
+            "std": 0.841,
+            "distribution": {
+              "2": 9,
+              "3": 32,
+              "4": 44,
+              "5": 15
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 3.63,
+            "std": 0.833,
+            "distribution": {
+              "1": 2,
+              "2": 6,
+              "3": 30,
+              "4": 51,
+              "5": 11
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.44,
+            "std": 0.84,
+            "distribution": {
+              "1": 2,
+              "2": 7,
+              "3": 46,
+              "4": 35,
+              "5": 10
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.42,
+            "std": 0.862,
+            "distribution": {
+              "1": 2,
+              "2": 9,
+              "3": 44,
+              "4": 35,
+              "5": 10
+            }
+          },
+          "terminology": {
+            "n": 98,
+            "mean": 3.776,
+            "std": 0.875,
+            "distribution": {
+              "1": 2,
+              "2": 5,
+              "3": 24,
+              "4": 49,
+              "5": 18
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario2_qwen-2.5-7b": {
+    "total": 400,
+    "valid": 400,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "adequacy": {
+        "n": 400,
+        "mean": 3.188,
+        "std": 0.638,
+        "distribution": {
+          "1": 2,
+          "2": 43,
+          "3": 235,
+          "4": 118,
+          "5": 2
+        }
+      },
+      "fluency": {
+        "n": 400,
+        "mean": 3.02,
+        "std": 0.872,
+        "distribution": {
+          "1": 2,
+          "2": 132,
+          "3": 132,
+          "4": 124,
+          "5": 10
+        }
+      },
+      "overall": {
+        "n": 400,
+        "mean": 2.71,
+        "std": 0.704,
+        "distribution": {
+          "1": 2,
+          "2": 166,
+          "3": 180,
+          "4": 50,
+          "5": 2
+        }
+      },
+      "terminology": {
+        "n": 400,
+        "mean": 2.808,
+        "std": 0.819,
+        "distribution": {
+          "1": 7,
+          "2": 155,
+          "3": 150,
+          "4": 84,
+          "5": 4
+        }
+      }
+    },
+    "by_language": {
+      "amh": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 3.32,
+            "std": 0.705,
+            "distribution": {
+              "2": 13,
+              "3": 43,
+              "4": 43,
+              "5": 1
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.51,
+            "std": 0.806,
+            "distribution": {
+              "2": 16,
+              "3": 21,
+              "4": 59,
+              "5": 4
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.0,
+            "std": 0.775,
+            "distribution": {
+              "2": 29,
+              "3": 43,
+              "4": 27,
+              "5": 1
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 2.89,
+            "std": 0.937,
+            "distribution": {
+              "1": 4,
+              "2": 36,
+              "3": 29,
+              "4": 29,
+              "5": 2
+            }
+          }
+        }
+      },
+      "hau": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 3.09,
+            "std": 0.602,
+            "distribution": {
+              "2": 14,
+              "3": 63,
+              "4": 23
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 2.7,
+            "std": 0.64,
+            "distribution": {
+              "2": 40,
+              "3": 50,
+              "4": 10
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 2.53,
+            "std": 0.538,
+            "distribution": {
+              "2": 49,
+              "3": 49,
+              "4": 2
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 2.79,
+            "std": 0.711,
+            "distribution": {
+              "2": 38,
+              "3": 45,
+              "4": 17
+            }
+          }
+        }
+      },
+      "ibo": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 3.14,
+            "std": 0.566,
+            "distribution": {
+              "2": 10,
+              "3": 66,
+              "4": 24
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 2.95,
+            "std": 0.887,
+            "distribution": {
+              "2": 40,
+              "3": 27,
+              "4": 31,
+              "5": 2
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 2.63,
+            "std": 0.673,
+            "distribution": {
+              "2": 48,
+              "3": 41,
+              "4": 11
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 2.85,
+            "std": 0.792,
+            "distribution": {
+              "1": 1,
+              "2": 36,
+              "3": 41,
+              "4": 21,
+              "5": 1
+            }
+          }
+        }
+      },
+      "swa": {
+        "dimensions": {
+          "adequacy": {
+            "n": 100,
+            "mean": 3.2,
+            "std": 0.648,
+            "distribution": {
+              "1": 2,
+              "2": 6,
+              "3": 63,
+              "4": 28,
+              "5": 1
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 2.92,
+            "std": 0.913,
+            "distribution": {
+              "1": 2,
+              "2": 36,
+              "3": 34,
+              "4": 24,
+              "5": 4
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 2.68,
+            "std": 0.719,
+            "distribution": {
+              "1": 2,
+              "2": 40,
+              "3": 47,
+              "4": 10,
+              "5": 1
+            }
+          },
+          "terminology": {
+            "n": 100,
+            "mean": 2.7,
+            "std": 0.806,
+            "distribution": {
+              "1": 2,
+              "2": 45,
+              "3": 35,
+              "4": 17,
+              "5": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario3_gemma-3-12b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 147,
+      "A": 52,
+      "tie": 1
+    },
+    "position_bias": {
+      "A_rate": 0.26,
+      "B_rate": 0.735,
+      "tie_rate": 0.005,
+      "decided_bias": 0.4774
+    },
+    "preference": {
+      "human_preferred": 70,
+      "model_preferred": 129,
+      "ties": 1,
+      "human_pref_rate": 0.3518
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "B": 39,
+        "A": 11
+      },
+      "hau": {
+        "B": 35,
+        "A": 15
+      },
+      "ibo": {
+        "B": 34,
+        "A": 16
+      },
+      "swa": {
+        "A": 10,
+        "B": 39,
+        "tie": 1
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario3_llama-3.1-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 143,
+      "A": 57
+    },
+    "position_bias": {
+      "A_rate": 0.285,
+      "B_rate": 0.715,
+      "tie_rate": 0.0,
+      "decided_bias": 0.43
+    },
+    "preference": {
+      "human_preferred": 88,
+      "model_preferred": 112,
+      "ties": 0,
+      "human_pref_rate": 0.44
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 16,
+        "B": 34
+      },
+      "hau": {
+        "B": 37,
+        "A": 13
+      },
+      "ibo": {
+        "B": 35,
+        "A": 15
+      },
+      "swa": {
+        "A": 13,
+        "B": 37
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario3_mistral-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 62,
+      "A": 138
+    },
+    "position_bias": {
+      "A_rate": 0.69,
+      "B_rate": 0.31,
+      "tie_rate": 0.0,
+      "decided_bias": 0.38
+    },
+    "preference": {
+      "human_preferred": 97,
+      "model_preferred": 103,
+      "ties": 0,
+      "human_pref_rate": 0.485
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 31,
+        "B": 19
+      },
+      "hau": {
+        "B": 26,
+        "A": 24
+      },
+      "ibo": {
+        "B": 8,
+        "A": 42
+      },
+      "swa": {
+        "A": 41,
+        "B": 9
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario3_mistral-nemo": {
+    "total": 100,
+    "skipped": 0,
+    "choices": {
+      "A": 22,
+      "B": 78
+    },
+    "position_bias": {
+      "A_rate": 0.22,
+      "B_rate": 0.78,
+      "tie_rate": 0.0,
+      "decided_bias": 0.56
+    },
+    "preference": {
+      "human_preferred": 48,
+      "model_preferred": 52,
+      "ties": 0,
+      "human_pref_rate": 0.48
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 14,
+        "B": 36
+      },
+      "hau": {
+        "A": 8,
+        "B": 42
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario3_qwen-2.5-14b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 116,
+      "A": 84
+    },
+    "position_bias": {
+      "A_rate": 0.42,
+      "B_rate": 0.58,
+      "tie_rate": 0.0,
+      "decided_bias": 0.16
+    },
+    "preference": {
+      "human_preferred": 111,
+      "model_preferred": 89,
+      "ties": 0,
+      "human_pref_rate": 0.555
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 21,
+        "B": 29
+      },
+      "hau": {
+        "B": 27,
+        "A": 23
+      },
+      "ibo": {
+        "B": 32,
+        "A": 18
+      },
+      "swa": {
+        "A": 22,
+        "B": 28
+      }
+    }
+  },
+  "MAFAND-MT@gemini_scenario3_qwen-2.5-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "B": 129,
+      "A": 70,
+      "tie": 1
+    },
+    "position_bias": {
+      "A_rate": 0.35,
+      "B_rate": 0.645,
+      "tie_rate": 0.005,
+      "decided_bias": 0.2965
+    },
+    "preference": {
+      "human_preferred": 82,
+      "model_preferred": 117,
+      "ties": 1,
+      "human_pref_rate": 0.4121
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amh": {
+        "A": 18,
+        "B": 32
+      },
+      "hau": {
+        "B": 31,
+        "A": 19
+      },
+      "ibo": {
+        "B": 32,
+        "A": 18
+      },
+      "swa": {
+        "B": 34,
+        "A": 15,
+        "tie": 1
+      }
+    }
+  },
+  "XLSum@claude_scenario2_gemma-3-12b-it": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "coherence": {
+        "n": 200,
+        "mean": 4.72,
+        "std": 0.576,
+        "distribution": {
+          "2": 1,
+          "3": 10,
+          "4": 33,
+          "5": 156
+        }
+      },
+      "faithfulness": {
+        "n": 200,
+        "mean": 4.985,
+        "std": 0.157,
+        "distribution": {
+          "3": 1,
+          "4": 1,
+          "5": 198
+        }
+      },
+      "fluency": {
+        "n": 200,
+        "mean": 4.91,
+        "std": 0.286,
+        "distribution": {
+          "4": 18,
+          "5": 182
+        }
+      },
+      "informativeness": {
+        "n": 200,
+        "mean": 4.515,
+        "std": 0.616,
+        "distribution": {
+          "2": 1,
+          "3": 10,
+          "4": 74,
+          "5": 115
+        }
+      },
+      "overall": {
+        "n": 200,
+        "mean": 4.87,
+        "std": 0.365,
+        "distribution": {
+          "3": 2,
+          "4": 22,
+          "5": 176
+        }
+      }
+    },
+    "by_language": {
+      "amharic": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.6,
+            "std": 0.6,
+            "distribution": {
+              "3": 3,
+              "4": 14,
+              "5": 33
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.94,
+            "std": 0.237,
+            "distribution": {
+              "4": 3,
+              "5": 47
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 4.52,
+            "std": 0.538,
+            "distribution": {
+              "3": 1,
+              "4": 22,
+              "5": 27
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.88,
+            "std": 0.325,
+            "distribution": {
+              "4": 6,
+              "5": 44
+            }
+          }
+        }
+      },
+      "hausa": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.82,
+            "std": 0.433,
+            "distribution": {
+              "3": 1,
+              "4": 7,
+              "5": 42
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 4.96,
+            "std": 0.28,
+            "distribution": {
+              "3": 1,
+              "5": 49
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.94,
+            "std": 0.237,
+            "distribution": {
+              "4": 3,
+              "5": 47
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 4.28,
+            "std": 0.749,
+            "distribution": {
+              "2": 1,
+              "3": 6,
+              "4": 21,
+              "5": 22
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.82,
+            "std": 0.433,
+            "distribution": {
+              "3": 1,
+              "4": 7,
+              "5": 42
+            }
+          }
+        }
+      },
+      "igbo": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.56,
+            "std": 0.753,
+            "distribution": {
+              "2": 1,
+              "3": 5,
+              "4": 9,
+              "5": 35
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 4.98,
+            "std": 0.14,
+            "distribution": {
+              "4": 1,
+              "5": 49
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.76,
+            "std": 0.427,
+            "distribution": {
+              "4": 12,
+              "5": 38
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 4.62,
+            "std": 0.596,
+            "distribution": {
+              "3": 3,
+              "4": 13,
+              "5": 34
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.8,
+            "std": 0.447,
+            "distribution": {
+              "3": 1,
+              "4": 8,
+              "5": 41
+            }
+          }
+        }
+      },
+      "swahili": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.9,
+            "std": 0.361,
+            "distribution": {
+              "3": 1,
+              "4": 3,
+              "5": 46
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 4.64,
+            "std": 0.48,
+            "distribution": {
+              "4": 18,
+              "5": 32
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 4.98,
+            "std": 0.14,
+            "distribution": {
+              "4": 1,
+              "5": 49
+            }
+          }
+        }
+      }
+    }
+  },
+  "XLSum@claude_scenario2_llama-3.1-8b": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "coherence": {
+        "n": 200,
+        "mean": 4.655,
+        "std": 0.544,
+        "distribution": {
+          "2": 1,
+          "3": 4,
+          "4": 58,
+          "5": 137
+        }
+      },
+      "faithfulness": {
+        "n": 193,
+        "mean": 4.306,
+        "std": 0.805,
+        "distribution": {
+          "1": 2,
+          "2": 4,
+          "3": 18,
+          "4": 78,
+          "5": 91
+        }
+      },
+      "fluency": {
+        "n": 87,
+        "mean": 4.322,
+        "std": 0.467,
+        "distribution": {
+          "4": 59,
+          "5": 28
+        }
+      },
+      "informativeness": {
+        "n": 200,
+        "mean": 4.02,
+        "std": 0.331,
+        "distribution": {
+          "2": 2,
+          "3": 3,
+          "4": 184,
+          "5": 11
+        }
+      },
+      "overall": {
+        "n": 22,
+        "mean": 4.045,
+        "std": 0.366,
+        "distribution": {
+          "3": 1,
+          "4": 19,
+          "5": 2
+        }
+      }
+    },
+    "by_language": {
+      "amharic": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.72,
+            "std": 0.449,
+            "distribution": {
+              "4": 14,
+              "5": 36
+            }
+          },
+          "faithfulness": {
+            "n": 47,
+            "mean": 4.574,
+            "std": 0.494,
+            "distribution": {
+              "4": 20,
+              "5": 27
+            }
+          },
+          "fluency": {
+            "n": 27,
+            "mean": 4.074,
+            "std": 0.262,
+            "distribution": {
+              "4": 25,
+              "5": 2
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 4.14,
+            "std": 0.347,
+            "distribution": {
+              "4": 43,
+              "5": 7
+            }
+          },
+          "overall": {
+            "n": 5,
+            "mean": 4.2,
+            "std": 0.4,
+            "distribution": {
+              "4": 4,
+              "5": 1
+            }
+          }
+        }
+      },
+      "hausa": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.4,
+            "std": 0.632,
+            "distribution": {
+              "3": 4,
+              "4": 22,
+              "5": 24
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 4.04,
+            "std": 1.113,
+            "distribution": {
+              "1": 2,
+              "2": 3,
+              "3": 9,
+              "4": 13,
+              "5": 23
+            }
+          },
+          "fluency": {
+            "n": 26,
+            "mean": 4.462,
+            "std": 0.499,
+            "distribution": {
+              "4": 14,
+              "5": 12
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 3.88,
+            "std": 0.431,
+            "distribution": {
+              "2": 2,
+              "3": 2,
+              "4": 46
+            }
+          },
+          "overall": {
+            "n": 7,
+            "mean": 4.0,
+            "std": 0.0,
+            "distribution": {
+              "4": 7
+            }
+          }
+        }
+      },
+      "igbo": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.82,
+            "std": 0.384,
+            "distribution": {
+              "4": 9,
+              "5": 41
+            }
+          },
+          "faithfulness": {
+            "n": 47,
+            "mean": 4.426,
+            "std": 0.644,
+            "distribution": {
+              "2": 1,
+              "3": 1,
+              "4": 22,
+              "5": 23
+            }
+          },
+          "fluency": {
+            "n": 20,
+            "mean": 4.4,
+            "std": 0.49,
+            "distribution": {
+              "4": 12,
+              "5": 8
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 4.08,
+            "std": 0.271,
+            "distribution": {
+              "4": 46,
+              "5": 4
+            }
+          },
+          "overall": {
+            "n": 4,
+            "mean": 4.25,
+            "std": 0.433,
+            "distribution": {
+              "4": 3,
+              "5": 1
+            }
+          }
+        }
+      },
+      "swahili": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.68,
+            "std": 0.581,
+            "distribution": {
+              "2": 1,
+              "4": 13,
+              "5": 36
+            }
+          },
+          "faithfulness": {
+            "n": 49,
+            "mean": 4.204,
+            "std": 0.699,
+            "distribution": {
+              "3": 8,
+              "4": 23,
+              "5": 18
+            }
+          },
+          "fluency": {
+            "n": 14,
+            "mean": 4.429,
+            "std": 0.495,
+            "distribution": {
+              "4": 8,
+              "5": 6
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 3.98,
+            "std": 0.14,
+            "distribution": {
+              "3": 1,
+              "4": 49
+            }
+          },
+          "overall": {
+            "n": 6,
+            "mean": 3.833,
+            "std": 0.373,
+            "distribution": {
+              "3": 1,
+              "4": 5
+            }
+          }
+        }
+      }
+    }
+  },
+  "XLSum@claude_scenario2_mistral-7b": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "coherence": {
+        "n": 200,
+        "mean": 4.995,
+        "std": 0.071,
+        "distribution": {
+          "4": 1,
+          "5": 199
+        }
+      },
+      "faithfulness": {
+        "n": 200,
+        "mean": 5.0,
+        "std": 0.0,
+        "distribution": {
+          "5": 200
+        }
+      },
+      "fluency": {
+        "n": 192,
+        "mean": 4.911,
+        "std": 0.284,
+        "distribution": {
+          "4": 17,
+          "5": 175
+        }
+      },
+      "informativeness": {
+        "n": 200,
+        "mean": 5.0,
+        "std": 0.0,
+        "distribution": {
+          "5": 200
+        }
+      },
+      "overall": {
+        "n": 167,
+        "mean": 4.952,
+        "std": 0.214,
+        "distribution": {
+          "4": 8,
+          "5": 159
+        }
+      }
+    },
+    "by_language": {
+      "amharic": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "overall": {
+            "n": 48,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 48
+            }
+          }
+        }
+      },
+      "hausa": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "fluency": {
+            "n": 49,
+            "mean": 4.939,
+            "std": 0.24,
+            "distribution": {
+              "4": 3,
+              "5": 46
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "overall": {
+            "n": 39,
+            "mean": 4.949,
+            "std": 0.221,
+            "distribution": {
+              "4": 2,
+              "5": 37
+            }
+          }
+        }
+      },
+      "igbo": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "fluency": {
+            "n": 49,
+            "mean": 4.735,
+            "std": 0.441,
+            "distribution": {
+              "4": 13,
+              "5": 36
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "overall": {
+            "n": 42,
+            "mean": 4.881,
+            "std": 0.324,
+            "distribution": {
+              "4": 5,
+              "5": 37
+            }
+          }
+        }
+      },
+      "swahili": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.98,
+            "std": 0.14,
+            "distribution": {
+              "4": 1,
+              "5": 49
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "fluency": {
+            "n": 44,
+            "mean": 4.977,
+            "std": 0.149,
+            "distribution": {
+              "4": 1,
+              "5": 43
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 50
+            }
+          },
+          "overall": {
+            "n": 38,
+            "mean": 4.974,
+            "std": 0.16,
+            "distribution": {
+              "4": 1,
+              "5": 37
+            }
+          }
+        }
+      }
+    }
+  },
+  "XLSum@claude_scenario2_qwen-2.5-14b": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "coherence": {
+        "n": 200,
+        "mean": 4.14,
+        "std": 0.436,
+        "distribution": {
+          "3": 7,
+          "4": 158,
+          "5": 35
+        }
+      },
+      "faithfulness": {
+        "n": 199,
+        "mean": 4.055,
+        "std": 0.666,
+        "distribution": {
+          "2": 1,
+          "3": 36,
+          "4": 113,
+          "5": 49
+        }
+      },
+      "fluency": {
+        "n": 192,
+        "mean": 4.193,
+        "std": 0.467,
+        "distribution": {
+          "3": 6,
+          "4": 143,
+          "5": 43
+        }
+      },
+      "informativeness": {
+        "n": 200,
+        "mean": 3.51,
+        "std": 0.538,
+        "distribution": {
+          "2": 3,
+          "3": 93,
+          "4": 103,
+          "5": 1
+        }
+      },
+      "overall": {
+        "n": 192,
+        "mean": 3.505,
+        "std": 0.52,
+        "distribution": {
+          "2": 1,
+          "3": 94,
+          "4": 96,
+          "5": 1
+        }
+      }
+    },
+    "by_language": {
+      "amharic": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.18,
+            "std": 0.384,
+            "distribution": {
+              "4": 41,
+              "5": 9
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 4.14,
+            "std": 0.566,
+            "distribution": {
+              "3": 5,
+              "4": 33,
+              "5": 12
+            }
+          },
+          "fluency": {
+            "n": 48,
+            "mean": 4.146,
+            "std": 0.353,
+            "distribution": {
+              "4": 41,
+              "5": 7
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 3.36,
+            "std": 0.48,
+            "distribution": {
+              "3": 32,
+              "4": 18
+            }
+          },
+          "overall": {
+            "n": 48,
+            "mean": 3.354,
+            "std": 0.478,
+            "distribution": {
+              "3": 31,
+              "4": 17
+            }
+          }
+        }
+      },
+      "hausa": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.06,
+            "std": 0.465,
+            "distribution": {
+              "3": 4,
+              "4": 39,
+              "5": 7
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 4.04,
+            "std": 0.824,
+            "distribution": {
+              "2": 1,
+              "3": 13,
+              "4": 19,
+              "5": 17
+            }
+          },
+          "fluency": {
+            "n": 49,
+            "mean": 4.184,
+            "std": 0.481,
+            "distribution": {
+              "3": 2,
+              "4": 36,
+              "5": 11
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 3.4,
+            "std": 0.632,
+            "distribution": {
+              "2": 3,
+              "3": 25,
+              "4": 21,
+              "5": 1
+            }
+          },
+          "overall": {
+            "n": 49,
+            "mean": 3.429,
+            "std": 0.571,
+            "distribution": {
+              "2": 1,
+              "3": 27,
+              "4": 20,
+              "5": 1
+            }
+          }
+        }
+      },
+      "igbo": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.0,
+            "std": 0.283,
+            "distribution": {
+              "3": 2,
+              "4": 46,
+              "5": 2
+            }
+          },
+          "faithfulness": {
+            "n": 49,
+            "mean": 3.918,
+            "std": 0.634,
+            "distribution": {
+              "3": 12,
+              "4": 29,
+              "5": 8
+            }
+          },
+          "fluency": {
+            "n": 45,
+            "mean": 4.0,
+            "std": 0.298,
+            "distribution": {
+              "3": 2,
+              "4": 41,
+              "5": 2
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 3.64,
+            "std": 0.48,
+            "distribution": {
+              "3": 18,
+              "4": 32
+            }
+          },
+          "overall": {
+            "n": 45,
+            "mean": 3.6,
+            "std": 0.49,
+            "distribution": {
+              "3": 18,
+              "4": 27
+            }
+          }
+        }
+      },
+      "swahili": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.32,
+            "std": 0.508,
+            "distribution": {
+              "3": 1,
+              "4": 32,
+              "5": 17
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 4.12,
+            "std": 0.588,
+            "distribution": {
+              "3": 6,
+              "4": 32,
+              "5": 12
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.42,
+            "std": 0.569,
+            "distribution": {
+              "3": 2,
+              "4": 25,
+              "5": 23
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 3.64,
+            "std": 0.48,
+            "distribution": {
+              "3": 18,
+              "4": 32
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.64,
+            "std": 0.48,
+            "distribution": {
+              "3": 18,
+              "4": 32
+            }
+          }
+        }
+      }
+    }
+  },
+  "XLSum@claude_scenario2_qwen-2.5-7b": {
+    "total": 200,
+    "valid": 200,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "coherence": {
+        "n": 200,
+        "mean": 4.13,
+        "std": 0.404,
+        "distribution": {
+          "3": 5,
+          "4": 164,
+          "5": 31
+        }
+      },
+      "faithfulness": {
+        "n": 200,
+        "mean": 3.72,
+        "std": 0.502,
+        "distribution": {
+          "2": 4,
+          "3": 49,
+          "4": 146,
+          "5": 1
+        }
+      },
+      "fluency": {
+        "n": 200,
+        "mean": 4.275,
+        "std": 0.509,
+        "distribution": {
+          "3": 6,
+          "4": 133,
+          "5": 61
+        }
+      },
+      "informativeness": {
+        "n": 200,
+        "mean": 3.765,
+        "std": 0.424,
+        "distribution": {
+          "3": 47,
+          "4": 153
+        }
+      },
+      "overall": {
+        "n": 200,
+        "mean": 3.7,
+        "std": 0.458,
+        "distribution": {
+          "3": 60,
+          "4": 140
+        }
+      }
+    },
+    "by_language": {
+      "amharic": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.22,
+            "std": 0.414,
+            "distribution": {
+              "4": 39,
+              "5": 11
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 3.9,
+            "std": 0.3,
+            "distribution": {
+              "3": 5,
+              "4": 45
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.56,
+            "std": 0.496,
+            "distribution": {
+              "4": 22,
+              "5": 28
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 3.88,
+            "std": 0.325,
+            "distribution": {
+              "3": 6,
+              "4": 44
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.9,
+            "std": 0.3,
+            "distribution": {
+              "3": 5,
+              "4": 45
+            }
+          }
+        }
+      },
+      "hausa": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.16,
+            "std": 0.367,
+            "distribution": {
+              "4": 42,
+              "5": 8
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 3.48,
+            "std": 0.608,
+            "distribution": {
+              "2": 3,
+              "3": 20,
+              "4": 27
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.24,
+            "std": 0.512,
+            "distribution": {
+              "3": 2,
+              "4": 34,
+              "5": 14
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 3.58,
+            "std": 0.494,
+            "distribution": {
+              "3": 21,
+              "4": 29
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.5,
+            "std": 0.5,
+            "distribution": {
+              "3": 25,
+              "4": 25
+            }
+          }
+        }
+      },
+      "igbo": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 4.16,
+            "std": 0.418,
+            "distribution": {
+              "3": 1,
+              "4": 40,
+              "5": 9
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 3.84,
+            "std": 0.418,
+            "distribution": {
+              "3": 9,
+              "4": 40,
+              "5": 1
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.26,
+            "std": 0.522,
+            "distribution": {
+              "3": 2,
+              "4": 33,
+              "5": 15
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 3.8,
+            "std": 0.4,
+            "distribution": {
+              "3": 10,
+              "4": 40
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.78,
+            "std": 0.414,
+            "distribution": {
+              "3": 11,
+              "4": 39
+            }
+          }
+        }
+      },
+      "swahili": {
+        "dimensions": {
+          "coherence": {
+            "n": 50,
+            "mean": 3.98,
+            "std": 0.374,
+            "distribution": {
+              "3": 4,
+              "4": 43,
+              "5": 3
+            }
+          },
+          "faithfulness": {
+            "n": 50,
+            "mean": 3.66,
+            "std": 0.514,
+            "distribution": {
+              "2": 1,
+              "3": 15,
+              "4": 34
+            }
+          },
+          "fluency": {
+            "n": 50,
+            "mean": 4.04,
+            "std": 0.344,
+            "distribution": {
+              "3": 2,
+              "4": 44,
+              "5": 4
+            }
+          },
+          "informativeness": {
+            "n": 50,
+            "mean": 3.8,
+            "std": 0.4,
+            "distribution": {
+              "3": 10,
+              "4": 40
+            }
+          },
+          "overall": {
+            "n": 50,
+            "mean": 3.62,
+            "std": 0.485,
+            "distribution": {
+              "3": 19,
+              "4": 31
+            }
+          }
+        }
+      }
+    }
+  },
+  "XLSum@claude_scenario3_gemma-3-12b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 95,
+      "B": 105
+    },
+    "position_bias": {
+      "A_rate": 0.475,
+      "B_rate": 0.525,
+      "tie_rate": 0.0,
+      "decided_bias": 0.05
+    },
+    "preference": {
+      "human_preferred": 8,
+      "model_preferred": 192,
+      "ties": 0,
+      "human_pref_rate": 0.04
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amharic": {
+        "B": 27,
+        "A": 23
+      },
+      "hausa": {
+        "A": 21,
+        "B": 29
+      },
+      "igbo": {
+        "A": 23,
+        "B": 27
+      },
+      "swahili": {
+        "B": 22,
+        "A": 28
+      }
+    }
+  },
+  "XLSum@claude_scenario3_llama-3.1-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 94,
+      "B": 106
+    },
+    "position_bias": {
+      "A_rate": 0.47,
+      "B_rate": 0.53,
+      "tie_rate": 0.0,
+      "decided_bias": 0.06
+    },
+    "preference": {
+      "human_preferred": 11,
+      "model_preferred": 189,
+      "ties": 0,
+      "human_pref_rate": 0.055
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amharic": {
+        "B": 27,
+        "A": 23
+      },
+      "hausa": {
+        "A": 19,
+        "B": 31
+      },
+      "igbo": {
+        "A": 24,
+        "B": 26
+      },
+      "swahili": {
+        "B": 22,
+        "A": 28
+      }
+    }
+  },
+  "XLSum@claude_scenario3_mistral-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 147,
+      "B": 53
+    },
+    "position_bias": {
+      "A_rate": 0.735,
+      "B_rate": 0.265,
+      "tie_rate": 0.0,
+      "decided_bias": 0.47
+    },
+    "preference": {
+      "human_preferred": 46,
+      "model_preferred": 154,
+      "ties": 0,
+      "human_pref_rate": 0.23
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amharic": {
+        "A": 46,
+        "B": 4
+      },
+      "hausa": {
+        "A": 33,
+        "B": 17
+      },
+      "igbo": {
+        "A": 36,
+        "B": 14
+      },
+      "swahili": {
+        "B": 18,
+        "A": 32
+      }
+    }
+  },
+  "XLSum@claude_scenario3_qwen-2.5-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 101,
+      "B": 99
+    },
+    "position_bias": {
+      "A_rate": 0.505,
+      "B_rate": 0.495,
+      "tie_rate": 0.0,
+      "decided_bias": 0.01
+    },
+    "preference": {
+      "human_preferred": 14,
+      "model_preferred": 186,
+      "ties": 0,
+      "human_pref_rate": 0.07
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amharic": {
+        "A": 27,
+        "B": 23
+      },
+      "hausa": {
+        "A": 20,
+        "B": 30
+      },
+      "igbo": {
+        "A": 26,
+        "B": 24
+      },
+      "swahili": {
+        "B": 22,
+        "A": 28
+      }
+    }
+  },
+  "XLSum@gemini_scenario2_gemma-3-12b-it": {
+    "total": 400,
+    "valid": 400,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "coherence": {
+        "n": 400,
+        "mean": 4.122,
+        "std": 1.055,
+        "distribution": {
+          "1": 14,
+          "2": 13,
+          "3": 78,
+          "4": 100,
+          "5": 195
+        }
+      },
+      "faithfulness": {
+        "n": 400,
+        "mean": 4.6,
+        "std": 0.922,
+        "distribution": {
+          "1": 14,
+          "2": 7,
+          "3": 17,
+          "4": 49,
+          "5": 313
+        }
+      },
+      "fluency": {
+        "n": 400,
+        "mean": 4.635,
+        "std": 0.69,
+        "distribution": {
+          "1": 2,
+          "2": 9,
+          "3": 10,
+          "4": 91,
+          "5": 288
+        }
+      },
+      "informativeness": {
+        "n": 400,
+        "mean": 3.928,
+        "std": 1.232,
+        "distribution": {
+          "1": 5,
+          "2": 79,
+          "3": 52,
+          "4": 68,
+          "5": 196
+        }
+      },
+      "overall": {
+        "n": 400,
+        "mean": 4.225,
+        "std": 1.084,
+        "distribution": {
+          "1": 14,
+          "2": 15,
+          "3": 71,
+          "4": 67,
+          "5": 233
+        }
+      }
+    },
+    "by_language": {
+      "amharic": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 4.06,
+            "std": 1.018,
+            "distribution": {
+              "1": 2,
+              "2": 5,
+              "3": 22,
+              "4": 27,
+              "5": 44
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 4.74,
+            "std": 0.795,
+            "distribution": {
+              "1": 3,
+              "3": 4,
+              "4": 6,
+              "5": 87
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.72,
+            "std": 0.584,
+            "distribution": {
+              "1": 1,
+              "3": 1,
+              "4": 22,
+              "5": 76
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 4.01,
+            "std": 1.196,
+            "distribution": {
+              "1": 2,
+              "2": 15,
+              "3": 14,
+              "4": 18,
+              "5": 51
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 4.32,
+            "std": 0.979,
+            "distribution": {
+              "1": 2,
+              "2": 3,
+              "3": 16,
+              "4": 19,
+              "5": 60
+            }
+          }
+        }
+      },
+      "hausa": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 4.33,
+            "std": 0.917,
+            "distribution": {
+              "1": 1,
+              "2": 4,
+              "3": 13,
+              "4": 25,
+              "5": 57
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 4.53,
+            "std": 0.899,
+            "distribution": {
+              "1": 2,
+              "2": 3,
+              "3": 7,
+              "4": 16,
+              "5": 72
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.76,
+            "std": 0.472,
+            "distribution": {
+              "3": 2,
+              "4": 20,
+              "5": 78
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 3.84,
+            "std": 1.214,
+            "distribution": {
+              "1": 1,
+              "2": 20,
+              "3": 17,
+              "4": 18,
+              "5": 44
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 4.24,
+            "std": 0.991,
+            "distribution": {
+              "1": 1,
+              "2": 4,
+              "3": 22,
+              "4": 16,
+              "5": 57
+            }
+          }
+        }
+      },
+      "igbo": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 3.82,
+            "std": 1.169,
+            "distribution": {
+              "1": 8,
+              "2": 3,
+              "3": 22,
+              "4": 33,
+              "5": 34
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 4.47,
+            "std": 1.118,
+            "distribution": {
+              "1": 7,
+              "2": 1,
+              "3": 5,
+              "4": 12,
+              "5": 75
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.19,
+            "std": 0.913,
+            "distribution": {
+              "1": 1,
+              "2": 7,
+              "3": 7,
+              "4": 42,
+              "5": 43
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 3.93,
+            "std": 1.243,
+            "distribution": {
+              "1": 2,
+              "2": 20,
+              "3": 9,
+              "4": 21,
+              "5": 48
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 4.09,
+            "std": 1.297,
+            "distribution": {
+              "1": 9,
+              "2": 5,
+              "3": 11,
+              "4": 18,
+              "5": 57
+            }
+          }
+        }
+      },
+      "swahili": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 4.28,
+            "std": 1.021,
+            "distribution": {
+              "1": 3,
+              "2": 1,
+              "3": 21,
+              "4": 15,
+              "5": 60
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 4.66,
+            "std": 0.815,
+            "distribution": {
+              "1": 2,
+              "2": 3,
+              "3": 1,
+              "4": 15,
+              "5": 79
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.87,
+            "std": 0.483,
+            "distribution": {
+              "2": 2,
+              "4": 7,
+              "5": 91
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 3.93,
+            "std": 1.267,
+            "distribution": {
+              "2": 24,
+              "3": 12,
+              "4": 11,
+              "5": 53
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 4.25,
+            "std": 1.023,
+            "distribution": {
+              "1": 2,
+              "2": 3,
+              "3": 22,
+              "4": 14,
+              "5": 59
+            }
+          }
+        }
+      }
+    }
+  },
+  "XLSum@gemini_scenario2_llama-3.1-8b": {
+    "total": 400,
+    "valid": 400,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "coherence": {
+        "n": 400,
+        "mean": 4.115,
+        "std": 1.123,
+        "distribution": {
+          "1": 25,
+          "2": 8,
+          "3": 58,
+          "4": 114,
+          "5": 195
+        }
+      },
+      "faithfulness": {
+        "n": 388,
+        "mean": 3.892,
+        "std": 1.45,
+        "distribution": {
+          "1": 65,
+          "2": 9,
+          "3": 14,
+          "4": 115,
+          "5": 185
+        }
+      },
+      "fluency": {
+        "n": 194,
+        "mean": 4.206,
+        "std": 0.441,
+        "distribution": {
+          "2": 1,
+          "4": 151,
+          "5": 42
+        }
+      },
+      "informativeness": {
+        "n": 400,
+        "mean": 3.683,
+        "std": 0.878,
+        "distribution": {
+          "2": 75,
+          "3": 13,
+          "4": 276,
+          "5": 36
+        }
+      },
+      "overall": {
+        "n": 37,
+        "mean": 3.838,
+        "std": 0.945,
+        "distribution": {
+          "1": 1,
+          "2": 4,
+          "3": 2,
+          "4": 23,
+          "5": 7
+        }
+      }
+    },
+    "by_language": {
+      "amharic": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 4.65,
+            "std": 0.497,
+            "distribution": {
+              "3": 1,
+              "4": 33,
+              "5": 66
+            }
+          },
+          "faithfulness": {
+            "n": 95,
+            "mean": 4.695,
+            "std": 0.582,
+            "distribution": {
+              "1": 1,
+              "4": 25,
+              "5": 69
+            }
+          },
+          "fluency": {
+            "n": 56,
+            "mean": 4.125,
+            "std": 0.331,
+            "distribution": {
+              "4": 49,
+              "5": 7
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 4.2,
+            "std": 0.469,
+            "distribution": {
+              "2": 1,
+              "4": 77,
+              "5": 22
+            }
+          },
+          "overall": {
+            "n": 15,
+            "mean": 4.267,
+            "std": 0.442,
+            "distribution": {
+              "4": 11,
+              "5": 4
+            }
+          }
+        }
+      },
+      "hausa": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 3.74,
+            "std": 1.222,
+            "distribution": {
+              "1": 11,
+              "2": 1,
+              "3": 22,
+              "4": 35,
+              "5": 31
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 3.5,
+            "std": 1.628,
+            "distribution": {
+              "1": 26,
+              "2": 3,
+              "3": 5,
+              "4": 27,
+              "5": 39
+            }
+          },
+          "fluency": {
+            "n": 44,
+            "mean": 4.114,
+            "std": 0.317,
+            "distribution": {
+              "4": 39,
+              "5": 5
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 3.37,
+            "std": 0.934,
+            "distribution": {
+              "2": 31,
+              "3": 2,
+              "4": 66,
+              "5": 1
+            }
+          },
+          "overall": {
+            "n": 7,
+            "mean": 3.0,
+            "std": 0.926,
+            "distribution": {
+              "2": 3,
+              "3": 1,
+              "4": 3
+            }
+          }
+        }
+      },
+      "igbo": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 4.02,
+            "std": 1.208,
+            "distribution": {
+              "1": 6,
+              "2": 6,
+              "3": 18,
+              "4": 20,
+              "5": 50
+            }
+          },
+          "faithfulness": {
+            "n": 97,
+            "mean": 3.856,
+            "std": 1.421,
+            "distribution": {
+              "1": 15,
+              "2": 4,
+              "3": 4,
+              "4": 31,
+              "5": 43
+            }
+          },
+          "fluency": {
+            "n": 43,
+            "mean": 4.209,
+            "std": 0.407,
+            "distribution": {
+              "4": 34,
+              "5": 9
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 3.64,
+            "std": 0.878,
+            "distribution": {
+              "2": 18,
+              "3": 9,
+              "4": 64,
+              "5": 9
+            }
+          }
+        }
+      },
+      "swahili": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 4.05,
+            "std": 1.186,
+            "distribution": {
+              "1": 8,
+              "2": 1,
+              "3": 17,
+              "4": 26,
+              "5": 48
+            }
+          },
+          "faithfulness": {
+            "n": 96,
+            "mean": 3.542,
+            "std": 1.561,
+            "distribution": {
+              "1": 23,
+              "2": 2,
+              "3": 5,
+              "4": 32,
+              "5": 34
+            }
+          },
+          "fluency": {
+            "n": 51,
+            "mean": 4.373,
+            "std": 0.593,
+            "distribution": {
+              "2": 1,
+              "4": 29,
+              "5": 21
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 3.52,
+            "std": 0.911,
+            "distribution": {
+              "2": 25,
+              "3": 2,
+              "4": 69,
+              "5": 4
+            }
+          },
+          "overall": {
+            "n": 15,
+            "mean": 3.8,
+            "std": 1.046,
+            "distribution": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 9,
+              "5": 3
+            }
+          }
+        }
+      }
+    }
+  },
+  "XLSum@gemini_scenario2_mistral-7b": {
+    "total": 400,
+    "valid": 400,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "coherence": {
+        "n": 400,
+        "mean": 4.995,
+        "std": 0.071,
+        "distribution": {
+          "4": 2,
+          "5": 398
+        }
+      },
+      "faithfulness": {
+        "n": 400,
+        "mean": 5.0,
+        "std": 0.0,
+        "distribution": {
+          "5": 400
+        }
+      },
+      "fluency": {
+        "n": 389,
+        "mean": 4.866,
+        "std": 0.34,
+        "distribution": {
+          "4": 52,
+          "5": 337
+        }
+      },
+      "informativeness": {
+        "n": 400,
+        "mean": 4.995,
+        "std": 0.071,
+        "distribution": {
+          "4": 2,
+          "5": 398
+        }
+      },
+      "overall": {
+        "n": 335,
+        "mean": 4.919,
+        "std": 0.272,
+        "distribution": {
+          "4": 27,
+          "5": 308
+        }
+      }
+    },
+    "by_language": {
+      "amharic": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 100
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 100
+            }
+          },
+          "fluency": {
+            "n": 96,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 96
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 100
+            }
+          },
+          "overall": {
+            "n": 91,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 91
+            }
+          }
+        }
+      },
+      "hausa": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 4.99,
+            "std": 0.099,
+            "distribution": {
+              "4": 1,
+              "5": 99
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 100
+            }
+          },
+          "fluency": {
+            "n": 98,
+            "mean": 4.867,
+            "std": 0.339,
+            "distribution": {
+              "4": 13,
+              "5": 85
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 4.99,
+            "std": 0.099,
+            "distribution": {
+              "4": 1,
+              "5": 99
+            }
+          },
+          "overall": {
+            "n": 85,
+            "mean": 4.894,
+            "std": 0.308,
+            "distribution": {
+              "4": 9,
+              "5": 76
+            }
+          }
+        }
+      },
+      "igbo": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 100
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 100
+            }
+          },
+          "fluency": {
+            "n": 97,
+            "mean": 4.66,
+            "std": 0.474,
+            "distribution": {
+              "4": 33,
+              "5": 64
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 100
+            }
+          },
+          "overall": {
+            "n": 79,
+            "mean": 4.785,
+            "std": 0.411,
+            "distribution": {
+              "4": 17,
+              "5": 62
+            }
+          }
+        }
+      },
+      "swahili": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 4.99,
+            "std": 0.099,
+            "distribution": {
+              "4": 1,
+              "5": 99
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 5.0,
+            "std": 0.0,
+            "distribution": {
+              "5": 100
+            }
+          },
+          "fluency": {
+            "n": 98,
+            "mean": 4.939,
+            "std": 0.24,
+            "distribution": {
+              "4": 6,
+              "5": 92
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 4.99,
+            "std": 0.099,
+            "distribution": {
+              "4": 1,
+              "5": 99
+            }
+          },
+          "overall": {
+            "n": 80,
+            "mean": 4.987,
+            "std": 0.111,
+            "distribution": {
+              "4": 1,
+              "5": 79
+            }
+          }
+        }
+      }
+    }
+  },
+  "XLSum@gemini_scenario2_qwen-2.5-7b": {
+    "total": 400,
+    "valid": 400,
+    "unparseable": 0,
+    "skipped": 0,
+    "dimensions": {
+      "coherence": {
+        "n": 400,
+        "mean": 3.98,
+        "std": 0.524,
+        "distribution": {
+          "1": 1,
+          "2": 10,
+          "3": 23,
+          "4": 328,
+          "5": 38
+        }
+      },
+      "faithfulness": {
+        "n": 400,
+        "mean": 3.303,
+        "std": 0.878,
+        "distribution": {
+          "1": 9,
+          "2": 85,
+          "3": 82,
+          "4": 224
+        }
+      },
+      "fluency": {
+        "n": 400,
+        "mean": 4.072,
+        "std": 0.536,
+        "distribution": {
+          "2": 4,
+          "3": 32,
+          "4": 295,
+          "5": 69
+        }
+      },
+      "informativeness": {
+        "n": 400,
+        "mean": 3.535,
+        "std": 0.582,
+        "distribution": {
+          "2": 18,
+          "3": 150,
+          "4": 232
+        }
+      },
+      "overall": {
+        "n": 400,
+        "mean": 3.455,
+        "std": 0.598,
+        "distribution": {
+          "2": 22,
+          "3": 174,
+          "4": 204
+        }
+      }
+    },
+    "by_language": {
+      "amharic": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 4.17,
+            "std": 0.47,
+            "distribution": {
+              "3": 4,
+              "4": 75,
+              "5": 21
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 3.4,
+            "std": 0.927,
+            "distribution": {
+              "1": 4,
+              "2": 19,
+              "3": 10,
+              "4": 67
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.38,
+            "std": 0.506,
+            "distribution": {
+              "3": 1,
+              "4": 60,
+              "5": 39
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 3.62,
+            "std": 0.562,
+            "distribution": {
+              "2": 4,
+              "3": 30,
+              "4": 66
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.64,
+            "std": 0.557,
+            "distribution": {
+              "2": 4,
+              "3": 28,
+              "4": 68
+            }
+          }
+        }
+      },
+      "hausa": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 3.92,
+            "std": 0.542,
+            "distribution": {
+              "2": 4,
+              "3": 7,
+              "4": 82,
+              "5": 7
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 3.23,
+            "std": 0.915,
+            "distribution": {
+              "1": 2,
+              "2": 27,
+              "3": 17,
+              "4": 54
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.98,
+            "std": 0.529,
+            "distribution": {
+              "2": 2,
+              "3": 9,
+              "4": 78,
+              "5": 11
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 3.52,
+            "std": 0.608,
+            "distribution": {
+              "2": 6,
+              "3": 36,
+              "4": 58
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.41,
+            "std": 0.602,
+            "distribution": {
+              "2": 6,
+              "3": 47,
+              "4": 47
+            }
+          }
+        }
+      },
+      "igbo": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 3.95,
+            "std": 0.572,
+            "distribution": {
+              "1": 1,
+              "2": 3,
+              "3": 4,
+              "4": 84,
+              "5": 8
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 3.37,
+            "std": 0.757,
+            "distribution": {
+              "1": 1,
+              "2": 14,
+              "3": 32,
+              "4": 53
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 4.0,
+            "std": 0.49,
+            "distribution": {
+              "3": 12,
+              "4": 76,
+              "5": 12
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 3.55,
+            "std": 0.536,
+            "distribution": {
+              "2": 2,
+              "3": 41,
+              "4": 57
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.42,
+            "std": 0.569,
+            "distribution": {
+              "2": 4,
+              "3": 50,
+              "4": 46
+            }
+          }
+        }
+      },
+      "swahili": {
+        "dimensions": {
+          "coherence": {
+            "n": 100,
+            "mean": 3.88,
+            "std": 0.453,
+            "distribution": {
+              "2": 3,
+              "3": 8,
+              "4": 87,
+              "5": 2
+            }
+          },
+          "faithfulness": {
+            "n": 100,
+            "mean": 3.21,
+            "std": 0.887,
+            "distribution": {
+              "1": 2,
+              "2": 25,
+              "3": 23,
+              "4": 50
+            }
+          },
+          "fluency": {
+            "n": 100,
+            "mean": 3.93,
+            "std": 0.495,
+            "distribution": {
+              "2": 2,
+              "3": 10,
+              "4": 81,
+              "5": 7
+            }
+          },
+          "informativeness": {
+            "n": 100,
+            "mean": 3.45,
+            "std": 0.606,
+            "distribution": {
+              "2": 6,
+              "3": 43,
+              "4": 51
+            }
+          },
+          "overall": {
+            "n": 100,
+            "mean": 3.35,
+            "std": 0.622,
+            "distribution": {
+              "2": 8,
+              "3": 49,
+              "4": 43
+            }
+          }
+        }
+      }
+    }
+  },
+  "XLSum@gemini_scenario3_gemma-3-12b-it": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 103,
+      "B": 97
+    },
+    "position_bias": {
+      "A_rate": 0.515,
+      "B_rate": 0.485,
+      "tie_rate": 0.0,
+      "decided_bias": 0.03
+    },
+    "preference": {
+      "human_preferred": 0,
+      "model_preferred": 200,
+      "ties": 0,
+      "human_pref_rate": 0.0
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amharic": {
+        "B": 25,
+        "A": 25
+      },
+      "hausa": {
+        "A": 25,
+        "B": 25
+      },
+      "igbo": {
+        "A": 24,
+        "B": 26
+      },
+      "swahili": {
+        "B": 21,
+        "A": 29
+      }
+    }
+  },
+  "XLSum@gemini_scenario3_llama-3.1-8b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 103,
+      "B": 97
+    },
+    "position_bias": {
+      "A_rate": 0.515,
+      "B_rate": 0.485,
+      "tie_rate": 0.0,
+      "decided_bias": 0.03
+    },
+    "preference": {
+      "human_preferred": 0,
+      "model_preferred": 200,
+      "ties": 0,
+      "human_pref_rate": 0.0
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amharic": {
+        "B": 25,
+        "A": 25
+      },
+      "hausa": {
+        "A": 25,
+        "B": 25
+      },
+      "igbo": {
+        "A": 24,
+        "B": 26
+      },
+      "swahili": {
+        "B": 21,
+        "A": 29
+      }
+    }
+  },
+  "XLSum@gemini_scenario3_mistral-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 131,
+      "B": 69
+    },
+    "position_bias": {
+      "A_rate": 0.655,
+      "B_rate": 0.345,
+      "tie_rate": 0.0,
+      "decided_bias": 0.31
+    },
+    "preference": {
+      "human_preferred": 28,
+      "model_preferred": 172,
+      "ties": 0,
+      "human_pref_rate": 0.14
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amharic": {
+        "B": 17,
+        "A": 33
+      },
+      "hausa": {
+        "A": 32,
+        "B": 18
+      },
+      "igbo": {
+        "A": 35,
+        "B": 15
+      },
+      "swahili": {
+        "B": 19,
+        "A": 31
+      }
+    }
+  },
+  "XLSum@gemini_scenario3_qwen-2.5-7b": {
+    "total": 200,
+    "skipped": 0,
+    "choices": {
+      "A": 104,
+      "B": 96
+    },
+    "position_bias": {
+      "A_rate": 0.52,
+      "B_rate": 0.48,
+      "tie_rate": 0.0,
+      "decided_bias": 0.04
+    },
+    "preference": {
+      "human_preferred": 1,
+      "model_preferred": 199,
+      "ties": 0,
+      "human_pref_rate": 0.005
+    },
+    "unparseable_rate": 0.0,
+    "by_language": {
+      "amharic": {
+        "B": 25,
+        "A": 25
+      },
+      "hausa": {
+        "A": 26,
+        "B": 24
+      },
+      "igbo": {
+        "A": 24,
+        "B": 26
+      },
+      "swahili": {
+        "B": 21,
+        "A": 29
+      }
+    }
+  }
+}
