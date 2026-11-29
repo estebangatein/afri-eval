@@ -19,7 +19,8 @@ For AfriXNLI we additionally include AfroBench's released GPT-5 outputs, which
 used the same template. We re-judge the Gemini outputs for the same 1{,}000 items in
 the same run, so every comparison is paired by item and judge. Candidate order
 (A/B) is identical across systems for a given item, so position bias does not
-confound the system comparison. Claude outputs were collected through the
+confound the system comparison. The robustness run uses 22 of the 24 judges
+(the AfriqueQwen-14B and Mixtral-8x7B jobs failed and were not rerun). Claude outputs were collected through the
 Claude.ai interface (default sampling, no tools or extended thinking), with
 8--100 independent items per conversation.
 
@@ -93,8 +94,3 @@ per call, which produced shorter answers on open-ended tasks.
 % systems and to the full language set would separate judge behaviour from output
 % quality more completely.
 
-% ---------------------------------------------------------------------
-% NOTE (not for the paper): two judges are missing from the robustness run:
-% afroqwen-14b and mixtral-8x7b. Either rerun them, or say "22 of the 24 judges"
-% in the methodology paragraph.
-% ---------------------------------------------------------------------
