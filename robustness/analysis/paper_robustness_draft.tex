@@ -1,7 +1,6 @@
 % =====================================================================
 % Robustness check: draft text for the ACL paper (29 Nov 2026)
-% Numbers come from robustness_analysis.ipynb (22 judges; AfriqueQwen-14B and
-% Mixtral-8x7B missing from the robustness run, see note at the end).
+% Numbers come from robustness_analysis.ipynb (all 24 judges).
 % Each block says where it goes. Edit freely.
 % =====================================================================
 
@@ -19,8 +18,7 @@ For AfriXNLI we additionally include AfroBench's released GPT-5 outputs, which
 used the same template. We re-judge the Gemini outputs for the same 1{,}000 items in
 the same run, so every comparison is paired by item and judge. Candidate order
 (A/B) is identical across systems for a given item, so position bias does not
-confound the system comparison. The robustness run uses 22 of the 24 judges
-(the AfriqueQwen-14B and Mixtral-8x7B jobs failed and were not rerun). Claude outputs were collected through the
+confound the system comparison. All 24 judges are used. Claude outputs were collected through the
 Claude.ai interface (default sampling, no tools or extended thinking), with
 8--100 independent items per conversation.
 
@@ -32,17 +30,17 @@ Table~\ref{tab:robustness} compares human-preference rates when the evaluated
 system is Gemini or Claude, using the same items and the same low-bias judges.
 The task-type divide is preserved. On math, summarization and NLI, low-bias
 judges almost never prefer the human reference, whichever system they judge
-(AfriMGSM 6.8\% vs 5.6\%, XLSum 0.5\% vs 4.0\%, AfriXNLI 9.5\% vs 12.5\%; GPT-5 on
-AfriXNLI 7.5\%). The ranking of datasets by human preference agrees across
+(AfriMGSM 7.0\% vs 7.1\%, XLSum 0.5\% vs 4.8\%, AfriXNLI 11.2\% vs 13.4\%; GPT-5 on
+AfriXNLI 11.4\%). The ranking of datasets by human preference agrees across
 systems (Spearman $\rho = 0.90$). Position bias is likewise a property of the task
 rather than of the evaluated system: per-judge, per-dataset bias correlates at
-$\rho = 0.85$ between the two systems. In Scenario~2, both systems' XLSum summaries
-are rated well above the human reference on every dimension (overall +1.10 for
-Gemini, +0.96 for Claude), and MAFAND-MT differences stay small for both
-(at most +0.41). The magnitude of the effect, however, depends on the evaluated system for
+$\rho = 0.83$ between the two systems. In Scenario~2, both systems' XLSum summaries
+are rated well above the human reference on every dimension (overall +1.06 for
+Gemini, +0.92 for Claude), and MAFAND-MT differences stay small for both
+(at most +0.39). The magnitude of the effect, however, depends on the evaluated system for
 short-answer and subjective tasks. On AfriSenti, judges favour the human label
 in 43.5\% of comparisons against Gemini but only 15.2\% against Claude. On
-MAFAND-MT the share drops from 37.7\% to 28.0\% (both paired Wilcoxon $p < 0.01$).
+MAFAND-MT the share drops from 38.2\% to 30.3\% (both paired Wilcoxon $p < 0.01$).
 Claude's XLSum summaries are less than half as long as Gemini's, yet judges
 still prefer them over the human reference, so the summarization result is not a
 length artefact.
@@ -55,11 +53,11 @@ length artefact.
 \toprule
 \textbf{Dataset} & \textbf{Gemini (main)} & \textbf{Gemini (subset)} & \textbf{Claude} \\
 \midrule
-AfriXNLI  & 14.1 & 9.5  & 12.5 \\
+AfriXNLI  & 14.1 & 11.2 & 13.4 \\
 AfriSenti & --   & 43.5 & 15.2 \\
-MAFAND-MT & 46.3 & 37.7 & 28.0 \\
-AfriMGSM  & 5.1  & 6.8  & 5.6 \\
-XLSum     & 3.6  & 0.5  & 4.0 \\
+MAFAND-MT & 46.3 & 38.2 & 30.3 \\
+AfriMGSM  & 5.1  & 7.0  & 7.1 \\
+XLSum     & 3.6  & 0.5  & 4.8 \\
 \bottomrule
 \end{tabular}
 \caption{Robustness check -- Scenario~3 human preference rate (\%), median across
