@@ -1,0 +1,6 @@
+dataset,judges,"median Δ (Claude − Gemini), judge level",p (judge level),items,"mean Δ, item level (pp)",p (item level)
+AfriXNLI,15,0.5,0.3465,200,0.5362,0.7107
+AfriSenti,8,-20.2201,0.0078,169,-28.4517,0.0
+MAFAND-MT,12,-10.5509,0.001,200,-9.4785,0.0
+AfriMGSM,12,0.2279,0.4248,200,0.6629,0.409
+XLSum,19,2.5,0.0084,200,2.9167,0.0
