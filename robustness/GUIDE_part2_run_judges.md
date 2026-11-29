@@ -60,6 +60,9 @@ so position bias cancels out in the Gemini-vs-Claude comparison.
 ## Step C — Pilot: download and run ONE small judge
 
 Downloading runs on the cheap CPU `staging` partition, so GPU time isn't spent downloading.
+**Run these lines one at a time, not as one pasted block.** Wait for each `squeue` to come back empty
+before going on. (If `cat` seems frozen, press Ctrl+C: the log file didn't exist yet.)
+The launcher skips any model that isn't downloaded yet.
 
 ```bash
 cd ~/snellius_pipeline

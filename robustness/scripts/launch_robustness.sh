@@ -19,6 +19,9 @@ esac
 for MODEL in $MODELS; do
     read GPUS REASON < <(python -c "from configs.config import JUDGE_MODELS as J; c=J['$MODEL']; print(c['tp_size'], c.get('reasoning', False))") \
         || { echo "unknown model $MODEL, skipped"; continue; }
+    HFID=$(python -c "from configs.config import JUDGE_MODELS as J; print(J['$MODEL']['hf_id'])")
+    if [ ! -d "/scratch-shared/egatein/hf_cache/hub/models--${HFID//\//--}/snapshots" ]; then
+        echo "SKIP $MODEL: not downloaded yet (run download_models.sbatch first)"; continue; fi
     # ~3,400 records per judge (about 5% of the original run) + model loading.
     if [ "$REASON" == "True" ]; then WALL=03:00:00; else
         case "$GPUS" in 1) WALL=00:45:00;; *) WALL=01:15:00;; esac; fi
