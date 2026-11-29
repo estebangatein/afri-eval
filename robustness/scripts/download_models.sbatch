@@ -32,7 +32,7 @@ for m in names:
     try:
         snapshot_download(J[m]["hf_id"],
                           allow_patterns=["*.json", "*.safetensors", "*.model", "*.txt",
-                                          "*.py", "*.tiktoken", "tokenizer*"])
+                                          "*.py", "*.tiktoken", "*.jinja", "tokenizer*"])
         print(f"OK   {m:18s} {time.time()-t:6.0f}s", flush=True)
     except Exception as e:
         print(f"FAIL {m:18s} {type(e).__name__}: {e}", flush=True)
