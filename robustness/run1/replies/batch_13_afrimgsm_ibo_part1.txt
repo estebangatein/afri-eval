@@ -1,0 +1,259 @@
+### RESPONSE afrimgsm_ibo_5
+Nzọụkwụ 1: Ugegbe mbụ dị $5. Nke abụọ ọbụla dị 60% nke $5: 0.60 × 5 = $3.
+
+Nzọụkwụ 2: Ugegbe 16 pụtara ụzọ abụọ abụọ 8. Ya bụ, ugegbe 8 dị $5 na ugegbe 8 dị $3.
+
+Nzọụkwụ 3: 8 × 5 = $40 na 8 × 3 = $24.
+
+Nzọụkwụ 4: 40 + 24 = $64.
+
+Azịza: Kylar ga-akwụ **$64**.
+### END
+
+### RESPONSE afrimgsm_ibo_9
+Nzọụkwụ 1: Awa 40 mbụ: 40 × $10 = $400.
+
+Nzọụkwụ 2: Ọnụego awa irufere oge bụ 1.2 × 10 = $12.
+
+Nzọụkwụ 3: Awa irufere oge bụ 45 − 40 = awa 5. 5 × 12 = $60.
+
+Nzọụkwụ 4: 400 + 60 = $460.
+
+Azịza: Eliza rụtara **$460** n'izu a.
+### END
+
+### RESPONSE afrimgsm_ibo_11
+Nzọụkwụ 1: Donut: 3 × 68 = $204.
+
+Nzọụkwụ 2: Cupcakes: 2 × 80 = $160.
+
+Nzọụkwụ 3: Cheesecakes: 6 × 55 = $330.
+
+Nzọụkwụ 4: 204 + 160 + 330 = $694.
+
+Azịza: Ngụkọta ọnụ ahịa bụ **$694**.
+### END
+
+### RESPONSE afrimgsm_ibo_13
+Nzọụkwụ 1: Melanie rere 3 n'ụlọ akwụkwọ ndụ akwụkwọ ndụ na 2 n'ụlọ ọbara ọbara. Ya bụ 3 + 2 = 5.
+
+Nzọụkwụ 2: Ọ rere okara ihe fọdụrụ n'ụlọ oroma, ya mere ihe 5 fọdụrụ bụ okara nke ihe fọdụrụ ahụ. Ya bụ, ihe fọdụrụ tupu ya erekwa n'ụlọ oroma bụ 5 × 2 = 10.
+
+Nzọụkwụ 3: Ọnụọgụgụ mbụ bụ 10 + 5 = 15.
+
+Azịza: Melanie jiri **15** malite.
+### END
+
+### RESPONSE afrimgsm_ibo_16
+Nzọụkwụ 1: Ụbọchị mbụ ha gara mailụ 80 n'ọdịda anyanwụ.
+
+Nzọụkwụ 2: Ụbọchị nke abụọ ha gara mailụ 150 n'ugwu.
+
+Nzọụkwụ 3: 80 + 150 = 230.
+
+Azịza: Otu ụgbọoloko gara **mailụ 230** n'ụbọchị abụọ ahụ.
+### END
+
+### RESPONSE afrimgsm_ibo_34
+Nzọụkwụ 1: Raymond nwere ọla 40. Ọkara ya bụ 40 ÷ 2 = 20.
+
+Nzọụkwụ 2: Aaron nwere ọla 5 karịa 20, ya bụ 20 + 5 = 25.
+
+Nzọụkwụ 3: Siobhan nwere ọla 2 pere mpe karịa Aaron: 25 − 2 = 23.
+
+Azịza: Siobhan nwere ọla **23**.
+### END
+
+### RESPONSE afrimgsm_ibo_47
+Nzọụkwụ 1: Taị anụnụ anụnụ o zụtara: 200 ÷ 40 = 5.
+
+Nzọụkwụ 2: Taị ọbara ọbara bụ okpukpu abụọ nke 5: 2 × 5 = 10.
+
+Nzọụkwụ 3: Ego taị ọbara ọbara (na $40 otunaotu): 10 × 40 = $400.
+
+Nzọụkwụ 4: Ngụkọta: 200 + 400 = $600.
+
+Azịza: O mefuru **$600** n'izụta taị.
+### END
+
+### RESPONSE afrimgsm_ibo_50
+Nzọụkwụ 1: Àkwá 252 kwa ụbọchị. Dọzinụ: 252 ÷ 12 = 21.
+
+Nzọụkwụ 2: Ego kwa ụbọchị: 21 × 2 = $42.
+
+Nzọụkwụ 3: Ụbọchị 7 n'izu ụka: 42 × 7 = $294.
+
+Azịza: Lloyd na-enweta **$294** kwa izu ụka.
+### END
+
+### RESPONSE afrimgsm_ibo_55
+Nzọụkwụ 1: Lọlịpọp fọdụrụ: 30 − 2 = 28.
+
+Nzọụkwụ 2: Akpa otu na-ejide 2, ya mere 28 ÷ 2 = 14.
+
+Azịza: Jean ga-ekpojunwu akpa **14**.
+### END
+
+### RESPONSE afrimgsm_ibo_59
+Nzọụkwụ 1: Ụyọkọ isii nke 20 otunaotu: 6 × 20 = 120.
+
+Nzọụkwụ 2: Tinye 67 ọzọ: 120 + 67 = 187.
+
+Azịza: Rasberi **187** dị ebe ahụ.
+### END
+
+### RESPONSE afrimgsm_ibo_64
+Nzọụkwụ 1: Sophia gara mailụ 100 were galọnu 4. Ya bụ 100 ÷ 4 = mailụ 25 n'otu galọnu.
+
+Nzọụkwụ 2: Tanki ahụ na-ejide galọnu 20: 25 × 20 = 500.
+
+Azịza: Sophia nwere ike iji otu tanki nyaa ụgbọala **mailụ 500**.
+### END
+
+### RESPONSE afrimgsm_ibo_65
+Nzọụkwụ 1: Ọ na-agụ akwụkwọ ọkara nke awa 2, ya bụ awa 1.
+
+Nzọụkwụ 2: Kwa mgbe: 2 + 1 = awa 3.
+
+Nzọụkwụ 3: Kwa izu ụka: 3 × 3 = awa 9.
+
+Nzọụkwụ 4: Izu ụka 4: 9 × 4 = awa 36.
+
+Azịza: **Awa 36**.
+### END
+
+### RESPONSE afrimgsm_ibo_69
+Nzọụkwụ 1: Ego o nwetara n'izu ụka asatọ: 8 × 5 = $40.
+
+Nzọụkwụ 2: Ego o jiri malite: 100 − 40 = $60.
+
+Azịza: Bailey jiri **$60** malite.
+### END
+
+### RESPONSE afrimgsm_ibo_70
+Nzọụkwụ 1: Klasị n'ụbọchị ọrụ (Mọnde ruo Fraịde): 5 × 5 = 25. Tinye klasị 8 nke Satọdee: 25 + 8 = 33.
+
+Nzọụkwụ 2: Ụmụ akwụkwọ kwa klasị bụ 15, ya mere ego kwa klasị bụ 15 × 15 = $225.
+
+Nzọụkwụ 3: 33 × 225 = $7,425.
+
+Azịza: Judy na-enweta **$7,425** n'otu izu ụka.
+### END
+
+### RESPONSE afrimgsm_ibo_77
+Nzọụkwụ 1: Sarah na-asa paụnds 400.
+
+Nzọụkwụ 2: Raymond na-asa ọkara nke Sarah: 400 ÷ 2 = paụnds 200.
+
+Nzọụkwụ 3: Sarah na-asa ugboro anọ nke David, ya mere David na-asa 400 ÷ 4 = paụnds 100.
+
+Nzọụkwụ 4: Ndiiche: 200 − 100 = 100.
+
+Azịza: Ndiiche bụ **paụnds 100**.
+### END
+
+### RESPONSE afrimgsm_ibo_81
+Nzọụkwụ 1: 10 + 21 + 23 = 54.
+
+Nzọụkwụ 2: O nyere nwanne ya nwanyị 9: 54 − 9 = 45.
+
+Nzọụkwụ 3: O jiri 28 chọọ kaadị ekele mma: 45 − 28 = 17.
+
+Azịza: Charlie nwere akwụkwọ mmado **17** fọdụrụ.
+### END
+
+### RESPONSE afrimgsm_ibo_83
+Nzọụkwụ 1: Rosu niile: 3 × 25 = 75.
+
+Nzọụkwụ 2: Ogwu niile: 75 × 8 = 600.
+
+Azịza: Ogwu **600** dị ebe ahụ.
+### END
+
+### RESPONSE afrimgsm_ibo_87
+Nzọụkwụ 1: Ụgwọ mbụ bụ $600 n'ọnwa. 10% nke ya: 0.10 × 600 = $60 kwa afọ.
+
+Nzọụkwụ 2: Afọ atọ ọzọ: 3 × 60 = $180 mmụba.
+
+Nzọụkwụ 3: Ụgwọ ọnwa ọhụrụ: 600 + 180 = $780.
+
+Nzọụkwụ 4: Ụgwọ afọ: 780 × 12 = $9,360.
+
+Azịza: Ụgwọ afọ Sylvie bụ **$9,360**.
+### END
+
+### RESPONSE afrimgsm_ibo_88
+Nzọụkwụ 1: Ka Harald rere bụrụ x. Marilyn rere 10x.
+
+Nzọụkwụ 2: x + 10x = 11x = 88,000.
+
+Nzọụkwụ 3: x = 88,000 ÷ 11 = 8,000.
+
+Azịza: Harald rere kọpị **8,000**.
+### END
+
+### RESPONSE afrimgsm_ibo_93
+Nzọụkwụ 1: Lee na-agba ọsọ 400-mita n'sekọndụ 38, nke dị sekọndụ 2 ngwa karịa Gerald. Ya bụ Gerald were 38 + 2 = sekọndụ 40.
+
+Nzọụkwụ 2: Nkwalite 10%: 0.10 × 40 = sekọndụ 4.
+
+Nzọụkwụ 3: 40 − 4 = 36.
+
+Azịza: Gerald ga-agba ọsọ 400-mita n'**sekọndụ 36**.
+### END
+
+### RESPONSE afrimgsm_ibo_94
+Nzọụkwụ 1: Nkịta bụ 60. Nwamba bụ 2 × 60 = 120.
+
+Nzọụkwụ 2: Nkịta na nwamba: 60 + 120 = 180.
+
+Nzọụkwụ 3: Oke oyibo dị 12 pere mpe: 180 − 12 = 168.
+
+Nzọụkwụ 4: Ngụkọta anụ ụlọ: 60 + 120 + 168 = 348.
+
+Azịza: **348** anụ ụlọ nọ n'agbataobi ahụ.
+### END
+
+### RESPONSE afrimgsm_ibo_102
+Nzọụkwụ 1: Kwa ụbọchị ọrụ, John na-añụ iko mmiri anọ (nri ụtụtụ, nri ehihie, nri abalị na tupu ọ lakpuo ura): 4 × 5 = 20.
+
+Nzọụkwụ 2: N'ngwụcha izu ụka ọ na-añụ mmanya n'abalị, ya mere iko mmiri 3 kwa ụbọchị: 3 × 2 = 6.
+
+Nzọụkwụ 3: 20 + 6 = 26.
+
+Azịza: John na-añụ iko mmiri **26** kwa izu ụka.
+### END
+
+### RESPONSE afrimgsm_ibo_105
+Nzọụkwụ 1: Amir rie kuki 5. Cody rie ugboro atọ nke ya: 3 × 5 = 15.
+
+Nzọụkwụ 2: 5 + 15 = 20.
+
+Azịza: Ha abụọ rikọrọ kuki **20**.
+### END
+
+### RESPONSE afrimgsm_ibo_107
+Nzọụkwụ 1: Mọnde na Tuzdee: 1 + 1 = awa 2.
+
+Nzọụkwụ 2: Tọzdee: awa 1 + awa 0.5 = awa 1.5.
+
+Nzọụkwụ 3: Fraidee: 2 × 1 = awa 2.
+
+Nzọụkwụ 4: Ngụkọta nke ndị ọzọ: 2 + 1.5 + 2 = awa 5.5.
+
+Nzọụkwụ 5: Awa Wenezdee: 7 − 5.5 = awa 1.5. Ihe omume nkeji 30 bụ ọkara awa, ya mere 1.5 ÷ 0.5 = 3.
+
+Azịza: Ọ kiri ihe omume nkeji iri atọ **3** na Wenezdee.
+### END
+
+### RESPONSE afrimgsm_ibo_119
+Nzọụkwụ 1: Ụgwọ Adrien afọ anọ gara aga bụ $40,000. Ugbu a ọ bụ 40,000 × 1.4 = $56,000.
+
+Nzọụkwụ 2: Adrien nwetara 30% karịa Lylah, ya mere ụgwọ Lylah afọ anọ gara aga bụ 40,000 ÷ 1.3 ≈ $30,769.23.
+
+Nzọụkwụ 3: Ụgwọ Lylah ugbu a (mụbara 40%): 30,769.23 × 1.4 ≈ $43,076.92.
+
+Nzọụkwụ 4: Ngụkọta: 56,000 + 43,076.92 ≈ $99,076.92.
+
+Azịza: Ngụkọta ụgwọ ha abụọ na-anata bụ ihe dị ka **$99,076.92**.
+### END

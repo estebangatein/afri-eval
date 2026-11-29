@@ -1,0 +1,262 @@
+You will receive 50 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK mafand_swa_241 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: In early March, Innocent Bashungwa, Tanzanias Minister of Information, Culture, Arts and Sports, issued a warning specifically to the media to desist from spreading rumors about Magufulis whereabouts, who had not been seen in the public eye since February 27.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_261 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Secondly, the TCRA expanded a more detailed list of prohibited content including, among other things, content that motivates or promotes phone tapping, espionage, data theft, tracking, recording or intercepting communications or conversation without right.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_293 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Magufulis sudden death has, however, left Tanzanians, and others, speculating about the future of politics and power in the East African nation.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_297 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: For those who have doubts that this woman will be able to be the president of the United Republic of Tanzania I would like to say to you that this person standing here is the president.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_316 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: This kanga promoted President Magufuli ahead of last year's elections.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_361 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Yes, he did.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_402 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: In June, Magufuli thanked God for eradicating the virus from Tanzania, following three days of national prayer.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_435 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Nevertheless, these rights are more cosmetic than based in reality.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_450 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: This is serious.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_479 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Early this year, 30 Mozambican civil society organizations demanded the suspension of Niquice's inauguration, who was re-elected in 2019.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_539 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Africas successful control and management of the spread of COVID-19 has been attributed to its younger population, limited testing capacity and mortality tracking, and the possible presence of SARS-CoV-2 antibodies found in some Africans.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_545 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Public health experts predicted that the pandemic would horribly affect the continent with bodies lying in the streets.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_548 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Since September 22, news reports and social media posts circulating on the Chinese-speaking internet inaccurately claim that World Health Organization (WHO) Chief Scientist, Dr. Soumya Swaminathan, said Chinas COVID-19 vaccines have proved to have an effect.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_549 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: These reports and posts cite as a source a one-minute video produced by China Central Television for the Chinese video-sharing app Miaopai.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_642 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: The next morning, Oromia Media Network (OMN), a satellite TV station on which Hachalu had his last contentious interview, provided online and TV coverage as his casket was transferred from Addis Ababa to Hachalus hometown, Ambo.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_655 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: A fateful interview
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_660 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Hachalu shocked some listeners when he answered that the horse seen immortalized in Meneliks equestrian statue in Addis Ababa belongs to an Oromo farmer called Sida Debelle, and that Menelik robbed that horse.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_673 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: He addressed a direct conflict he had with Getachew Assefa, Ethiopias security and intelligence chief during the TPLF period.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_679 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: In April, the United Nations announced that due to pandemic-related disruptions in prevention programs, two million FGM cases could occur over the next decade that would otherwise have been averted.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_713 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: In Oman, Women's rights activist Habiba al Hinai, founder of the Omani Association for Human Rights (OAHR), conducted a survey in Oman in 2017 and found that 78 percent of women have been cut.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_717 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: In Oman, where FGM is not officially recognized, there is no protection or support for victims.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_781 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Due to the COVID-19 pandemic, only students in exit classes were allowed to come back to school.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_825 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Other Christians were angry about the tone he took with the Bishop and some even sent him death threats.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_839 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Bangladesh crackdown on social media.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_883 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: I dedicate the peace that we signed today in the brotherly State of South Sudan, to our children who were born in displacement and asylum camps, to mothers and fathers who long for their villages and cities, waiting for the glorious December revolution, the promise of return, the promise of justice, the promise of development, and the promise of safety.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_904 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: The state shall not establish an official religion.No citizen shall be discriminated against based on their religion.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_910 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: While peace has brought happy news to Sudan, the Nile River continues to flood, ushering in an unprecedented humanitarian disaster.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_948 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Why is there no compensation for me?
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1010 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: It unknown whether or not the accusations against Amade and Germano are concerning this same page.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1116 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: https://globalvoices.org/wp-content/uploads/2019/05/WhatsApp-Video-2019-05-15-at-21.00.30.mp4
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1149 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: In Uganda, female journalists who embrace digital tools to report, share views and access information face attacks and harassment for investigating and publishing sensitive political content.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1160 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Its so sad what Ive witnessed today with my own eyes  part of the palace of the kingdom Im from, the Rwenzururu Kingdom, burning down.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1208 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Police should stop shifting their problems to innocent journalists.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1283 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: TEDGlobal Internet Room.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1345 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: In a calculated move to consolidate newfound political power and ensure an electoral victory during the presidential and legislative elections scheduled for next year, Mnangagwa instructed his ruling ZANU PF (Zimbabwe African National Union-Patriotic Front) party youth league to enter the social media and online firmament and batter the opponent, back in March 2018.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1411 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: The order came in the heat of opposition-led walk to work protests over rising fuel and food prices.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1482 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Their violinist, Felician Mussa, 20, has only been studying the violin for 3.5 years; TaraJazz is one of the most sought-after bands on the islands, captured here by photographer Aline Coquelle:
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1507 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Muyembe-Tamfum has been researching Ebola since its first known outbreak in DR of Congo in 1976 when he became the first researcher to travel to the area of the first outbreak.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1521 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Between 2014 and 2016 there were more than 28,600 recorded cases of Ebola within West Africa.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1554 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: It seems that for the past week, authorities have been searching for a way to justify their detention of this critical freelance journalist.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1581 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: He truly inspired me!
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1612 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Kenyan writer Binyavanga Wainaina at the Brooklyn Book Fest, 2009.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1645 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: However, unlike other writers who went into exile, Wainaina returned home, and as Nanjala Nyabola points out for BBC on Twitter, that was major:
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1651 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Courageously  within a growing community supportive of LGBTQ  he insisted on bending those frames.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1703 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Today, I write thank you
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1711 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Now that he's among the stars, you can join Planet Binya with a full archive of his work.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1722 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Skit Van Darken, an editor and event organizer, said on Facebook:
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1755 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: The outlet decided to publish data from her transcripts, claiming that Nagy almost failed history last term and is on the verge of failing in a few other subjects as well.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1772 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: This disgusting band of thieves,this oligarch-government are filling their pockets for their old days, while you will suffer in poverty as a pensioner.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1775 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Defamation and disinformation are common weapons of Hungarian pro-government media.
+Swahili: . Return only the translated sentence.
+
+===== END OF TASKS =====

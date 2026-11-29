@@ -1,0 +1,158 @@
+### RESPONSE afrimgsm_ibo_120
+Nzọụkwụ 1: Padi abụọ kwa ọnwa, mpempe akwụkwọ 30 n'otu padi.
+Nzọụkwụ 2: 2 × 30 = 60.
+Azịza: Mpempe akwụkwọ **60** n'ọnwa ọbụla.
+### END
+### RESPONSE afrimgsm_ibo_122
+Nzọụkwụ 1: Mọndee: awa 8.
+Nzọụkwụ 2: Ụbọchị abụọ ndị ọzọ: 8 − 2 = awa 6 otu ụbọchị ọbụla, ya bụ 6 + 6 = awa 12.
+Nzọụkwụ 3: Ụbọchị anọ fọdụrụ: 6 + 1 = awa 7 otu ụbọchị ọbụla, ya bụ 4 × 7 = awa 28.
+Nzọụkwụ 4: 8 + 12 + 28 = 48.
+Azịza: **awa 48**.
+### END
+### RESPONSE afrimgsm_ibo_123
+Nzọụkwụ 1: Awa atọ mbụ na mailụ 10 kwa awa: 3 × 10 = mailụ 30.
+Nzọụkwụ 2: Awa fọdụrụ: 7 − 3 = awa 4, na mailụ 5 kwa awa: 4 × 5 = mailụ 20.
+Nzọụkwụ 3: 30 + 20 = 50.
+Azịza: **mailụ 50**.
+### END
+### RESPONSE afrimgsm_ibo_125
+Nzọụkwụ 1: Ngaji niile o nwere n'ikpeazụ bụ 12, mana o ji ngaji 3 mee nlele, yabụ tupu nke ahụ ọ nwere 12 + 3 = 15.
+Nzọụkwụ 2: Di ya nyere ya ngaji 5, yabụ ngaji ọ zụtara bụ 15 − 5 = 10.
+Azịza: **Ngaji 10**.
+### END
+### RESPONSE afrimgsm_ibo_131
+Nzọụkwụ 1: Mee: $500.
+Nzọụkwụ 2: Junu: $500 − $60 = $440.
+Nzọụkwụ 3: 500 + 440 = 940.
+Azịza: **$940**.
+### END
+### RESPONSE afrimgsm_ibo_140
+Nzọụkwụ 1: Ụgbọala niile bụ 20. Ọtọmatiki 12 na manụalụ 4, yabụ semi-ọtọmatiki bụ 20 − 12 − 4 = 4.
+Nzọụkwụ 2: (4 ÷ 20) × 100 = 20.
+Azịza: **20%**.
+### END
+### RESPONSE afrimgsm_ibo_148
+Nzọụkwụ 1: Tiketi: 12 + 10 = $22.
+Nzọụkwụ 2: Ego ọ nyere = ego tiketi + mgbanwe = 22 + 8 = 30.
+Azịza: **$30**.
+### END
+### RESPONSE afrimgsm_ibo_155
+Nzọụkwụ 1: Rolu: 300 × 4 = inchị 1200.
+Nzọụkwụ 2: Kroisant: 120 × 6 = inchị 720.
+Nzọụkwụ 3: Baguette: 60 × 2 ft = 120 ft = 120 × 12 = inchị 1440.
+Nzọụkwụ 4: Ngụkọta: 1200 + 720 + 1440 = inchị 3360.
+Nzọụkwụ 5: 3360 ÷ 12 = 280.
+Azịza: **ụkwụ 280**.
+### END
+### RESPONSE afrimgsm_ibo_164
+Nzọụkwụ 1: Ọ bụrụ na o mee ya n'aka ya, ọ ga-atufu 3 × $35 = $105.
+Nzọụkwụ 2: Onye akaụntụ na-ana $90.
+Nzọụkwụ 3: 105 − 90 = 15.
+Azịza: Ọ ga-enweta **$15** karịa.
+### END
+### RESPONSE afrimgsm_ibo_168
+Nzọụkwụ 1: Ugboro abụọ ego Ethel: 2 × 8 = 16.
+Nzọụkwụ 2: Gbakwunye $2: 16 + 2 = 18.
+Azịza: **$18**.
+### END
+### RESPONSE afrimgsm_ibo_169
+Nzọụkwụ 1: Ụbọchị ọrụ ise: 5 × 20 = mailụ 100.
+Nzọụkwụ 2: Ngwụcha izu ụka (ụbọchị abụọ): 2 × 10 = mailụ 20.
+Nzọụkwụ 3: 100 + 20 = 120.
+Azịza: **mailụ 120**.
+### END
+### RESPONSE afrimgsm_ibo_185
+Nzọụkwụ 1: Nne ya: apụl 20.
+Nzọụkwụ 2: Jenna: 20 ÷ 2 = 10.
+Nzọụkwụ 3: 20 + 10 = 30.
+Azịza: **Apụl 30**.
+### END
+### RESPONSE afrimgsm_ibo_187
+Nzọụkwụ 1: Uma kwa ọnwa: 2% nke $100 = $2.
+Nzọụkwụ 2: Ọnwa atọ: 3 × 2 = $6.
+Nzọụkwụ 3: 100 + 6 = 106.
+Azịza: **$106**.
+### END
+### RESPONSE afrimgsm_ibo_193
+Nzọụkwụ 1: Fraịdee: flamingos pinki 18.
+Nzọụkwụ 2: Satọdee: weghachi 18 ÷ 3 = 6, tee ha ọcha, tinyeghachi. Pinki: 12, ọcha: 6.
+Nzọụkwụ 3: Sọnde: gbakwunye pinki 18, yabụ pinki bụ 12 + 18 = 30.
+Nzọụkwụ 4: 30 − 6 = 24.
+Azịza: **flamingos pinki 24** karịa nke ọcha.
+### END
+### RESPONSE afrimgsm_ibo_207
+Nzọụkwụ 1: Kandi-apụl ọbụla dị 40 ÷ 2 = 20 g.
+Nzọụkwụ 2: Chọkọleeti: 25 × 40 = 1000 g.
+Nzọụkwụ 3: Kandi-apụl: 80 × 20 = 1600 g.
+Nzọụkwụ 4: 1000 + 1600 = 2600.
+Azịza: **gram 2600**.
+### END
+### RESPONSE afrimgsm_ibo_214
+Nzọụkwụ 1: Ka obere ọdọ mmiri nwee S galọn nkeji anọ gara aga; nke buru ibu nwere 2S.
+Nzọụkwụ 2: Nke ọbụla na-ehipụ 4 × 4 = galọn 16 n'ime nkeji anọ.
+Nzọụkwụ 3: Ugbu a: buru ibu = 2S − 16, obere = S − 16, na 2S − 16 = 4(S − 16).
+Nzọụkwụ 4: 2S − 16 = 4S − 64, yabụ 2S = 48, S = 24.
+Nzọụkwụ 5: Obere ugbu a: 24 − 16 = 8.
+Azịza: **galọn 8**.
+### END
+### RESPONSE afrimgsm_ibo_225
+Nzọụkwụ 1: Bọs: ụbọchị 6.
+Nzọụkwụ 2: Ụgbọ ala: ọkara nke 6 = ụbọchị 3.
+Nzọụkwụ 3: 6 + 3 = 9.
+Azịza: **ụbọchị 9**.
+### END
+### RESPONSE afrimgsm_ibo_226
+Nzọụkwụ 1: Mmiri: 40 − 8 = 32.
+Nzọụkwụ 2: Ahịhịa: 20 + 14 = 34.
+Nzọụkwụ 3: Ọkụ: 30. Ngụkọta: 30 + 34 + 32 = 96.
+Nzọụkwụ 4: 32 ÷ 96 = 0.3333, ya bụ 33.33%, nke dị nso na 33.
+Azịza: **33%**.
+### END
+### RESPONSE afrimgsm_ibo_228
+Nzọụkwụ 1: Kalinda: mkpụrụ 4 kwa nkeji. Nne ya: 4 ÷ 2 = 2 kwa nkeji.
+Nzọụkwụ 2: Ha abụọ: 4 + 2 = 6 kwa nkeji.
+Nzọụkwụ 3: 360 ÷ 6 = nkeji 60.
+Nzọụkwụ 4: Nkeji 60 = awa 1.
+Azịza: **awa 1**.
+### END
+### RESPONSE afrimgsm_ibo_229
+Nzọụkwụ 1: Mgbe ọnwa abụọ gasịrị: 30% nke 120 = 36 adịgo njikere, o welara ha.
+Nzọụkwụ 2: Fọdụrụ: 120 − 36 = 84.
+Nzọụkwụ 3: Mgbe izu abụọ gasịrị: 3/4 nke 84 = 63 adịgo njikere.
+Nzọụkwụ 4: Ndị na-adịghị njikere: 84 − 63 = 21.
+Azịza: **watermelon 21**.
+### END
+### RESPONSE afrimgsm_ibo_233
+Nzọụkwụ 1: Ndị na-egwu mmiri: 36 ÷ 3 = 12.
+Nzọụkwụ 2: Ndị banyere ọgba: 36 ÷ 3 = 12.
+Nzọụkwụ 3: 36 − 12 − 12 = 12.
+Azịza: **Penguin 12**.
+### END
+### RESPONSE afrimgsm_ibo_236
+Nzọụkwụ 1: Mkpịsị òdé 25 ga-eme mkpịsị òdé ọhụrụ 25 ÷ 5 = 5.
+Nzọụkwụ 2: Mkpịsị òdé ọhụrụ 5 ahụ ga-eme 5 ÷ 5 = 1 ọzọ.
+Nzọụkwụ 3: 25 + 5 + 1 = 31.
+Azịza: **mkpịsị òdé 31**.
+### END
+### RESPONSE afrimgsm_ibo_240
+Nzọụkwụ 1: John nwere 54, nke bụ ugboro abụọ Robert nwere, yabụ Robert nwere 54 ÷ 2 = 27.
+Nzọụkwụ 2: James nwere 27 + 6 = 33.
+Nzọụkwụ 3: 54 − 33 = 21.
+Azịza: John nwere ihe nracha kandi **21** karịa James.
+### END
+### RESPONSE afrimgsm_ibo_242
+Nzọụkwụ 1: Mmadụ fọdụrụ: 5 − 2 = 3.
+Nzọụkwụ 2: Leta: 3 × 2 = leta 6 kwa izu ụka, ibe 5 nke ọbụla: 6 × 5 = ibe 30.
+Nzọụkwụ 3: O na-asaghachi otu ahụ, yabụ ibe 30 × 2 = 60.
+Nzọụkwụ 4: 60 × nkeji 5 = nkeji 300.
+Nzọụkwụ 5: 300 ÷ 60 = 5.
+Azịza: **awa 5** kwa izu ụka.
+### END
+### RESPONSE afrimgsm_ibo_243
+Nzọụkwụ 1: Ịkpọ onye isi: 15 × 30 = nkeji 450.
+Nzọụkwụ 2: Ndị ọzọ: nkeji 300.
+Nzọụkwụ 3: Nke ejiri: 450 + 300 = 750.
+Nzọụkwụ 4: 1000 − 750 = 250.
+Azịza: **nkeji 250**.
+### END

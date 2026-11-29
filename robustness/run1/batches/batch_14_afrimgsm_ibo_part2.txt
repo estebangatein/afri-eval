@@ -1,0 +1,162 @@
+You will receive 25 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- Your answer to each task must be exactly the answer you would give if that task were sent to you alone: same language, same level of detail, same length, same formatting. Do not shorten, simplify or switch language because there are several tasks; these rules and the markers below are the only difference.
+- Wrap each answer in markers, in the same order as the tasks:
+### RESPONSE <ID>
+<your full answer to that task>
+### END
+- Do not add anything outside the markers. If you run out of space, stop after a complete ### END and continue when asked.
+
+===== TASK afrimgsm_ibo_120 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Miguel na-eji padi akwụkwọ abụọ ese ịhe. Ọ bụrụ na e nwere mpempe akwụkwọ iri atọ n'ịme otu padi, kedụ mpempe akwụkwọ ole ọ na-eji ese ịhe n'ọnwa ọbụla?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_122 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Sadie rahụrụ ụra awa asatọ n' ụbọchị Mọndee. N'ụbọchị abụọ ndị n'eso ya, o rahụrụ ụra awa abụọ n'ụzọ dị nta karịa, otunaotu, maka na o jiri ya mepụta ịhe ndị chere n'ihu. Ọ bụrụ n'izu ụka fọdụrụ na o jiri otu awa rahụ ụra karịa ụbọchị abụọ ndị ahụ, kedụ awa ole o rahụrụ ụra na ngụkọta n'ịme izu ụka niile ahụ?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_123 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Rosie ga-agbanwu ọsọ mailụ iri kwa awa maka awa atọ. Mgbe nke ahụ mechara, ọ na-agba ọsọ mailụ ise kwa awa. Mailụ ole ka ọ ga-agbanwu ọsọ na awa asaa? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_125 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Julia na-akwado oriri nri abali n'ụlọ ya, ebe obu na uche ka o keé sitiu. Ọ chọpụtara na o nweghịzị ngaji plasitiki, n'ihi ya ọ zụtara ngwugwu ngaji ohụụ. E mechaa, di ya zụtakwara ngwugwu ngaji ọhụụ ise ma nye ha Julia. Mgbe Julia na-esi sitiu ahụ, o ji ngaji atọ mee nlele sitiu ya , E mecha, mgbe ọ gara idozi tebulu, o nwere ngụkọta ngaji iri na abụọ. Ngaji ole dị n'ime ngwugwu Julia zụtara? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_131 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Ego Joseph mefuru n'onwa Mee bụ $500. Na Junu, mmefu ya ji $60 pekaria mpe. Ego ole bụ ngụkọta mmefu ya na ọnwa abụọ ndị ahụ? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_140 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: N'ịme ụgbọala iri abụọ fọdụrụ maka mgbazinye, iri na abụọ bụ ụgbọala ọtọmatiki, anọ bụ ụgbọala manụalụ ma ndị ọzọ bụ semi-ọtọmatiki. Kedụ pesenti ụgbọala ole bụ semi-ọtọmatiki?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_148 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Brittany na nne ya na-aga n'ebe ngosi nkà. Ego a na-akwụ iji banye n'ime bụ $12 maka ndị okenye na $10 maka ụmụntakịrị. Nne Brittany nyere onye nnakọta ego maka otu tiketi nwata na otu tiketi okenye. Ọ bụrụ na ọ natara ego mgbanwe $8, ego ole, na dọla, ka o nyeere onye nnakọta ego? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_155 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Bill n'eme rolu nari atọ, chokoleti kroisant nari iri abụọ, na baguette iri isii ụbọchị ọ bụla. Rolu ọ bụla di ogologo inchị anọ, kroisant ọ bụla di ogologo inchị isii na baguette ọ bụla dị ogologo ụkwụ abụọ. Ọ bụrụ na Bill tinye ngwa ahia nille o mere na ngwụcha na ngwụcha, ogologo ole ka ha ga-adị n'ụkwụ? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_164 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jackie na-agbalị ịkpebi ma ọ ga-eme ụtụisi n'aka ya maọbụ gobie onye akaụntụ. Ọ bụrụ na o mee ụtụisi ahụ n'aka ya, ọ ga-arụ ọrụ nchere oge awa atọ dịrị nta, ma tufuo $35/awa n'ụgwọọrụ na-abịaghị. Onye akaụntụ na-ana $90. Ego ole karịa ọ ga-enweta ma o gobie onye akaụntụ  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_168 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jimmy nwere $2 karịa ugboro abụọ ego Ethel nwere. Ọ bụrụ na Ethel nwere $8, ego ole ka Jimmy nwere?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_169 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Pancho na-aga ije mailụ iri abụọ n'ụbọchị. Ewezuga ngwụcha izu ụka mgbe ọ na-aga ije mailụ iri. Mailụ ole ka ọ na-aga n'otu izu? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_185 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jenna na nne ya tụtụtara apụl ụfọdụ n'ubi apụl ha. Jenna tụtụtara ọkara  ọtụtụ apụl dị ka nne ya . Ọ bụrụ na nne ya nwetara apụl iri abụọ, apụl ole ka ha abụọ tụtụrụ? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_187 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Mandy ji Benedict ụgwọ $100. Ha kwekọrịtara inwe uma kwa ọnwa nke bu 2%. Ọ bụrụ na Mandy nwere ike ịkwụ ya mgbe ọnwa atọ gachara, ego ole ka ọ ga-enye Benedict? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_193 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Sue bi n'agbata obi na-enye obi anuri. N'otu ngwụcha izu, ndị agbata obi kpebiri ịghọ Sue aghụghọ. N'ụtụtụ Fraịdee, ndị agbata obi debere pinki plastik flamingos iri na asatọ n'ihu ụlọ Sue. N'ụtụtụ Satọdee, ndị agbata obi weghachiri azụ otu ụzọ n'ime atọ nke flamingos, tee ha ọcha, ma tinyeghachi flamingos ndị ọhụrụ a e tere ọcha n'ihu ụlọ Sue. Mgbe ahụ, n'ụtụtụ Sọnde, ha gbakwunyere pinki plastik flamingos iri na asatọ ọzọ na mkpokọta ahụ. N'ehihie na Sọnde, pinki plastik flamingos ole ọzọ ka ewepụtara karịa plastik flamingos ọcha? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_207 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Akpa kandi Halloween Joe nwere chọkọleeti iri abụọ na ise na kandi-apụl iri asatọ. Chọkọleeti ọ bụla ji ugboro abụọ dị arọ karịa ka kandi-apụl ọ bụla. Ọ bụrụ na chọkọleeti ọ bụla di 40g, kedụ ole akpa kandi Joe na-ada, na gram? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_214 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jerry nwere ọdọ mmiri abụọ, ha abụọ nwere oghere na-ehipu mmiri ọ dịka galọn anọ/nkeji. Nkeji anọ gaara aga, ọdọ mmiri nke buru ibu nwere mmiri ugboro abụọ n'ịhe ọdọ mmiri nke obere nwere. Ugbu a ọdọ mmiri nke buru ibu nwere mmiri ugboro anọ n'ịhe dị n'ọdọ mmiri nke obere. Kedụ mmiri ole nọ n'ọdọ mmiri nke obere?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_225 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Andrew na-ezube ime njem okporo ụzọ site na New Jersey ruo Rochester. Ọ na-ewe mkpụrụ ụbọchị isii iji bọs mee njem na ọkara dị ka mkpụrụ ụbọchị iji ụgbọ ala mee njem site na New Jersey ruo Rochester. Mkpụrụ ụbọchị ole ka ọ ga-eme njem ma ọ bụrụ na ọ na-atu atumatu ịji bọs gaa Rochester ma lọghachi Rochester na ụgbọ ala? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_226 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: James na-agụ Pokemon kaadị ya. O nwere nke ọkụ iri atọ, nke ahịhịa iri abụọ ma nke mmiri iri anọ. Ọ bụrụ na o tufuo nke mmiri asatọ ma zụta nke ahịhịa iri na anọ , kedụ ohere pesenti ole (dezie ya ka ọ bụrụ ọnụọgụgụ kachasị nọrọ nso) na kaadị a na tụghị anya họrọ ga-abụ nke mmiri?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_228 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kalinda na nne ya na-arụ ọrụ na okwe pọzụl 360. Kalinda nwere ị́ké ị na-etinye mkpụrụ anọ kwa otu nkeji. Nne ya nwere ị́ké ịtinye ọkara ole Kalinda tinyere kwa otu nkeji. Awa ole ka ọ ga-ewe ha iji zuchaa okwe pọzul ahụ? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_229 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Otu ugbo watermelon mịpụtara  nwa watermelon 120. Ashlyn gara n'ugbo ahụ mgbe ọnwa abụọ gachara wee chọpụta na 30% watermelon adịgo njikere maka owuweihe ubi, ya mere o welara ha ụlọ. Mgbe ọ lọghachitere azụ ka izu ụka abụọ gasịrị, 3/4 melon fọdụrụ adịgo njikere, ya mere ọ ghọrọ ha. Kedu melon ole na-adịghị njikere owuweihe ubi mgbe izu abụọ gasịrị? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_233 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Enwere penguin iri atọ na isii na-anya anwụ na snow. Otu ụzọ n'ime ụzọ atọ ha na-amabanye ma na-egwu mmiri n'oké osimiri. Otu ụzọ n'ime ụzọ atọ ọzọ na-abanye n'ime ọgba iji rie nri abalị ha. Penguin ole ka fọdụrụ na-anyara anwụ ? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_236 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Ram na-eji ọtụtụ mkpịsị òdé. Ọ chọpụtara na o nwere ị́ké ịchekwa ego site n'igwakorita oteji si na mkpịsị òdé ise were mejuo otu mkpịsị òdé. Ọ bụrụ na ọ na azụ mkpịsị  òdé iri abụọ na ise ma jiri ha mee mkpịsị òdé ọhụrụ mgbe oteji gbadara, mkpịsị òdé ole ka o kwesịrị ị nwe na ngụkọta?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_240 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: James nwere ịhe nracha kandi isii karịa Robert. John nwere ụzọ abụọ ugboro ole Robert nwere. Ọ bụrụ na John nwere ihe nracha kandi iri ise na anọ, ịhe nracha kandi ole ka John nwere karịa James?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_242 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Mike bụ odeakwụkwọ enyị nye mmadụ ise. Ọ kwụsịrị ịbụ odeakwụkwọ enyị nye mmadụ abụọ n'ịme ha. Ha dum na-eziga leta abụọ kwa izu ụka nke dị ibe akwụkwọ ise. Ọ na-asaghachikwa ha otu ahụ. O nwere ike ide otu ibe akwụkwọ kwa nkeji ise. Awa ole ka ọ na-ewe ya ide ịhe kwa izu ụka? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_243 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jason nwere atụmatụ ekwentị nke nkeji otu puku kwa ọnwa.  Ụbọchị ọbụla ya na onye isi ya na-akpọ nkeji iri na ise, na ọ nwebụrurịịị ụma nkeji nari atọ nke ịkpọ ndị mmadụ ọzọ n'ọnwa a. Kedụ nkeji ole fọdụrụ Jason ma ọ bụrụ na ọnwa a nwere mkpụrụ ụbọchị iri atọ? 
+Step-by-step Answer: 
+
+===== END OF TASKS =====

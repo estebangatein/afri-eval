@@ -1,0 +1,300 @@
+### RESPONSE afrixnli_ibo_0
+contradiction
+### END
+### RESPONSE afrixnli_ibo_5
+neutral
+### END
+### RESPONSE afrixnli_ibo_14
+neutral
+### END
+### RESPONSE afrixnli_ibo_34
+entailment
+### END
+### RESPONSE afrixnli_ibo_45
+neutral
+### END
+### RESPONSE afrixnli_ibo_65
+neutral
+### END
+### RESPONSE afrixnli_ibo_85
+neutral
+### END
+### RESPONSE afrixnli_ibo_86
+neutral
+### END
+### RESPONSE afrixnli_ibo_94
+contradiction
+### END
+### RESPONSE afrixnli_ibo_98
+entailment
+### END
+### RESPONSE afrixnli_ibo_100
+neutral
+### END
+### RESPONSE afrixnli_ibo_123
+contradiction
+### END
+### RESPONSE afrixnli_ibo_134
+contradiction
+### END
+### RESPONSE afrixnli_ibo_138
+neutral
+### END
+### RESPONSE afrixnli_ibo_149
+contradiction
+### END
+### RESPONSE afrixnli_ibo_158
+neutral
+### END
+### RESPONSE afrixnli_ibo_163
+neutral
+### END
+### RESPONSE afrixnli_ibo_187
+neutral
+### END
+### RESPONSE afrixnli_ibo_199
+neutral
+### END
+### RESPONSE afrixnli_ibo_203
+neutral
+### END
+### RESPONSE afrixnli_ibo_228
+contradiction
+### END
+### RESPONSE afrixnli_ibo_253
+neutral
+### END
+### RESPONSE afrixnli_ibo_265
+entailment
+### END
+### RESPONSE afrixnli_ibo_272
+contradiction
+### END
+### RESPONSE afrixnli_ibo_274
+contradiction
+### END
+### RESPONSE afrixnli_ibo_297
+neutral
+### END
+### RESPONSE afrixnli_ibo_313
+neutral
+### END
+### RESPONSE afrixnli_ibo_320
+contradiction
+### END
+### RESPONSE afrixnli_ibo_324
+entailment
+### END
+### RESPONSE afrixnli_ibo_365
+entailment
+### END
+### RESPONSE afrixnli_ibo_379
+entailment
+### END
+### RESPONSE afrixnli_ibo_421
+entailment
+### END
+### RESPONSE afrixnli_ibo_427
+neutral
+### END
+### RESPONSE afrixnli_ibo_435
+contradiction
+### END
+### RESPONSE afrixnli_ibo_448
+neutral
+### END
+### RESPONSE afrixnli_ibo_460
+neutral
+### END
+### RESPONSE afrixnli_ibo_462
+contradiction
+### END
+### RESPONSE afrixnli_ibo_463
+entailment
+### END
+### RESPONSE afrixnli_ibo_468
+neutral
+### END
+### RESPONSE afrixnli_ibo_484
+entailment
+### END
+### RESPONSE afrixnli_ibo_490
+neutral
+### END
+### RESPONSE afrixnli_ibo_503
+neutral
+### END
+### RESPONSE afrixnli_ibo_510
+contradiction
+### END
+### RESPONSE afrixnli_ibo_516
+neutral
+### END
+### RESPONSE afrixnli_ibo_527
+contradiction
+### END
+### RESPONSE afrixnli_ibo_558
+neutral
+### END
+### RESPONSE afrixnli_ibo_559
+neutral
+### END
+### RESPONSE afrixnli_ibo_588
+contradiction
+### END
+### RESPONSE afrixnli_ibo_594
+entailment
+### END
+### RESPONSE afrixnli_ibo_597
+entailment
+### END
+### RESPONSE afrixnli_swa_14
+neutral
+### END
+### RESPONSE afrixnli_swa_20
+contradiction
+### END
+### RESPONSE afrixnli_swa_26
+entailment
+### END
+### RESPONSE afrixnli_swa_34
+entailment
+### END
+### RESPONSE afrixnli_swa_46
+entailment
+### END
+### RESPONSE afrixnli_swa_49
+entailment
+### END
+### RESPONSE afrixnli_swa_52
+neutral
+### END
+### RESPONSE afrixnli_swa_71
+entailment
+### END
+### RESPONSE afrixnli_swa_75
+entailment
+### END
+### RESPONSE afrixnli_swa_108
+neutral
+### END
+### RESPONSE afrixnli_swa_124
+entailment
+### END
+### RESPONSE afrixnli_swa_132
+contradiction
+### END
+### RESPONSE afrixnli_swa_141
+neutral
+### END
+### RESPONSE afrixnli_swa_152
+entailment
+### END
+### RESPONSE afrixnli_swa_157
+neutral
+### END
+### RESPONSE afrixnli_swa_174
+contradiction
+### END
+### RESPONSE afrixnli_swa_177
+entailment
+### END
+### RESPONSE afrixnli_swa_193
+neutral
+### END
+### RESPONSE afrixnli_swa_200
+contradiction
+### END
+### RESPONSE afrixnli_swa_201
+neutral
+### END
+### RESPONSE afrixnli_swa_211
+contradiction
+### END
+### RESPONSE afrixnli_swa_223
+neutral
+### END
+### RESPONSE afrixnli_swa_238
+contradiction
+### END
+### RESPONSE afrixnli_swa_310
+neutral
+### END
+### RESPONSE afrixnli_swa_333
+neutral
+### END
+### RESPONSE afrixnli_swa_335
+entailment
+### END
+### RESPONSE afrixnli_swa_344
+entailment
+### END
+### RESPONSE afrixnli_swa_355
+entailment
+### END
+### RESPONSE afrixnli_swa_361
+entailment
+### END
+### RESPONSE afrixnli_swa_385
+entailment
+### END
+### RESPONSE afrixnli_swa_398
+contradiction
+### END
+### RESPONSE afrixnli_swa_399
+entailment
+### END
+### RESPONSE afrixnli_swa_408
+neutral
+### END
+### RESPONSE afrixnli_swa_421
+entailment
+### END
+### RESPONSE afrixnli_swa_444
+contradiction
+### END
+### RESPONSE afrixnli_swa_460
+neutral
+### END
+### RESPONSE afrixnli_swa_462
+contradiction
+### END
+### RESPONSE afrixnli_swa_469
+neutral
+### END
+### RESPONSE afrixnli_swa_477
+entailment
+### END
+### RESPONSE afrixnli_swa_487
+entailment
+### END
+### RESPONSE afrixnli_swa_495
+contradiction
+### END
+### RESPONSE afrixnli_swa_509
+contradiction
+### END
+### RESPONSE afrixnli_swa_519
+entailment
+### END
+### RESPONSE afrixnli_swa_522
+neutral
+### END
+### RESPONSE afrixnli_swa_529
+entailment
+### END
+### RESPONSE afrixnli_swa_532
+contradiction
+### END
+### RESPONSE afrixnli_swa_542
+contradiction
+### END
+### RESPONSE afrixnli_swa_557
+neutral
+### END
+### RESPONSE afrixnli_swa_560
+neutral
+### END
+### RESPONSE afrixnli_swa_585
+neutral
+### END

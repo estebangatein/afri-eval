@@ -1,0 +1,201 @@
+index,prompt_no,prompt,target,raw_output,filtered_output,f1,acc
+9,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Dan haka ban tabbatar da mene dalili ba. 
+Hypothesis: Na tabbatar da mene dalilin.",2,contradiction,2,1.0,1.0
+25,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Amma an rarraba su kamar su waye zasu sa hannu a gonar da kuma su waye yaran gida, Kamar dai haka--- 
+Hypothesis: Sun kasa samun matsaya akan wa zai sa hannu a gona kuma wa ya dace ya zauna a gida.",0,contradiction,2,0.0,0.0
+33,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Koda jirgin saman ya kama da wuta, abin da yasa, zai uh, ƙone kuma zai narke ta sashin sinadari lead saboda tururin ya fita. 
+Hypothesis: Zaa iya ƙunshe tururin a lokacin wutar kuma.",1,contradiction,2,0.0,0.0
+50,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kuma ya aka yi yayi kamar yadda nake ƙoƙarin nayi? 
+Hypothesis: Ina so na gama aikina mako mai zuwa.",1,neutral,1,1.0,1.0
+105,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Eh tana da kirki, ka san ta. 
+Hypothesis: Ina tunanin ta san ta haɗu.",1,neutral,1,1.0,1.0
+124,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: A misali, a makura, duka kwayoyin halitta suna juyawa ne zuwa launin shunayya. 
+Hypothesis: Yana yiwuwa duka kwayoyin halittar su canja launi.",0,entailment,0,1.0,1.0
+132,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kuma a nan, ina tunanin,  akwai ƙaramar alama da ke nuni cewa sashin duniya na halittu masu rai yana cigaba da haɓaka kansa dan ya rayu. 
+Hypothesis: Sashin duniya na halittu masu rai yana yawan canza wa.",0,neutral,1,0.0,0.0
+145,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Na cigaba da kara yaba masa? 
+Hypothesis: Ina tunanin, ko yana bukatar karin yabawa a wajena.",0,neutral,1,0.0,0.0
+153,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: An rataye shi a baynar jama'a a 19 ga watan Maris 1875 a San Jose, California. 
+Hypothesis: California na gudanar da kisa ta hanyar rataya a bayyane har ƙarshen shekerar 1875.",0,neutral,1,0.0,0.0
+204,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Tabbas, Dan haka, Zan gaya ma. 
+Hypothesis: Shikenan, Zan gaya ma maganar.",0,neutral,1,0.0,0.0
+207,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ah! Kuma ta wacce hanya kake nufi? 
+Hypothesis: Wani yana tambayar ta wacce hanya zaa bi.",0,entailment,0,1.0,1.0
+229,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Tafiya cikin ƙasaita, ya zagaye ginin katangar kuma ya shige ta manyan ƙofofin zuwa cikin farfajiyar. 
+Hypothesis: Ta manyan ƙofofin kawai ake iya shiga cikin farfajiyar. ",1,neutral,1,1.0,1.0
+234,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: A gaskiya taya zan iya kama su? Yana cikin yarjejeniyar. 
+Hypothesis: Bani da Ƙwari gwiwar kama su.",0,neutral,1,0.0,0.0
+257,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Sun kasance cikin juriya da kuma suna bada taimako,  duk da sun san duk kyawun bakin ruwan yanzu ba nasu bane ba. 
+Hypothesis: Da su suke da mil dari biyar na gaɓar bakin tekun.",1,neutral,1,1.0,1.0
+264,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Idan zai yiwu, kayi ƙoƙarin gane jigon kafin a fara. 
+Hypothesis: Ba sai ka fahimci jigon ba kafin a fara; zai ɓata jin dadin nan gaba.",2,contradiction,2,1.0,1.0
+266,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Idan zai yiwu, kayi ƙoƙarin gane jigon kafin a fara. 
+Hypothesis: Ajin zai maka sauƙi idan ka gane jigon littafin.",1,neutral,1,1.0,1.0
+275,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Shekaru 1,400 kafin a gina fadar Estei, Milreu ma gini ne mai girma a wajan mutanen masu daraja. 
+Hypothesis: Milreu na nan tsakiyar cikin garin.",2,neutral,1,0.0,0.0
+301,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Yawancin jaha da ƙananan hukumomi suna da ƙarin dokokin duba aiki. 
+Hypothesis: ƙananan hukumomi ba su da wasu buƙatu ko daya.",2,contradiction,2,1.0,1.0
+315,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ragowar hoɓɓasan mu na nan tafe ko kuma a tsare wanda ya haɗa da. 
+Hypothesis: mafi yawancin hoɓɓasan mu an fara aiwatar da su.",1,neutral,1,1.0,1.0
+368,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: a tafiyar su zuwa Bosnia, duba bayannan sirri, tuhumar dan kungiyar al Qaeda na Saudi,  Oktoba 3, 2001. 
+Hypothesis: ba shaidar da ta nuna dan al Qaeda ya na zuwa Bosnia.",2,contradiction,2,1.0,1.0
+407,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: rashin sadarwa na cikin babban matsalar da World Trade Center, Pentagon, ds Somerset County, Pennyslyvnia da gurin haɗari inda manyan ofisoshi suka amsa da manyan offisoshi suka bada amunna. 
+Hypothesis: mutane sun sha wuyan sadarwa a world trade centre",0,entailment,0,1.0,1.0
+411,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: da zargin yadda akai cinikin, mahukuncin ya nisanta kan sa da Hazmi da Mihdhar amma ba kafin su samu taimakon da suke buƙata ba. 
+Hypothesis: mahukuncin yai gaggawar tuntububar hukuma kuma ya ƙi yai taimako akan wannan matsalar",2,contradiction,2,1.0,1.0
+430,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: idan muka bar farashin mu da arha, dole mu zo gare ku, masu sauraren mu, mu roke ku ku tallafa mana da karo karo don cimma burin mu. 
+Hypothesis: zamu iya barin farashin a ƙasa in muna so, ba tare da ƙudin ku ba, amma shugaban mu na son jin dadin sa",2,contradiction,2,1.0,1.0
+439,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: wannan kyautar naka a wannan loƙacin zai iya baka ƙarin garabasa na harajin ƙarshen shekara. 
+Hypothesis: amma kash, masu bamu shawara akan haraji zasu baka shawarar kar ka bada wani kyauta.",2,neutral,1,0.0,0.0
+443,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: kamar yadda ka sani, zama daya daga cikin wannan ƙungiyar ya hada da abokanai, da tsoffin yan makarantar nan wanda suka bada karo karo na $1000 ko fiye da haka wa wannan makarantar horon masu aikin shari'a a kowannne shekara. 
+Hypothesis: mun so mu tambayi wannan ƙungiyar da ta yi wa wannan makaranta karo karo na ƙudi, amma bamu taba yi ba da.",2,neutral,1,0.0,0.0
+444,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: a matsayin yaron da aka haifa a cikin shekarun 50's, daya daga cikin abin da nafi jin dadin tunawa shine zuwa gidan kallon wasanin kwaikwayo na Civic Theatre. 
+Hypothesis: ina ƙarami na tsani zuwa gidan kallon wasan kwaikwayo, shi yasa na zama dan kimiyya.",2,contradiction,2,1.0,1.0
+467,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: siyar da tikitin da suskirbshan ba zai iya bada ƙudin kula da shirin kakar gabadaya ba. 
+Hypothesis: sayar da tikiti da subskirbshan zai kula da kaso 70 na kudin gudanarwa wa gabaki daya kakar mu.",1,neutral,1,1.0,1.0
+469,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: SABBIN ZUWA KOWANNE KYAUTA NA BADA MA'ANA SOSAI. 
+Hypothesis: kowanni kyauta da aka bayar yana da amfani ga wani abu.",0,neutral,1,0.0,0.0
+477,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: kudin tikiti bazai kai a kula da wandannan shirye shiryen ba. 
+Hypothesis: da alamu kudin tikiti bazai kai a kula da shirye shiryen na ba.",0,entailment,0,1.0,1.0
+480,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Omnia vincit amor( sai har kayi aiki wa Weekly Standard): Brit Hume (labaran Fox na ranar Lahadi) suna hasashen dalilan da zai sa Lewinsky baza tai ba tana masifar ƙaunar shugaban ƙasa. 
+Hypothesis: Brit Hume babban mai bada rahoto ne a Fox.",1,neutral,1,1.0,1.0
+481,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Omnia vincit amor( sai har kayi aiki wa Weekly Standard): Brit Hume (labaran Fox na ranar Lahadi) suna hasashen dalilan da zai sa Lewinsky baza tai ba tana masifar ƙaunar shugaban ƙasa. 
+Hypothesis: Brit Hume na yi wa CNN aiki.",2,contradiction,2,1.0,1.0
+490,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: abinda fim din ya tsallake bai fada ba shi ne cewa Kaufman ya yawaita magana zai shiryawa kan sa mutuwa. 
+Hypothesis: fim din na da hira da Kaufman mai zurfi akan mutuwarsa.",2,neutral,1,0.0,0.0
+493,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Rockefeller ya tsinci kan sa a halin ƙunchi da bai shirya ba a lokacin dayake naushin McClure domin rama wa Angel Tarbell. 
+Hypothesis: Rockefeller yana bayarwa.",0,neutral,1,0.0,0.0
+497,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: a kwanannan a matsalar kasuwanci a New York, Klayman ya tsinci kansa a wani tuhuma na ƙabilanci. 
+Hypothesis: akwai tuhuma akan Klayman akan ƙabilanci.",0,entailment,0,1.0,1.0
+501,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: saboda kula ya fi amfani a gurin mai guje guje wannan baya nufin cewan yanayin sa bai da amfani, dai. 
+Hypothesis: ana haifan masu wasan gujeguje da shi a jinin su ana gani ake gane wa.",2,neutral,1,0.0,0.0
+502,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: saboda kula ya fi amfani a gurin mai guje guje wannan baya nufin cewan yanayin sa bai da amfani, dai. 
+Hypothesis: iya guje guje yafi karfi idan mutum na samun horarwa fiye da zama hallitarsa.",0,neutral,1,0.0,0.0
+509,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: mafi tsufa da girma wurin bugu na jami'a-- Oxford-- ya sanar da cewan zai gsoke jerin rubutattcen waƙe. 
+Hypothesis: jami'ar ta himmatu akan adana jerin rubutaccen waƙe kuma sun yi alƙawarin baza su daina ba.",2,contradiction,2,1.0,1.0
+513,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: wassani ba su bane kadai ake ma caca ba a wadannan wuraren. 
+Hypothesis: Caca akan takarar siyasa da zabubbuka su ma ana karbar su a nan wuraren.",1,neutral,1,1.0,1.0
+518,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: a 25 ga watan August, a taron Democratic na kasa da aka bude a Atlantic City, N.J., Johnson a lokacin yana dan shekara 56, yayi barazanar janyewa daga takarar neman kujerar shugaban ƙasa a rikodin har uku. 
+Hypothesis: Johnson na bada barazanar janyewa.",0,entailment,0,1.0,1.0
+523,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: akan wannan ajiyar dokar yancin dan adam din da FBI su ke amfani ta ba daidai ba a binciken asalin ofishin tafiye tafiye na White House, har aka sama masa suna da Filegate. 
+Hypothesis: White House basa amfani da FBI ta yadda ya dace.",0,neutral,1,0.0,0.0
+525,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Tung yayi alƙawarin ya ƙarya masu saye da sayar da gidaje, amma dayawa na tunanin haushin kare yake ba zai iya komi ba. 
+Hypothesis: Tung bai damu da siye da sayar da gidaje ba.",2,contradiction,2,1.0,1.0
+530,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ƙararrakin sun hada da na kayayyaki, ma'aikatan jirgi mara sa mutunci, sake lokutan jirgi ba tare da dalili ba, ƙarin ƙudi. 
+Hypothesis: ba a samu ƙorafi ba kwata-kwata.",2,contradiction,2,1.0,1.0
+535,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Charles Lane din New Republic ya ce labaran sace mutane ba ya wuce tarihin rahoton rashin gaskiayar aikin jarida na Gabriel Garcaa Marquez.  
+Hypothesis: Charles Lane ya sayar da motoci.",2,neutral,1,0.0,0.0
+537,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kotu ba shi kadai ba ne ya tara yan siyasa ba a Washington da safiyar yau.  
+Hypothesis: ba kotu bane kadai gurin yan siyasa a Washington.",0,neutral,1,0.0,0.0
+558,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: idan mutum na da bugun 1984, zai iya tsanar siyan wannan littafin fiye da briefer (ya fi arha) suffliment. 
+Hypothesis: wallafar 1894 ya fi dukkan su kyau.",1,neutral,1,1.0,1.0
+561,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Barnstein yayi bayani a gabatarwar. 
+Hypothesis: Bernstein bai zurfafa bayani ba.",1,neutral,1,1.0,1.0
+571,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: sa kai da zafi na janyo jiri. 
+Hypothesis: zafi mai yawa na iya sa jiri wani sa'in.",0,entailment,0,1.0,1.0
+573,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ba wata sana'ar da take da babban ɗabi'ar ƙin ɗaukaka kai. 
+Hypothesis: sana'o'i dayawa na ji da kansu.",1,neutral,1,1.0,1.0
+577,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: kuma da jin kai, waɗannan tsummokaran na samun suna mara kyau a ƙananun gurin sana'o'in su da amfani da sunayen zolaya, a tsakanin su, hirar gurin aski, da kuma gurin hulɗa na yau da kullum. 
+Hypothesis: wannan takardun basu da ƙima.",0,neutral,1,0.0,0.0
+589,3,"Given the following premise and hypothesis in Hausa, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: da aka tunkare su da yanayin isa da kuma ban mamaki, mutanen Birtaniya sun shaida girmamawa ta yadda da maganar su. 
+Hypothesis: Birtaniya ta mamaye tattalin arzikin duniya.",1,neutral,1,1.0,1.0

@@ -1,0 +1,612 @@
+You will receive 100 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK afrixnli_ibo_0 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ọdịmma, anaghị m echedi maka nke ahụ, mana adaara m nọọ mba n'obi, ma, m mechaa gwawa ya okwu ọzọ. 
+Hypothesis: A gwa beghị m ya okwu ọzọ.
+
+===== TASK afrixnli_ibo_5 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ha gwara m na, uh, na a ga-akpọrọ m otu nwamadi ma emecha ka m hụ. 
+Hypothesis: Nwamadi ahụ gburu ntakịrị oge tutu ọ pụta.
+
+===== TASK afrixnli_ibo_14 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Abụ m naanị onye na uh, gbaturula ihe eji agbago ma ọ bụ agbatu ngwaorụ ndị ahụ maka, nlele ihe ahụ n'ime ụlọ elu ntakịrị ndị ahụ.  
+Hypothesis: E nwere mmadụ ole na ole n'ime anyị bụ ndị gbaturu ngwaọrụ ahụ eji agbago ma ọ bụ agbatu ngwaorụ maka ule ahụ.
+
+===== TASK afrixnli_ibo_34 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ọ bụrụgodị na ụgbọelu na-agba ọ́kụ́, gịnị mere ọ, ọ ga uh, agba ọ́kụ́ ma ọ ga agbazee site n'akụkụ ígwè ka ọ́kụ́ ahụ nwuputa. 
+Hypothesis: Ịcha-ọ́kụ́ ahụ ga-enwuputa site n'akụkụ ígwè ka ụgbọelu ahụ gbachara ọ́kụ́.
+
+===== TASK afrixnli_ibo_45 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Achọrọ m ị sị na o nweghị ịhe égwù ọbụla dị n'ịji ogbunigwe ahụ baa n'ime maka na ọ gaghị agbawa agbanyeghị otu ọbụla o siri dasie ị́ké n'ala. 
+Hypothesis: Ogbunigwe ahụ bụ nke onye n'akwọ ụgbọ elu menyụrụ.
+
+===== TASK afrixnli_ibo_65 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: éè ọ dị nọọ mma mmiri ọ na-ezo kemgbe 
+Hypothesis: Ọ bụ nnọọ óké ihe iyi egwu na anwụ a na-adịghị akwụsị akwụsị.
+
+===== TASK afrixnli_ibo_85 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: kedụ ka ị ga-esi e mmegharị ahụ 
+Hypothesis: Enwere m mmasị na mmegharị ahụ maka na achọrọ ụfọdụ ọrụ na-emetụ n'obi.
+
+===== TASK afrixnli_ibo_86 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: kedụ ka ị ga-esi e mmegharị ahụ 
+Hypothesis: Biko kwụsị ikwu maka mmegharị ahụ.
+
+===== TASK afrixnli_ibo_94 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: nke ahụ bụ ebumnobi ha oh 
+Hypothesis: Nke ahụ abụghị kwa ịhe ha chọọrọ. 
+
+===== TASK afrixnli_ibo_98 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: njikwa egbe pụtara ịji aka abụọ eme ịhe 
+Hypothesis: Jiri aka abụọ ma ọ bụrụ na-ịchọrọ ímù njikwa egbe.
+
+===== TASK afrixnli_ibo_100 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: na uh mana ọ nọkatara bịa n'ebe a na-amaghị amaghị m ebe o si bịa mana 
+Hypothesis: Ọ bịara ọsịsọ mana ama m nọ ebe o nwere ị́ké ị sị abịa.
+
+===== TASK afrixnli_ibo_123 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ọmụmatụ, na ọ karịsịa, jinu niile tụgharịrị chaa ododo. 
+Hypothesis: Na ịkachasị, nanị ọkara jinu ahụ ga-agbanwe ododo. 
+
+===== TASK afrixnli_ibo_134 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Na e nwere, echere m, ịhe ngosi mọlịkụl na biosphere nọ nọọ na-akpụkọrita onwe ya  n'oge kwere nnapụta maka ịdị na-agbasa ịhe ndị e tinye kọrọ ọnụ. 
+Hypothesis: Biosphere ahụ adịghị agbanwe.
+
+===== TASK afrixnli_ibo_138 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ya mere, ndị okenye ekwesịghị ị na-akụziri ụmụntakịrị na-ebidobeghị akwụkwọ ịghọ aghụghọ, dịka ha si eme mgbe ụfọdụ oge ha chọrọ ị nyere ha aka ịmụta izu okwe maọbụ ịhe ndị ọzọ yiri ha.  
+Hypothesis: Ụmụntakịrị ebidobeghi akwụkwọ site n'ebumpụta ụwa ka mma n'idozi izu okwe karịa n'egwuregwu ịghọ aghụghọ.
+
+===== TASK afrixnli_ibo_149 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: E nwere ị́ké ị wu atụmatụ ndị spin netwọk n'akụkụ dị iche iche.  
+Hypothesis: E nweghị ike ịche gbasara Spin Network n'akụkụ dị iche iche.
+
+===== TASK afrixnli_ibo_158 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: N'oge ọgba-aghara ahụ, osimiri ndụ ndụ ahụ na-egbuke egbuke na-asọpụta.  
+Hypothesis: Osimiri ahụ na-acha akwụkwọ ndụ akwụkwọ ndụ, ma dịkwa ka ọ na-ésī.
+
+===== TASK afrixnli_ibo_163 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ụdị echiche ogo elu ọbụla, ọ rụtụrụ aka, dịka o siri pụta na mkparịta ụka na sosha midia, n'etiti nwata ahụ na ndị nnọchiteanya omenala ya dịka ha na-esonye n'ọrụ arụkọtara ọnụ.  
+Hypothesis: Ị́kụ̀ ázụ̀ bụ otu ọrụ e nwekọrọ ọnụ n'etiti ọtụtụ omenala ndị dị iche iche. 
+
+===== TASK afrixnli_ibo_187 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mana agaghị m echefu na mgbe m nọ dịka ohu n'ezinụlọ nwannenna gi nke nwoke na Barbados, ị ji obiọma were leeta m. 
+Hypothesis: Ị taara m nnukwu ahụhụ, ma metọọ m karịa unyi.
+
+===== TASK afrixnli_ibo_199 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: E kwesịrị m ịma na ọ dịghị mma ị bịa nso na Jamaica n'abalị. 
+Hypothesis: E meere m njem gaa Jamaica site na nnukwu ụgbọ mmiri.
+
+===== TASK afrixnli_ibo_203 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Echiche Blood nọ na nke a nakwa ịhe ndị ọzọ dịka ọ tọgbọrọ n'ebe ahụ n'elu àkwà ndina.  
+Hypothesis: Blood n'echesi echiche ike gbasara mgbe ikpeazụ ọ hụrụ nne ya.
+
+===== TASK afrixnli_ibo_228 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: N'aga nwayọọ, ọ gaara gburugburu mgbịdị nsogbu ahụ, ma gafee ọnụ ụzọ ámá ukwuu ahụ banye n'ime ogige. 
+Hypothesis: Ebe ọnụ ụzọ ámá ukwuu gbachiri agbachi, o mafere ihe mgbochi, banye n'ime ogige.
+
+===== TASK afrixnli_ibo_253 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: N'ụdị doro anya, mgbe ahụ, na ịsonye na World War II bidoro na British Commonwealth Air Training Plan, jiri eluigwe nwere nchekwa nke Canada gwado ndị ọkwọ ụgbọelu maka agha. 
+Hypothesis: Eluigwe Canada enweghị ogbunigwe.
+
+===== TASK afrixnli_ibo_265 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ọ bụrụ na-okwere ịme, kwee ka ịghọta izu nzuzo ahụ n'ọdịnihu.  
+Hypothesis: Gbaa mbọ ka ịghọta izu nzuzo ahụ n'ọdịnihu, ma ọbụrụ na ọ ga-ekwe gị mee.
+
+===== TASK afrixnli_ibo_272 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Cheta ka ị zoo ịhe onwunwe niile a na-ebupu ebupu pụọ n'ebe enwe nọ. 
+Hypothesis: Ọ dịghị mkpa ka ị zoo ihe onwunwe gị n'ebe enwe nọ.
+
+===== TASK afrixnli_ibo_274 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ịhe dịka áfọ̀ 1,400 tupu e wue Palace of Estei ahụ, Milreu bụ kwa nnukwu ụlọ obibi onye ámá àmà .  
+Hypothesis: Milreu anọghị n'obodo ahụ. 
+
+===== TASK afrixnli_ibo_297 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Na Prinsengracht, Otto Frank na ezinụlọ ya zoro n'okpuru ụlọ ebe azụmahịa ha ruo ihe karịrị afọ abụọ tupu a chọpụta. 
+Hypothesis: A nwụdere Otto Frank n'ụbọchị nke abụọ.
+
+===== TASK afrixnli_ibo_313 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Faịlụ ikpe nwere ike ikwesị ka atụgharịa ya maka ndị ahịa ahụ ndị gụrụ asụsụ ọzọ n'abụghị Bekee.  
+Hypothesis: E nwere ike itinye failụ ikpe na Chinese ma ọ bụ Russian. 
+
+===== TASK afrixnli_ibo_320 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Tinye ịhe ndị dịka obere oge, ịhichapụ ịhe ederede mbụ nke kọmputa, na enweghị ohere ịnweta akwụkwọ ndị a chọrọ. 
+Hypothesis: Ha dowere faịlụ ndị dị na mmalite.
+
+===== TASK afrixnli_ibo_324 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ọ bụghị naanị na ịchekwa ego na-emetụta ọnọdụ akụnụba, mana akụnụba n'onwe ya na-emetụta Ịhọrọ ịhe a ga-echekwa.  
+Hypothesis: Ịhọrọ ma mmadụ ọ ga-echekwa ego ma ọ gaghị bụ nke akụnaụba ha na-emetuta. 
+
+===== TASK afrixnli_ibo_365 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Onyembikọ n'ụlọ ahụ nke kwụrụ Hazmi na Mihdhar ụgwọ n'oge 2000 bụ nwaafọ obodo doro anya n'erubeisi n'iwu nwere ọtụtụ oge, bụrụ enyị ndị uwe ojii ọchịchị ịme obodo na ndị ọrụ FBI.  
+Hypothesis: Hamzi na Mihdhar gbazitere otu ọnụ ụlọ.
+
+===== TASK afrixnli_ibo_379 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ozi nyocha, ajụjụ ọnụ nke a gbara Binalshibh, Oct. 1,2002. 
+Hypothesis: A gbaara Binalshibh ajụjụ ọnụ na 2002.
+
+===== TASK afrixnli_ibo_421 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Indianapolis bụ n'ezie otu n'ime ebe kachasị mma ndị na-eme ihe nkiri ịrụ ọrụ ọtụtụ 
+Hypothesis: Ọ bụrụ na ị bụ onye na-eme ihe nkiri, i kwesịrị ịtụle ịkwaga Indianapolis.
+
+===== TASK afrixnli_ibo_427 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ma igbe ndị a ga-anọ na nkechi ha ọtụtụ oge mgbe e jiri tọhee onyinye ndị ọzọ gara. 
+Hypothesis: A ga-emepe igbe ndị a tupu a tọpee onyinye ndị ọzọ.
+
+===== TASK afrixnli_ibo_435 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Na mbido, ndị mmadụ nwere ike ị sonye site n'inye onyinye $1000 enweghị mmachi kwa afọ ma ọ bụ karịa maka Chancellor's Circle, ma ọ bụ nke $500 ma ọ bụ karịa maka ndị Chancellors Associates. 
+Hypothesis: Ndị mmadụ nwere ike isonye n'otu n'otu mgbe ha nyechara obere onyinye $50.
+
+===== TASK afrixnli_ibo_448 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ma ọ bụrụ na otu onye na-ede leta a na-enye naanị $18. 
+Hypothesis: Ọ bụrụ na ị nye $18, anyị ga-enye gị onyinye.
+
+===== TASK afrixnli_ibo_460 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Biko adabala n'ịme ndepụta ndị ná-anaghị enye ego.  
+Hypothesis: Ndepụta ndị anaghị enye ego anyị ka a ga-ebiputa ka ụwa niile leere, ya mere kwenyere m, ị gaghị achọ ka emenye gị ihere otu a.
+
+===== TASK afrixnli_ibo_462 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ohere ịba n'ịme ala anyị ga ka a ga-emepe nye onye ọbụla nwere kọmputa na mọdem. 
+Hypothesis: Ndị mmadụ achọghị ihe ọ bula maka nkpọbata..
+
+===== TASK afrixnli_ibo_463 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ohere ịba n'ịme ala anyị ga ka a ga-emepe nye onye ọbụla nwere kọmputa na mọdem. 
+Hypothesis: Ndị mmadụ chọrọ ma kọmputa ma mọdem iji nweta banye. 
+
+===== TASK afrixnli_ibo_468 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: AHỊA ỌHỤRỤ ONYINYE ỌBỤLA NA-EME IHE DỊ ICHE! 
+Hypothesis: A na-edekọ onyinye niile ma n'ekwupụta ya na akwụkwọ nta akụkọ anyị kwa ọnwa. 
+
+===== TASK afrixnli_ibo_484 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Emeela ọtụtụ ihe ịkpọ Michael Apted ka o webata mkpatụ aka mmadụ n'usoro ahụ.  
+Hypothesis: A kpọrọ Michael Apted ka o tinye ogo nke onwe n'usoro ahụ. 
+
+===== TASK afrixnli_ibo_490 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ịhe ị́he nkiri ahụ leghara anya ịkpọpụta bụ na Kaufman kwuuru ọtụtụ mgbe otu ọ ga-achọ ime ọnwụ nke ya.  
+Hypothesis: Ihe nkiri ahụ nweere ajụjụ ọnụ bara ime n'aka Kaufman maka ọnwụ ya. 
+
+===== TASK afrixnli_ibo_503 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Naanị maka na ọzụzụ nwere mmetụta buru ibu n'ịhe ndị egwuregwu ịgba ọsọ apụtaghị na mburu pụta ụwa arụghị ọrụ, n'agbanyeghị.  
+Hypothesis: Ọtụtụ ndị ọgba ọsọ na-enwe ọzụzụ ma opekata mpe awa asatọ izu ụka ọbula.
+
+===== TASK afrixnli_ibo_510 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: E nwere ihe nrite nkasi obi maka ndị mmadụ, agbanyeghị.  
+Hypothesis: Ihe nrite nkasi obi bụ ihe efu abuo na-akwọ ihe ọsọ ọsọ maka onye ọ bụla.
+
+===== TASK afrixnli_ibo_516 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Na Aug. 25, mgbe ọgbakọ Democratic mepechara na Atlantic City, N.J., Johnson, mgbe ahụ gbara afọ 56, yiri egwu na mkparịtaụka atọ edekọrọ na ọ ga-ewepụ onwe ya n'ịzọ maka ọkwa onyeisi ala.  
+Hypothesis: Johnson na-enwe mmetụta enweghị nkwado.
+
+===== TASK afrixnli_ibo_527 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Tung a ṅụọla iyi ịnwụchi ndị na-etinye ego n'ihe onwunwe, mana ọtụtụ cheere na ụja ọ na-agbọ karịrị arụ ọ na-ata.  
+Hypothesis: Tung chọrọ ịmetụta ndị na-etinye ego n'ihe onwunwe.
+
+===== TASK afrixnli_ibo_558 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ma ọ bụrụ na mmadụ nwere mbipụta nke 1984, ọ kaara iwe iwe ịzụ akwụkwọ a karịa nke dị nkenke (ma dị obere ọnụ) mgbakwunye.  
+Hypothesis: Mbipụta nke 1984 bụ nke kachasị mma na ha.
+
+===== TASK afrixnli_ibo_559 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ma ọ bụrụ na mmadụ nwere mbipụta nke 1984, ọ kaara iwe iwe ịzụ akwụkwọ a karịa nke dị nkenke (ma dị obere ọnụ) mgbakwunye.  
+Hypothesis: Akwụkwọ ahụ abụghị maka orire. 
+
+===== TASK afrixnli_ibo_588 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Nke agwa nke a chere ha n'ihu ma jutu ha anya, ndị Britain kwetara ịnye ha úgwù site n'iji mkpụrụ edemede ukwu e depụta mkpụrụ okwu ahụ. 
+Hypothesis: Ndị Britain enweghị nkwanye ùgwù.
+
+===== TASK afrixnli_ibo_594 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ka o siri mee, n'ezie, e nwere olu asụsụ bekee pụrụ iche n'ime Britain karịa n'ime North America, na onye ọbụla wepụtagoro oge gee ha ma na ụfọdụ abụghị a na-aghọtakọ ọnụ.  
+Hypothesis: Britain nwere ọtụtụ asụsụ Bekee dị iche iche, na-akari ndị nọ na North America n'ọnụ ọgụgụ.
+
+===== TASK afrixnli_ibo_597 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Onye na-asa ajụjụ na Tennessee jiri ihu igwe nkịta kọwaa 'n'oge, mgbe eluigwe na-enweghị mmiri ozuzo', nke nwere ị́ké ịpụta n'okwu ihu igwe nkịta nke na-arụtu aka n'oge ọkọchị nke Ọgọọst.  
+Hypothesis: Dika onye na-asa ajụjụ ahụ si kwuo, ihu igwe nkịta bụ ihe eji akọwa oge udu mmiri.
+
+===== TASK afrixnli_swa_14 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ni mimi pekee nilikua nayo uh, ushawahi endeleza dhibiti za majaribio katika chumba cha 'miniature altitude'. 
+Hypothesis: Kulikuwa na wachache wetu waliokimbiza wasimamizi kwa ajili ya mtihani.
+
+===== TASK afrixnli_swa_20 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kuna makadirio ya mtiririko wa fedha kwenye dawati yangu na, um, uh, ni kwa na kama vile Cutty, ndiyo jina la mteja. 
+Hypothesis: Hatuna wateja wowote walioitwa Cutty.
+
+===== TASK afrixnli_swa_26 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: walipingana kuhusa ni akina nani walikuwa vijana wa mikono na ni akina nani walikuwa vijana wa kushinda nyumbani. Ilikuwa... 
+Hypothesis: Hawakuweza kukubaliana nani anayetakiwa kufanya kazi katika shamba la pamba na nani anapaswa kupiga sakafu deki.
+
+===== TASK afrixnli_swa_34 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Hata kama ndege ile ilikuwa inateketea, kwa nini, ingekuwa uh, teketea and ingeweza kuyeyuka kwa sehemu ya risasi ili mionzi kuvuja. 
+Hypothesis: Mionzi ingeweza kuvuja kutoka sehemu ya uongozi baada ya ndege kuchomeka.
+
+===== TASK afrixnli_swa_46 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Nataka kusema ya kwamba hakuwa na hatari yoyote ya kuingia na bomu kwa sababu haiwezi kulipuka, licha ya vile ingeanguka kwenye ardhi. 
+Hypothesis: Bomu hiyo haikuwa na nafasi ya kulipuka.
+
+===== TASK afrixnli_swa_49 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Na jinsi gani inavyofanana hasa na ninachojaribu kufanya. 
+Hypothesis: Najaribu kufanya hivi, kwa wazi.
+
+===== TASK afrixnli_swa_52 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Lakini hata hivyo, wanyama wangekuwa huru wakati wote, hasa mbuzi. 
+Hypothesis: Mbuzi zilitoroka mara kwa mara.
+
+===== TASK afrixnli_swa_71 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Jameni, uko na shinda ya pekee ulivyoundwa. 
+Hypothesis: Kuna tatizo lililosababishwa namtandao huu usio wa kawaida.
+
+===== TASK afrixnli_swa_75 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: oh lakini hata hivyo watoto wangu sasa wana miaka ishirini na ishirini na nne, hivyo sihitaji 
+Hypothesis: Sihitaji kwa sababu watoto wangu wana zaidi ya umri wa miaka ishirini.
+
+===== TASK afrixnli_swa_108 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ndio, alitoa wazo la kupata uh um jinsi ungetumia. 
+Hypothesis: Alipendekeza kununua ombwe.
+
+===== TASK afrixnli_swa_124 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kwa mfano, kwa kiwango cha juu kabisa, jeni zote hugeuka zambarau. 
+Hypothesis: Kuna uwezekano kwa chembe za urithi kugeuza rangi.
+
+===== TASK afrixnli_swa_132 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Na kuna, nadhani, kidokezo cha molekuli ambacho hifadhi cha maumbile kinaendelea kujishughulisha na utawala unaoweza kuendeleza kwa seti inayoenea ya mstari. 
+Hypothesis: Bayongahewa yenyewe hubadilika sana.
+
+===== TASK afrixnli_swa_141 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: [ Hii nchi imekuwa] iliyozaliwa katika Uhuru na kuwekwa wakfu kwa pendekezo kwamba watu wote wameumbwa sawa. 
+Hypothesis: Maelezo juu ya pendekezo hili yalirekodiwa katika nyaraka kadhaa za nyongeza
+
+===== TASK afrixnli_swa_152 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: (Kwa hasira) Hapana, hapana, sitaki ufe! 
+Hypothesis: Nitasikitika mno ikiwa utakufa!
+
+===== TASK afrixnli_swa_157 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Katika utawala wa machafuko, bahari ya kijani ya kumetameta hupungua. 
+Hypothesis: Bahari ilijaa samaki wadogo waliopigapiga dau.
+
+===== TASK afrixnli_swa_174 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Sonja mtoto huyo alianza kuiga kelele za binti yake. 
+Hypothesis: Hakuna aliyekuwa na tantrum.
+
+===== TASK afrixnli_swa_177 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Katika miaka hamsini na mitano inayoongoza kwenye vita vya wenyewe kwa wenyewe, Mahakama ilitumia nguvu hii kwa uhaba sana. 
+Hypothesis: Mahakama ilikuwa inatumia hii nguvu katika miaka iliyotangulia vita  vya wenyewe kwa wenyewe.
+
+===== TASK afrixnli_swa_193 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mimi ni mjumbe wa Mfalme kwa sehemu hizi zisiyosahilishawa mno, na jamaa wa karibu wa Bwana Sunderland. 
+Hypothesis: Mtukufu allinituma hapa karibu wiki moja iliyopita.
+
+===== TASK afrixnli_swa_200 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Nilipaswa kujua zaidi kuliko kuja karibu sana na Jamaica usiku. 
+Hypothesis: tuliwasili Jamaika na mke wangu mchana.
+
+===== TASK afrixnli_swa_201 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mawazo ya damu zilikuwa hapa na kule alipokuwa akipumzika  kitandani. 
+Hypothesis: Damu ilitiririka ndotoni isiyofahamika juu ya kitanda chake cha siku.
+
+===== TASK afrixnli_swa_211 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Sichulii paki la mfalme kwa urahisi. 
+Hypothesis: NImepatia mawazo mazito utumishi wa mfalme.
+
+===== TASK afrixnli_swa_223 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ukunjaji wa uso ulikunyanza kipaji chake. 
+Hypothesis: Alikuwa na hisia ya ugonjwa tumboni.
+
+===== TASK afrixnli_swa_238 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Nimekuwa nikimwinda huu mwaka na uliopita. 
+Hypothesis: Nimekuwa nikimfuatilia kwa karibu wiki hivi.
+
+===== TASK afrixnli_swa_310 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Matokeo yake, watunga uamuzi wa serikali na mameneja wanatumia njia mpya za kufikiria, kwa kuzingatia njia tofauti za kufanikisha malengo, na kutumia habari mpya kuongoza maamuzi. 
+Hypothesis: Wawakilishaji wa serikali wanajaribu kuongeza mamlaka yao kwa kufikiria vitofauti.
+
+===== TASK afrixnli_swa_333 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Teknolojia imeunganishwa sana na mchakato wa biashara katika mashirika haya kwa sababu teknolojia inaonekana kama njia ya kuwezesha biashara, si chombo tu . 
+Hypothesis: Programu ya kupanga ya kiwango cha juu ni mojawapo ya teknolojia muhimu biashara zinazingatia.
+
+===== TASK afrixnli_swa_335 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Teknolojia imeunganishwa sana na mchakato wa biashara katika mashirika haya kwa sababu teknolojia inaonekana kama njia ya kuwezesha biashara, si chombo tu . 
+Hypothesis: biashara hii yazingatia zaidi kwa teknolojia
+
+===== TASK afrixnli_swa_344 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kulingana na tathmini hii ya hatari, Centrelink ilianzisha mikakati maalum ya kuzuia lengo la kuelimisha walengwa na waajiri juu ya mahitaji ya kuripoti mapato. 
+Hypothesis: Centrelink ilikuwa na mikakati mingi kufundisha watu jinsi ya kuripoti mapato.
+
+===== TASK afrixnli_swa_355 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mchezo unapofanyika kwa hoteli na malipo mengine, uthibitishaji wa tripu halisi utafanywa. 
+Hypothesis: Safari yenyewe itatibitishwa kutumia gharama za mkahawa.
+
+===== TASK afrixnli_swa_361 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Katika ufanisi wa kupima, ukamilifu hauwezi kupatikana. 
+Hypothesis: Hauwezi kuwa mkamilifu.
+
+===== TASK afrixnli_swa_385 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Licha ya miaka miwili ya uchunguzi, FBI haikuweza kupata mfanyakazi wa ushirikiano au kujua utambulisho wake wa kweli. 
+Hypothesis: FBI hawangeweza kujua jamaa huyo alikuwa nani.
+
+===== TASK afrixnli_swa_398 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Barua pepe ya mchambuzi yaonyesha ya kwamba alikuwa anachanganya safu pana la onyo na vizuizi vya kisheria kuhusu kusambazwa kwa habari na sheria kuhusu matumizi ya habari iliyotoka kwa vituo vya uppekuzi na wakala wa wahalifu. 
+Hypothesis: Ripoti ya mchambuzi ilikuwa imevurugika sana kwamba hakuna mtu anayeweza kuiisoma.
+
+===== TASK afrixnli_swa_399 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Baadhi ya maafisa waliteuliwa kusaidia katika uokoaji wa Stairwell; wengine walichaguliwa kuharakisha uokoaji ndani ya plaza, Concourse, na stesheni ya PATH. 
+Hypothesis: Maafisa walipata kazi zao wenyewe.
+
+===== TASK afrixnli_swa_408 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Utafutaji wa data zilizopo kwa urahisi zinaweza kufungua leseni ya dereva, usajili wa gari, na orodha ya simu. 
+Hypothesis: Wachunguzi pia waliomba ruhusa ya upatikanaji wa hifadhidata za kitaaluma.
+
+===== TASK afrixnli_swa_421 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Indianapolis ni mahali pema zaidi kwa waigizaji kufanya kazi kwa watu wengi 
+Hypothesis: Ikiwa wewe ni muigizaji, unapaswa kuzingatia kuhamia Indianapolis.
+
+===== TASK afrixnli_swa_444 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kama mtoto nilopokuwa nikikua miaka ya 5O's, mojawapo ya kumbukumbu zangu zenye furaha ilikuwa kuhudhuria uzalishaji wa Ukumbi wa Civic. 
+Hypothesis: Nilichukia kwenda kwenye maonyesho ya michezo kama mtoto, hiyo ndiyo sababu nilikuwa mwanasayansi.
+
+===== TASK afrixnli_swa_460 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Tafadhali usisonge kwenye orodha yetu ya wafadhili iliyopotea. 
+Hypothesis: Orodha ya wafadhili wakale imechapishwa kwa ajili ya dunia kuiona, hivyo niamini hutaki aibu kama hiyo!
+
+===== TASK afrixnli_swa_462 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Upatikanaji wa viwanja vyetu utafunguliwa kwa mtu yeyote mwenye kompyuta na modem. 
+Hypothesis: Watu hawahitaji chochote ili kupata ardhi.
+
+===== TASK afrixnli_swa_469 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: MAPYA YALIYOWASILI, KILA ZAWADI LINALETA TOFAUTI! 
+Hypothesis: Kila zawadi inayotolewa  huhesabiwa kwa kitu
+
+===== TASK afrixnli_swa_477 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mapato ya tiketi haikimu gharama za programu hizi. 
+Hypothesis: Inaonekana kwamba gharama ya miradi hizi hazita lipiwa na faida kutoka kwa tiketi.
+
+===== TASK afrixnli_swa_487 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kutazama msichana aliyevaa koti nyeupe la manyoya na buti. 
+Hypothesis: Msichana huvaa nguo nyeupe.
+
+===== TASK afrixnli_swa_495 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Hivi karibuni, katika kesi ya biashara huko New York, Klayman alijikuta kwa upande mwingine wa mashtaka ya ubaguzi wa kikabila. 
+Hypothesis: Klayman alileta mashtaka ya ukabila Calfornia.
+
+===== TASK afrixnli_swa_509 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Vyombo vya habari vya chuo kikuu kongwe na kubwa zaidi duniani - Oxford - imetangaza tu kuwa inafuta orodha yake ya mashairi. 
+Hypothesis: Chuo kikuu imejitolea kulinda orodha ya mashairi na kuapa kuwa haitawahi ipiga marufuku.
+
+===== TASK afrixnli_swa_519 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Lamar Alexander aliangusha jitihada yake ya urais. 
+Hypothesis: Angalau mtu mmoja alikata tamaa kwa lengo lake la kuwa rais.
+
+===== TASK afrixnli_swa_522 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Juu ya rekodi hii ya uhuru wa kiraia ni matumizi mabaya ya FBI katika uchunguzi wa awali wa ofisi ya White House, na kinachokuja kujulikana kama Filegate. 
+Hypothesis: White House hutumia FBI kupeleleza wagombea wa kisiasa.
+
+===== TASK afrixnli_swa_529 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Malalamiko yalilenga matatizo ya mizigo, wahudumu wa ndege, usafiri wa ndege ulioyofutiliwa, ukatili katika kulipisha. 
+Hypothesis: Watu walilalamika kuhusu mizigo.
+
+===== TASK afrixnli_swa_532 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Lawrence Singleton,mwenye sifa mbaya ya ubakaji alivamia mwathiriwa mikono na alizuia miaka nane zelani,alizuiliwa tena kwa kumuuua mwanamke mwingine Florida. 
+Hypothesis: Ilikuwa dhahiri kwa kila mtu kuwa wakati wake gerezani ulikuwa umemrekebisha kabisa.
+
+===== TASK afrixnli_swa_542 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mtu anaweza kufikiria mwendeshaji wa buldoza kama vile anapokuwa katika barabara ya maendeleo mapya yanayoonyeshwa na msanidi  Vipi, Loyd ... 
+Hypothesis: Huwezi fikiria mtuzi wa tinga tinga.
+
+===== TASK afrixnli_swa_557 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Zaidi ya hayo, ina maneno tu ambayo yanajulikana kuwa yatokea katika karne ya ishirini, kwa mujibu wa Maandalizi, lakini imetoa matamshi ya kijeshi ya karne ya kwanza ya 20. 
+Hypothesis: Kumekua na lahaja tofauti kabla ya miaka karne ishirini
+
+===== TASK afrixnli_swa_560 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ikiwa mtu alikuwa na toleo la 1984, anaweza kuwa na hasira ya kununua kitabu hiki badala ya cha ziada kifupi (na cha chini). 
+Hypothesis: Kiongeza ni cha bei nafuu kuliko kitabu.
+
+===== TASK afrixnli_swa_585 =====
+Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Juu ya haya yote, tuna ukweli usiofurahisha kuwa kuandika kwa ustandi kwa kweli wakati mwingine hukumbukwa, kuchanganya tatizo. 
+Hypothesis: Watu ni rahisi sana kukumbuku uandishi mbaya.
+
+===== END OF TASKS =====
