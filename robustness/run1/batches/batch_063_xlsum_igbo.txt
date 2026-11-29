@@ -1,0 +1,76 @@
+You will receive 8 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK xlsum_igbo_362 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in igbo. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: 'Gọọmenti so na ihe mere ụlọ ji ada n'Anambra steeti ' Arc. Osita Okafọ Kọmishọna Anambara Steeti na-ahụ maka gburugburu bụ Michael Okonkwo gwara BBC na ọ bughi eziokwu na Gọvmenti Anamabra steeti etinyeghi aro na nchọputa ndị ọkamuta n'ihe gbasatara ịrụ ụlọ, nke ha nyere Gọọmenti na 2014 maka igbochi ụlọ ida n'Anambra steeti. Maazị Okonkwo kwuru nke a dịka nzaghachi okwu ọnyeisi ndị 'NIA' nke Amanbra steeti bu mazi Osita Okafor gwara ndi mgbasa ozi na Gọọmenti Anambra steeti dara ọnyụpa na itinye aro na nchọpụta e mere maka ihe gbasara ụlọ na-ada n'Anabmra steeti. Ndị otu a kwuru na-emeghi nke a soro n'ihe mere aka Gọọmenti Anambra steeti jiri wee dị n'ihe mere ụlọ ji ada n'Anambra ahụ. Micheal Okonkwo gara n'ihu kwuo na ha ga-etinyekwa ndị ọkamụta a na-akpọ "Architect" n'olu Bekee n'ime Kọmitii ọhụrụ Gọvanọ Willie Obiano hibere maka ịchọputa ihe mere ụlọji ada ma inyekwa aro maka igbochi ụlọ ida n'Anambra steeti. Ọ dọkwara ndị anambra steeti aka na ntị were sị na onye chọrọ ịrụ ụlọ jisie ike nata ikike eji arụ ụlọ na Anambra steeti tupu ha ebido ịrụ ụlọ. Cheta na ụlọ elu dara n'Onicha nso nso a. 
+
+Summary:
+
+===== TASK xlsum_igbo_367 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in igbo. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Ọtụtụ mmadụ nwụrụ maka ịgbuichi a Ịgbuichi dị ụzọ abụọ ama ama. Otu bụ ụdịrị ndị Nri na echi, nke ọzọ bu nke ndị Agbaja. Ichi Nrị na-ewu bu na gbụrụgbụrụ Ọka bu obodo di na Anambra steeti ugbua, nke Agbaja si na gbụrụgbụrụ Ọgwụ nke dịzị na Enugwu steetị. N'ime akwụkwọ akpọrọ Journal of International African Institute na Bekee, ha kọwara na ndị Igbo anaghị egbu ichi maka ị gosi ebe onye gburu ya sịrị bia. Ọ bụ maka igosi ogo, ọkwa maọbụ ugwu, na ị gosi na onye ahụ abaala otu ndị ọzọ. Ha na-akpọ ndị gburu ichi ndịnze maọbụ ndịichie. Naanị ndị dị ike ga-egbụ ichi Dịka omenaala siri kwu, ọ bụ sọọsọ ndị gburu ichi ga-emeri ọnwụ. N'oge ahụ, ha nwere nkwenye na ndị gburu ịchị ga-ebi ebeebe n'ala ndị mmụọ. Ndị gburu ichi anaghị arụ ọrụ dịka ndị ọzọ, ha anagị ebu ihe ọbụla n'elu isi ha. Ọ bụ arụ ị chọ ha okwu obụla maọbụ kpaso ha iwe. Igbuichi dị icheiche n'ala Igbo Ọ dị ezigbo mkpa ka ọnwa na anyanwụ dị n'ichi ọbụla ha ga-echị. Ọnwa na-ebụrụzọ, anyanwụ na-esote ya, nke atọ ga-abụ ichi ahụ. Ogbanje Otụtụ ndị igbo nwere nkwenye na Ogbanji ka dị ire Igbuichi ọzọ ha na-egbu bụ maka ụmụaka ha chere na ha bụ ogbanje. Dịka omenaala siri kwu, ha na-egbu ha ichi a ka mmụọ ogbanje naghị mata ha ma ọ bịa ọzọ. Ọzọ bụ igbu ichi maka ntị fụrụafụ. Ndị Igbo nwere nkwenye na igbuichi a ga-eme ka ntị ọbụla fụrụafụ gba mmee nakwa da ba n'ime. Etu e siri egbuichi Ọ bụ n'isi ụtụtụ ka onye chọrọ ị gbu ichi ga-ebilite, pụọ n'iro, dina n'ala cheli ihu ya elu. Ha ga-eji mma toro ogologo dị nkọ gbuo ichi a. Ọ bụ arụ ka onye ahụ bee akwa, maọbụ tie mkpu mgbe a na-egbu ya ichi a. Onweghị ihe ọbụla ha ga-enye ya maka ị nye aka ịdị ụfụ maọbụ ị kwụsị ọbara ga-agba n'oge igbu iche a. Igbuichi a bụ maka ị chọ mma Onweele ndị nwụrụ mgbe a na-egbu ha ichi, otụtụ ndị ọzọ kpuru isii maka ihe a. Ọ bụrụ na onye ha na-egbu ichi bee akwa, e nwere ike ị napụ ya akụnaụba ya. Ebe anaghị egbuichi n'ahụ mmadụ Anaghị egbu ichi na obi, uvu maọbụ n'ụkwụ, ọ bụ sọọsọ n'ihu na afọ ka ha na-egbu ichi. Igbuichi bụ ihe ogo Ihe kwụsịrị igbuichi Ugbua, onweghị onye ị ga-ahụ gburu udịrị ichi a na egbu mgbe gboo. Onya ọkammụta aha bụ Chigozie Nnabuihe kwuru na ndị niile gburu ichi a anwuchaala. O kwukwara na ọbịbịa ụka otu Kraịst mere ka ọtụtụ mmadụ kwụsị igbuichi. N'ime akwụkwọ Journal of International African Institute, otu nwoke a jụrụ ajụjụ kwuru na ụmunwoke ugbua anaghị enwe ike idi ụfụ ga-apụta na igbu ichi a. 
+
+Summary:
+
+===== TASK xlsum_igbo_373 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in igbo. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Man City malitere ịpịa Chelsea ụtalị mmọnwụ a na nkeji 18' mgbe Ilkay Gundogan nyere goolu mbụ ha. Ka asọmpi a na-aga n'ihu, Chelsea chere na Man City bịara ịchị ọchị mana e nyere ha goolu nke abụọ na nkeji 21' site n'aka Phil Foden. Mgbe chi nọzi bọọ Chelsea n'anya bụ mgbe Kevin De Bruyne mezuru ya goolu atọ na nkeji 34' Chelsea malitere na-esi ọnwụ ka nwa mkpị a chọrọ iji agwọ nkwọbị mana Man City kwechiri. Mana dịka ọ fọrọ tịkọm tịkọm ka e gbuchie bọọlụ, Chelsea siri ọnwụ nyete otu goolu site n'aka Callum Hudson-Odoi. Ugbua Chelsea nọ n'ogogo asatọ na ebe Manchester City nọzi n'ogogo ise nke tebụlụ Premier League. Ihe ndị mmadụ na-ekwu maka mmeri a As a Boss sị na a na-asụ Chelsea ka akpụ Illy One sị na lee ka ọnọdụ Stamford Bridge dị ugbua. 
+
+Summary:
+
+===== TASK xlsum_igbo_386 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in igbo. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Ahịa gbara ọkụ n'ọnịcha n'ọnwa Ọktọba Ha kwuru na ha na-eme nke a iji belata ahụhụ ha bụ ndị na-azụ ahịa na-ata ebe ahụ maka ụzọ ọjọọ. Nke a mere na ego ha mapụtara maka ọrụ a bụ nde naira iri abụọ na ise ma kwuo na ụzọ ahụ ga-esi ebe akpọrọ 'Tinker Section' rue 'Niger street' Dịka ụlọntaakụkọ Sun siri kwuo, onyeisi otu ndị na-azụ ahịa ebe ahụ bụ Sunday Obinze kwuru na aka gọọmentị adịghị na ya chaa chaa. "Ọ bụ n'ihi iwu Gọvanọ Obiano nyere gbasara ụzọ dị n'ahịa ka anyị ji hibe ọrụ a" ka ọ kọwara. Onitsha fire: "Ụlọ m na 'shọp' m gbara ọkụ, ebe ka m ga-agbaje? N'aka ọzọ, gọọmentị Anambra steeti ekwuola na ha anụbeghị maka ọrụ a chaa chaa. Kọmịshọna mgbasaozi bụ Don Adinuba kwuru na "nke a bụ mbụ anyị na-anụ maka akụko nke ahụ" Ọ gbalịrị itinye anya na ya gwa anyị ihe nchọpụta ya pụtara. Ka ọ dị ugbua, BBC Igbo na-agbalị ịnweta ụfọdụ mmadụ n'ime ahịa ịnụ olu ha. Akụkọ ndị ga-amasị: 
+
+Summary:
+
+===== TASK xlsum_igbo_395 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in igbo. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Ndị Saụt Koria na-eri ihe ruru nkịta nde kwa afọ Ndị na-alụ ọgụ maka ikike dịrị ụmụ anụmanụ kwuru na iwu a ụlọikpe tinyere ga-emepe ohere ndị mmadụ ga-eji na-ata anụ n'ụzọ na-ezighị ezi. O teela ndị Saụt Koria ji bido ịta anụ nkịta, nke mere ha na-eji eri ihe ruru nkịta nde kwa afọ. Mana ugbua, ọtụtụ n'ime ha ebidola ịghọta na nkịta bụ ezigbo enyi mmadụ, mere ka ha wetuo aka n'etu ha si eri anụ nkịta. N'afọ gara aga, ndị na-alụ ọgụ maka ikike dịrị ụmụ anụmanụ tinyere akwụkwọ maka otu onye na-azụ nkịta n'ime Bucheon, onye ha kwuru na "ọ na-egbu ụmụanụmanụ etu ọ masịrị ya" ma na-ada iwu gbasara ịdị ọcha. Anụ nkịta so na nri e ji mara ndị Saụt Koria nke ha bidoro iri oge Samkuk (oge ha ka bụ obodo atọ BC 57 - AD 668) Ndị na-agba akwụkwọ mechara gbaa onye ahụ na-azụ nkịta akwụkwọ, ndị ụlọ ikpe Bucheon City mara ya iwu ma gwa ya kwụọ $2,700. Ọkaiwu Kim Kyung-eun gwara ndị ntakụkọ AFP na ihe ikpe ndị ụlọikpe nyere masịrị ya. "Ọ dị mkpa makana ọ bụ iwu mbụ ụlọikpe na-enye na-ekwu na igbu nkịta maka anụ ya bụ ihe megidere iwu. "Ikpe a emepeela ụzọ maka ịmachi iri anụ nkịta chaachaa." Ndị na-azụ nkịta kwuru na ha ekweghị na mmachi gọomentị machiri ịta anụ nkịta Otu onye na0-anọchite ndị na-azụ nkịta bụ Cho Hwan-ro kwuru sị ka gọọmentị mee ka iri anụ nkịta ghara ịbụ ihe e ji ada iwu. O kwukwara na ha ga-amanye gọọmentị ọgụ ruo na ngwụcha ma ọ bụrụ na ha emeghị nke a. Cho kwuru sị ka e kewaa ha n'ime "nkịta a na-azụ maka oriri na nke e ji eme enyi" maka na ebumnobi ha ji azụ nkịta ndị a dị iche, nke pụtara na nri e ji azụ ha dị iche ebe nkịta ndị a dịkwa iche iche. "Ndị mmadụ na-azụ ehi, ezi, ọkụkọ na ọbọgwụ, kedụ nke nkịta ji pụọ iche?" Ndị na-azụ nkịta na-eji ebe ha bi mere ebe ha na-egbu nkịta, maka na gọọmentị enyeghị ndị na-egbu anụ akwụkwọ ikike igbu nkịta. Anụ nkịta na Naịjirịa Abịa na Naịjirịa, enwere ndị na-ata anụ nkịta, mere na e nwere ahịa a na-akpọ Dawaki dị na Plateau steeti bụ ebe a na-ere anụ nkịta. Ụfọdụ ndị na-ego ya ma ree ya n'ụlọ oriri ha, ebe ndị mmadụ na-ego ya ma jiri mmanya ọkụ butuo ya. A na-erekwa anụ nkịta n'ahịa Ushafa dị na Bwari n'Abuja, ebe ndị ọkwa ha gbagotere na-abịakwa agba ha aka ahịa. E nwere ụfọdụ ndị na-eri anụ nkịta na Naịjirịa Akụkọ ndị ga-amasị gị: 
+
+Summary:
+
+===== TASK xlsum_igbo_407 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in igbo. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Nwaanyị a na-ebinye aka na ntuliaka Sierra Leone Onyeọrụ BBC bụ Umaru Fofana nọ n'isi obodo Sierra Leone bụ Freetown dịka ọ na etinye anya n'etu ihe si aga. Otu onye na ndị binyere aka gwara BBC: "Obi dị m ụtọ maka ohere m nwere ị rụ ọrụ m dịka nwaamala". Dịka mbinyeaka na-aga n'ihu, enwebeghi akụkọ ọgbaghara ọbụla dịka ndị na-ekiri ka o si aga kwuru na ọ na-aga nkeọma. Onye chịburu mba Liberia bụ Amos Sawyer kwuru na ya nwere olileanya nke ukwu. A ga-egosiputa ndị meriri na ntuliaka ahụ n'otu izuuka ma ọ bụrụ na onweghi onye meriri n'ime mmadụ iri na isii zọrọ ọkwa onyeisiala ha, ị mara na mmadụ abụọ nwetakarịrị votu ga-aga ntuliaka ọzọ. A ga-eme nke ahụ nime izụụka abụọ ka emechara ntuliaka nke a. Akụkọ ndị ga-amasị gị: 
+
+Summary:
+
+===== TASK xlsum_igbo_438 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in igbo. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: A gụwa ndị Igbo kpọrọ akpọ ma n'ọnwụ ma na ndụ ma a kpọpụtaghị aha Orizu, a gaa nyowe ma aka enwe ọ dị n'ofe. Ọ bụrụ na ọ dị ndụ taa, Orizu gaara adị afọ otu narị na isii (106). N'agbanyeghi na nna ya nwụrụ mgbe ọ na-erubeghi afọ iri (10), Orizu na nne ya gbara mbọ hụ na ọ pụtara mmadụ n'ụwa a. Ya mere o ji bụrụ ma onye agụmakwụkwọ na-amasị, onye ndọrọndọrọ ọchịchị nakwa ode akwụkwọ. Lee ihe ndị ị kwesịrị ịma maka ya Nwafor Orizu malitere ihe a kpọrọ "Zikist Movement" Ihe ndị e ji echeta ya A bara ụfọdụ ebe aha ya, ebe ndị ahụ bụkwanụ ihe ndị na-amarughi ya ụlọ ji echeta ya. Ụfọdụ ihe ndị ahụ gụnyere: Ihe nkiri a ga-amasị gị: Ancient wars: Lee ụfọdụ agha Igbo gbara ike na ya 
+
+Summary:
+
+===== TASK xlsum_igbo_443 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in igbo. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Anyịnya igwe nakwa ikpeozu oke ọnụ ahịa e ji buru ahụ Enukeme, onye nwe ọdọmmanu ụgbọala 'Tonimas' na mpaghara dị icheiche n'ala Igbo, ka bụ ihe ndị mmadụ ji adọrịta ụka na soshal midia. Ọtụtụ ndi mmadụ gbara akaebe maka umeala, igba mbọ, inyere ndị ogbenye aka na ọrụ ọma ndị ọzọ ojiegoachuego ahụ biri n'Aba rụrụ oge ọ dị ndụ. Ụlọụka juru eju n'akwamozu Tonimas Aka na-achị Anambara steeti bụ Willie Obiano, akwaara arịrị ma ruo uju maka ọnwụ Anthony Enukeme. Obiano gosiri mwute ya site n'ozi o zipuru site n'akara Facebook ya. Mazi Anthony Enukeme (Tonimas) O kwuru na ọnwụ Enukeme gbara ya ka akpị n'ihi na ọ bụ mmadụ udo ma bụrụkwa onye o ji ego achụ ego ma ihe ọ na-eme. Obiano kọwakwara Enukeme dịka ide nke otu pati APGA. Ọ gara n'ihu kwuo na ihe a ga-eji cheta ya bụ ihe ọma o meere obodo ya, ụka nakwa steeti Anambara. Chi ji ụtụtụ jie mgbe akụkọ pụtara na Anthony Obiagboso Enukeme, onyeisi ụlọọrụ Tonimas Group nwụrụ n'ụbọchị Tuzde. Akụkọ apụtabeghi maka ihe kpatara ọnwụ ya dịka ndị ezinaụla ekwubeghi ihe ọbụla. Robert Mugabe: Ihe ndị i kwesiri ịma maka ya Ihe ị kwesịrị ịma maka Anthony Obiagboso Enukeme (Tonimas) A sị na ọ rụọla ọtụtụ ụlọ gụnyere ụlọụka n'obodo ya bụ Neni dị n'Anambra Steetị. Lee foto etu e si kwaa ma lie ya: Ndị ụkọchukwu dị iche iche bịara akwamozu a Akụkọ ndị ga-amasị gị: 
+
+Summary:
+
+===== END OF TASKS =====

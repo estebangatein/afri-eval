@@ -1,0 +1,1167 @@
+index,prompt_no,prompt,target,raw_output,filtered_output,exact_match
+2,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Josh ya yanke shawarar gwada kasuwancin wani gida. Ya sayi wani gida akan $80,000 sannan ya saka $50,000 dan gyara gidan . Wannan ya ƙara darajar gidan da 150%. Nawa ne ribar da ya samu? 
+Step-by-step Answer: ",70000,"tabbas, ga amsar dalla-dalla mataki-mataki.
+
+**mataki na 1: kirga jimillar kuɗin da josh ya kashe.**
+wannan ya haɗa da farashin siyan gidan da kuɗin gyaran da ya kashe.
+jimillar kuɗi = kuɗin siyan gida + kuɗin gyara
+jimillar kuɗi = $80,000 + $50,000
+**jimillar kuɗi = $130,000**
+
+**mataki na 2: kirga ƙarin darajar da gidan ya yi.**
+an ce darajar gidan ta ƙaru da 150% na ainihin farashin siyan sa ($80,000).
+karuwar daraja = 150% na $80,000
+karuwar daraja = (150 / 100) * $80,000
+karuwar daraja = 1.5 * $80,000
+**karuwar daraja = $120,000**
+
+**mataki na 3: kirga sabuwar darajar gidan.**
+sabuwar darajar gidan ita ce ainihin farashin siyan sa tare da ƙarin darajar da ya samu.
+sabuwar daraja = farashin siyan farko + karuwar daraja
+sabuwar daraja = $80,000 + $120,000
+**sabuwar daraja = $200,000**
+
+**mataki na 4: kirga ribar da aka samu.**
+riba ita ce sabuwar darajar gidan a cire jimillar kuɗin da aka kashe.
+riba = sabuwar daraja - jimillar kuɗi
+riba = $200,000 - $130,000
+**riba = $70,000**
+
+amsa ta ƙarshe: **ribar da josh ya samu ita ce $70,000.**",70000,1.0
+3,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: James ya yanke shawarar yin gudu sau 3 a mako. Yana gudun mita 60 kowane yi. Jimilla mita nawa yake gudu a mako daya? 
+Step-by-step Answer: ",540,"ga amsar a matakai:
+
+**mataki na 1:** gano bayanan da aka bayar a cikin tambayar.
+*   adadin gudu a mako: **sau 3**
+*   nisan kowane gudu: **mita 60**
+
+**mataki na 2:** don gano jimillar nisan da ya yi a mako guda, za a ninka nisan kowane gudu da adadin yawan gudun da ya yi.
+*   lissafin zai kasance: (nisan kowane gudu) x (adadin gudu a mako)
+
+**mataki na 3:** aiwatar da lissafin.
+*   mita 60 x 3 = **mita 180**
+
+**amsa:** jimillar nisan da james yake gudu a mako ɗaya shine **mita 180**.",180,0.0
+4,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kowace rana Wendi tana ciyar da kowace kazar ta kofi kofi uku na gaurayen abincin kaji, mai dauke da iri, sinadarin gina jikin kaji da kayan marmari don samun lafiya. Tana ba kajin abincinsu sau uku. Da safe ta ba garken kajin abinci kofi 15. Da rana ta sake ba kajinta abinci kofi 25. Kofuna nawa na abinci take bukata dan bawa kajinta a abincin karshen rana idan girman garken Wendi ya kai kaji 20?                 
+Step-by-step Answer: ",20,"ga amsar tambayar mataki-mataki:
+
+**mataki na 1: nemo jimillar adadin abincin da dukkan kaji ke bukata a rana.**
+wendi tana da kaji 20, kuma kowace kaza tana cin abinci kofi 3 a rana.
+*   kaji 20 × kofi 3 kowace kaza = **kofuna 60** na abinci a jimilce a kowace rana.
+
+**mataki na 2: hada adadin abincin da aka riga aka bayar.**
+wendi ta ba da abinci kofi 15 da safe da kuma kofi 25 da rana.
+*   kofi 15 (safe) + kofi 25 (rana) = **kofuna 40** na abincin da aka riga aka bayar.
+
+**mataki na 3: rage adadin abincin da aka bayar daga jimillar adadin abincin yini.**
+don gano adadin abincin da ya rage na ciyarwar karshe, za a cire abincin da aka riga aka bayar daga jimillar abincin da ake bukata a ranar.
+*   kofuna 60 (jimillar abincin yini) - kofuna 40 (abincin da aka riga aka bayar) = **kofuna 20**.
+
+**amsa:** wendi tana bukatar **kofuna 20** na abinci don bawa kajinta a abincin karshen rana.",20,1.0
+7,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Carla tana dawunlodin fayil mai nauyin 200 GB. A al'ada za ta iya sauke 2GB a minti daya, amma bayan anci 40% na dawunlodin din, Window yana tilasta sake farawa don sabunta wasu manhajoji, wanda ke ɗaukar minti 20. Sannan dole ne Carla ta sake fara dawunlodin daga farkon. Giga nawa zai ci ya yi dawunlodin na wannan fayil ɗin? 
+Step-by-step Answer: ",160,"ga amsar tambayar a matakai:
+
+**mataki na 1: lissafin dawunlodin farko**
+da farko, za mu lissafa kashi 40% na fayil ɗin mai nauyin 200 gb da aka sauke kafin kwamfutar ta sake kunnuwa.
+40% na 200 gb = (40 ÷ 100) x 200
+0.4 x 200 = **80 gb**
+wato, carla ta sauke 80 gb a karon farko.
+
+**mataki na 2: lissafin dawunlodin na biyu**
+bayan kwamfutar ta sake farawa, sai da ta sake fara sauke fayil ɗin gaba ɗaya daga farko. wannan yana nufin ta sake sauke dukkan fayil ɗin mai nauyin **200 gb**.
+
+**mataki na 3: haɗa jimillar dawunlodin**
+don samun jimillar gigabait (gb) da aka yi amfani da su, za mu haɗa dawunlodin na farko da na biyu.
+jimilla = (dawunlodin na farko) + (dawunlodin na biyu)
+jimilla = 80 gb + 200 gb
+jimilla = **280 gb**
+
+**amsa ta ƙarshe:**
+jimillar gigabait (gb) da aka yi amfani da su wajen sauke wannan fayil ɗin shine **280 gb**.",280,0.0
+9,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Adadin samun Eliza a kowace awa na sa'o'i 40 na farko da take aiki kowane mako samunta shine $10. Haka kuma ana biyanta ninki 1.2 na na abinda ake biyanta duk awa idan ta yi aikin obatayim.  Idan Eliza ta yi aiki na awanni 45 a wannan makon, nawa ne abin da ta samu a wannan makon? 
+Step-by-step Answer: ",460,"anan ga cikakken bayani mataki-mataki:
+
+**mataki na 1: lissafin kuɗin da ta samu na aikin awanni 40 na farko.**
+aikin yau da kullum na awanni 40 ne, kuma ana biyan ta $10 a kowace awa.
+40 (awanni) × $10 (kowace awa) = **$400**
+
+**mataki na 2: neman adadin awannin obatayim (overtime) da ta yi.**
+jimlar awannin da ta yi aiki shine 45. a cire awanni 40 na yau da kullum daga ciki.
+45 (jimlar awanni) - 40 (awannin yau da kullum) = **awanni 5 na obatayim**
+
+**mataki na 3: lissafin adadin kuɗin da ake biyan ta na kowace awa ɗaya na obatayim.**
+ana biyan ta ninki 1.2 na kuɗin da take samu a awa ɗaya na yau da kullum.
+$10 (kuɗin awa na yau da kullum) × 1.2 = **$12 kowace awa na obatayim**
+
+**mataki na 4: lissafin jimlar kuɗin da ta samu na obatayim.**
+ta yi aikin obatayim na awanni 5, kuma ana biyan ta $12 a kowace awa.
+5 (awannin obatayim) × $12 (kowace awa) = **$60**
+
+**mataki na 5: haɗa kuɗin aikin yau da kullum da na obatayim don samun jimlar abin da ta samu.**
+$400 (na aikin yau da kullum) + $60 (na obatayim) = **$460**
+
+**amsar karshe:** eliza ta samu jimlar **$460** a wannan makon.",460,1.0
+20,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Ina da Lita 10 na ruwan lemu wanda kashi biyu bisa uku ne na ruwan, inason in dada lita 15 na ruwan abarba  wato kashi uku bisa biyar naruwan. Amma da na zuba, sai na zubar da lita daya na ruwan lemu. Nawa ne ruwan ya rage  a cikin sauran lita 24? 
+Step-by-step Answer: ",15,"ga amsar tambayar taka mataki-mataki:
+
+**mataki na 1: lissafin adadin ruwan lemu da ya rage**
+da farko, an fara da lita 10 na ruwan lemu, amma an zubar da lita 1.
+lita 10 - lita 1 = **lita 9** na ruwan lemu da ya rage.
+
+**mataki na 2: lissafin adadin ainihin ruwa a cikin ruwan lemun**
+an ce kashi biyu bisa uku (2/3) na ruwan lemun, ainihin ruwa ne. saboda haka, za mu nemo kashi 2/3 na lita 9 da ya rage.
+(2/3) x 9 = 18 / 3 = **lita 6**
+wato, a cikin lita 9 na ruwan lemu, akwai lita 6 na ainihin ruwa.
+
+**mataki na 3: lissafin adadin ainihin ruwa a cikin ruwan abarba**
+akwai lita 15 na ruwan abarba, kuma an ce kashi uku bisa biyar (3/5) na shi ainihin ruwa ne.
+(3/5) x 15 = 45 / 5 = **lita 9**
+wato, a cikin lita 15 na ruwan abarba, akwai lita 9 na ainihin ruwa.
+
+**mataki na 4: haɗa jimillar adadin ainihin ruwan gaba ɗaya**
+yanzu za mu haɗa adadin ruwan da ke cikin lemun da wanda ke cikin abarbar.
+lita 6 (daga ruwan lemu) + lita 9 (daga ruwan abarba) = **lita 15**
+
+**amsa ta ƙarshe:**
+a cikin sauran lita 24 na haɗin (lita 9 na lemu + lita 15 na abarba), adadin ainihin ruwa da ya rage shine **lita 15**.",15,1.0
+21,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Raymond da Samantha yan uwane na jini. An haifi Raymond shekaru 6 kafin haihuwar Samantha. Raymond yana da ɗa ɗan shekara 23. Idan Samantha tana da shekaru 31 yanzu, shekaru nawa da suka wuce aka haifi ɗan Raymond? 
+Step-by-step Answer: ",14,"amsa mataki-mataki:
+
+**mataki na 1: gano bayanan da aka bayar a cikin tambayar.**
+*   shekarun samantha na yanzu: 31
+*   raymond ya girmi samantha da shekaru: 6
+*   shekarun ɗan raymond na yanzu: 23
+
+**mataki na 2: fahimtar ainihin abin da ake nema.**
+*   tambayar ita ce ""shekaru nawa da suka wuce aka haifi ɗan raymond?""
+*   wannan yana nufin ainihin shekarun ɗan raymond na yanzu.
+
+**mataki na 3: amsa tambayar ta amfani da bayanan da aka bayar.**
+*   an riga an faɗa a cikin tambayar cewa ɗan raymond yana da shekaru 23.
+*   saboda haka, adadin shekarun da suka wuce tun lokacin da aka haife shi shine shekarunsa na yanzu.
+
+**amsa ta ƙarshe:**
+an haifi ɗan raymond shekaru **23** da suka wuce.",23,0.0
+24,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kyle ya sayi fitaccen  littafin bara akan $19.50. Wannan yana tare da ragi na 25% daga farashinsa asali. Menene ainihin farashin littafin? 
+Step-by-step Answer: ",26,"anan ga amsar da aka rarraba mataki-mataki:
+
+**mataki na 1: fahimtar ragîn**
+farashin da kyle ya biya na $19.50 shine bayan an cire ragi na 25%. wannan yana nufin ya biya kashi (100% - 25%) = **75%** na ainihin farashin littafin.
+
+**mataki na 2: mayar da kashi zuwa lamba (decimal)**
+don amfani da kashi 75% a lissafi, zamu mayar da shi zuwa lamba (decimal) ta hanyar raba shi da 100.
+75% = 75 / 100 = **0.75**
+
+**mataki na 3: kafa hanyar lissafi**
+za mu iya cewa:
+ainihin farashi × 0.75 = farashin da aka siyar ($19.50)
+
+**mataki na 4: nemo ainihin farashin**
+don nemo ainihin farashin, sai mu raba farashin da aka siyar da 0.75.
+ainihin farashi = $19.50 / 0.75
+ainihin farashi = **$26.00**
+
+**amsa ta karshe:**
+ainihin farashin littafin shine **$26.00**.",2600,0.0
+27,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Cynthia tana shan ice cream kowane dare. Tana siyan katan-katan na ice cream tare da nau'ikan ice cream guda 15 acikin kowace kwali akan dala 4.00 akan kowane kwali. Bayan kwana 60 nawa zata kashe akan ice cream? 
+Step-by-step Answer: ",16,"tabbas, ga amsar mataki-mataki:
+
+**mataki na 1: lissafa adadin kwalin ice cream da za a buƙata**
+
+da farko, muna buƙatar sanin kwalin ice cream nawa cynthia za ta buƙata cikin kwanaki 60. tunda tana cin ice cream ɗaya kowane dare, kuma kowane kwali yana da guda 15, za mu raba jimillar kwanaki da adadin ice cream a cikin kwali ɗaya.
+
+*   adadin kwanaki = 60
+*   adadin ice cream a kowane kwali = 15
+*   60 ÷ 15 = 4
+
+wato, cynthia za ta buƙaci kwalin ice cream guda 4 a cikin kwanaki 60.
+
+**mataki na 2: lissafa jimillar kuɗin da za a kashe**
+
+yanzu da muka san tana buƙatar kwali 4, za mu ninka adadin kwalin da farashin kowane kwali.
+
+*   adadin kwali = 4
+*   farashin kowane kwali = $4.00
+*   4 x $4.00 = $16.00
+
+**amsa:**
+
+cynthia za ta kashe **$16.00** akan ice cream bayan kwana 60.",60,0.0
+30,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Shekarun Darrell da Allen suna cikin maaunin resho 7:11. Idan jimillar shekarun su yanzu ya kai 162, kirga shekarun Allen shekaru 10 daga yanzu. 
+Step-by-step Answer: ",109,"ga amsa da bayani mataki-mataki:
+
+**mataki na 1: hada sassan resho.**
+reshon shekarun su shine 7:11. a hada sassan reshon wuri guda:
+7 + 11 = 18
+
+**mataki na 2: nemo ainihin darajar kowane sashi na resho.**
+jimillar shekarun su shine 162. a raba jimillar shekarun da jimillar sassan resho:
+162 ÷ 18 = 9
+wannan yana nufin kowane sashi daya na resho yayi daidai da shekaru 9.
+
+**mataki na 3: kirga shekarun allen na yanzu.**
+sashin resho na allen shine 11. a ninka wannan sashi da darajar da muka samu a mataki na 2:
+shekarun allen = 11 × 9 = 99
+don haka, allen yana da shekaru 99 a yanzu.
+
+**mataki na 4: kirga shekarun allen shekaru 10 daga yanzu.**
+a kara shekaru 10 zuwa shekarun allen na yanzu:
+99 + 10 = 109
+
+**amsa ta karshe:** shekarun allen shekaru 10 daga yanzu zai zama **109**.",109,1.0
+34,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Siobhan yana da kayan ƙarau 2 kasa dana Haruna. Haruna yana da ƙarin kayan ƙarau guda 5 fiye da rabin kayan ƙarau na Raymond. Idan Raymond yana da jewels 40, kayan ado nawa nawa Siobhan yake da su? 
+Step-by-step Answer: ",23,"ga amsar mataki-mataki:
+
+**mataki na 1: nemo adadin kayan ado na haruna.**
+an ce haruna yana da ƙarin kayan ado guda 5 fiye da rabin na raymond. raymond yana da 40.
+*   da farko, nemo rabin kayan ado na raymond: 40 ÷ 2 = 20.
+*   sai a ƙara 5 a kan wannan adadin: 20 + 5 = 25.
+*   don haka, haruna yana da kayan ado 25.
+
+**mataki na 2: nemo adadin kayan ado na siobhan.**
+an ce siobhan yana da kayan ado 2 kasa da na haruna.
+*   mun san haruna yana da kayan ado 25.
+*   sai a cire 2 daga adadin kayan ado na haruna: 25 - 2 = 23.
+
+**amsar karshe:**
+siobhan yana da kayan ado **23**.",23,1.0
+39,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Dana na iya gudu ninki hudun yadda take tafiya, amma tana iya sassarfa da saurinta rabin saurin yadda take gudu ne. Idan za ta iya sassarfar mil 3 a cikin sa'a guda, mil nawa za ta iya tafiya cikin sa'o'i shida idan ta shafe kashi ɗaya bisa uku na lokacin da take gudu da kashi biyu bisa uku na lokacin da take tafiya? 
+Step-by-step Answer: ",18,"ga amsa da bayani mataki-mataki:
+
+**mataki na 1: nemo saurinta na sassarfa.**
+an ba mu cewa tana sassarfar mil 3 a cikin sa'a guda.
+saurin sassarfa = **mil 3 a kowace sa'a (3 mph)**.
+
+**mataki na 2: nemo saurinta na gudu.**
+an ce saurinta na sassarfa shine rabin saurinta na gudu. wannan yana nufin saurinta na gudu ya ninka na sassarfa sau biyu.
+saurin gudu = saurin sassarfa × 2
+saurin gudu = 3 mph × 2 = **6 mph**.
+
+**mataki na 3: nemo saurinta na tafiya.**
+an ce tana gudu ninki huɗun yadda take tafiya. wannan yana nufin saurinta na tafiya shine kashi ɗaya cikin huɗu na saurinta na gudu.
+saurin tafiya = saurin gudu ÷ 4
+saurin tafiya = 6 mph ÷ 4 = **1.5 mph**.
+
+**mataki na 4: lissafa lokacin da ta shafe tana gudu da wanda ta shafe tana tafiya.**
+jimillar lokaci shine sa'o'i 6.
+lokacin da ta yi tana gudu = (1/3) na sa'o'i 6 = (1/3) × 6 = **sa'o'i 2**.
+lokacin da ta yi tana tafiya = (2/3) na sa'o'i 6 = (2/3) × 6 = **sa'o'i 4**.
+
+**mataki na 5: lissafa nisan da ta yi a kowane aiki.**
+nisan da ta yi tana gudu = saurin gudu × lokacin gudu
+nisan gudu = 6 mph × sa'o'i 2 = **mil 12**.
+
+nisan da ta yi tana tafiya = saurin tafiya × lokacin tafiya
+nisan tafiya = 1.5 mph × sa'o'i 4 = **mil 6**.
+
+**mataki na 6: haɗa duka nisan biyu don samun jimilla.**
+jimillar nisa = nisan gudu + nisan tafiya
+jimillar nisa = mil 12 + mil 6 = **mil 18**.
+
+**amsar karshe:**
+jimillar nisan da dana za ta iya tafiya a cikin sa'o'i shida shine **mil 18**.",18,1.0
+43,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Dangane da bayanan sinadaransa na gina jiki, jaka daya ta cips na dauke da cloris  250 aduk lokacin amfani dashi. Idan jaka mai nauyin giram 300 za ayi amfani da ita sau 5, gram nawa za ka iya ci idan kullum kana bukatar 2000 bayan ka riga ka cinye 1800 calories? 
+Step-by-step Answer: ",48,"tabbas, ga amsar tambayar a matakai daki-daki:
+
+**mataki na 1: lissafin adadin calories da suka saura.**
+da farko, za mu cire adadin calories da ka riga ka ci daga jimillar adadin da kake bukata a rana.
+*   jimillar bukata a rana = 2000 calories
+*   adadin da aka riga aka ci = 1800 calories
+*   lissafi: 2000 - 1800 = **200 calories**
+wannan yana nufin cewa saura calories 200 kacal za ka iya ci.
+
+**mataki na 2: lissafin nauyin giram na kowane amfani (serving) daya.**
+an ce jaka mai nauyin giram 300 za a yi amfani da ita sau 5. don haka, za mu raba nauyin jakar da adadin amfanin.
+*   nauyin jaka = 300 giram
+*   adadin amfani = sau 5
+*   lissafi: 300 giram / 5 = **60 giram a kowane amfani**
+
+**mataki na 3: gano adadin giram a kowane calorie.**
+mun san cewa kowane amfani (serving) daya, wanda yake da nauyin giram 60, yana dauke da calories 250. yanzu za mu gano giram nawa ne a cikin calorie daya.
+*   lissafi: 60 giram / 250 calories = **0.24 giram a kowane calorie**
+
+**mataki na 4: lissafin giram nawa za a iya ci da sauran calories 200.**
+yanzu da muka san cewa calorie daya yana daidai da giram 0.24, za mu ninka wannan da adadin calories din da suka saura (wato 200).
+*   sauran calories = 200
+*   giram a kowane calorie = 0.24
+*   lissafi: 200 * 0.24 = **48 giram**
+
+### **amsa ta karshe:**
+zaka iya cin cips mai nauyin **giram 48**.",48,1.0
+48,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Tracy ta yi amfani da yar waya mai tsawon ƙafa 4 don tallafawa tsiron tumatir a cikin lambun. An yayyanka wayar zuwa guntu-guntu mai tsayin inci 6. Guntu nawa ta samu? 
+Step-by-step Answer: ",8,"anan ga amsar a matakai:
+
+**mataki na 1: canza tsawon wayar daga ƙafa zuwa inci.**
+mun san cewa ƙafa 1 daidai yake da inci 12. saboda haka, don gano tsawon wayar a inci, za mu ninka adadin ƙafafun da 12.
+4 (ƙafa) × 12 (inci a kowace ƙafa) = **48 inci**.
+
+**mataki na 2: raba jimlar tsawon wayar da tsawon kowane guntu.**
+yanzu da yake mun san jimlar tsawon wayar inci 48 ne, kuma kowane guntu inci 6 ne, za mu raba jimlar tsawon da tsawon guntu ɗaya.
+48 (inci) ÷ 6 (inci) = **8**.
+
+**amsa:**
+tracy ta samu **guntu-guntu 8**.",8,1.0
+52,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jakar littafin Uriya tana yi masa nauyi. Yana buƙatar cire fam 15 daga cikin ta. Littafansa na ban dariya suna da nauyin 1/4fam kowanne kuma kayan wasansa suna nauyin 1/2 fam kowanne. Idan ya cire littattafan ban dariya 30, kayan wasan yara nawa yake buƙatar cirewa? 
+Step-by-step Answer: ",15,"ga matakan amsar a jere:
+
+**mataki na 1: lissafa jimillar nauyin littattafan ban dariya da aka cire.**
+kowane littafin ban dariya yana da nauyin fam 1/4. idan aka cire guda 30, jimillar nauyin zai zama:
+30 x (1/4) = **fam 7.5**
+
+**mataki na 2: lissafa sauran nauyin da ya rage a cire.**
+ana buƙatar cire jimillar nauyin fam 15. an riga an cire fam 7.5 na littattafan ban dariya. saboda haka, sauran nauyin da ya rage shine:
+15 - 7.5 = **fam 7.5**
+
+**mataki na 3: lissafa adadin kayan wasan yara da ake buƙatar cirewa.**
+kowane kayan wasa yana da nauyin fam 1/2. don cire sauran nauyin fam 7.5, za mu raba shi da nauyin kayan wasa ɗaya:
+7.5 ÷ (1/2) = 15
+
+**amsa ta ƙarshe:**
+uriya yana buƙatar cire **kayan wasan yara 15**.",15,1.0
+53,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Makaniki yana cajin kuɗi daban-daban don gyara tayoyin manyan motoci da kananun motoci. Ga kowace tayar babbar motar da aka gyara, makanikin yana cajin $60 sannan kuma ga kowace tayar karamar motar da aka gyara, makaniken yana cajin  $40. A ranar Alhamis, makanikin ya gyara tayoyin manyan motoci 6 da tayoyin kananun motoci 4. A ranar Juma’a, makanikin ya gyara tayar kananun motoci 12  kuma bai gyara  tayoyin manyan motoci ba. Nawa ne karin kudaden shiga da makanikin ya samu a ranar da ya samun karin aikin gyara? 
+Step-by-step Answer: ",40,"ga amsar tambayar a matakai:
+
+**mataki na 1: lissafin kudaden shiga na ranar alhamis**
+
+*   kudin gyaran tayoyin manyan motoci: 6 tayoyi × $60 = $360
+*   kudin gyaran tayoyin kananun motoci: 4 tayoyi × $40 = $160
+*   **jimillar kudaden shiga na ranar alhamis: $360 + $160 = $520**
+
+**mataki na 2: lissafin kudaden shiga na ranar juma’a**
+
+*   kudin gyaran tayoyin manyan motoci: 0 tayoyi × $60 = $0
+*   kudin gyaran tayoyin kananun motoci: 12 tayoyi × $40 = $480
+*   **jimillar kudaden shiga na ranar juma’a: $0 + $480 = $480**
+
+**mataki na 3: nemo bambancin kudaden shiga**
+
+*   da farko, za mu kwatanta kudaden shiga na ranakun biyu don gano wace rana ce aka samu kudi fiye da ɗayar.
+    *   ranar alhamis: $520
+    *   ranar juma’a: $480
+*   makanikin ya samu karin kudi a ranar alhamis.
+*   don gano adadin karin, sai a cire kudin ranar juma’a daga na ranar alhamis:
+    *   $520 - $480 = $40
+
+**amsa: karin kudaden shiga da makanikin ya samu a ranar da ya fi samun aiki shine $40.**",40,1.0
+56,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Peter yana shirin zuwa gidan kallo a wannan makon. Koyaushe yana samun tikiti akan $7 da gurguru akan $7. Idan yana da dala 42 a makon, sau nawa zai iya zuwa gidan kallon? 
+Step-by-step Answer: ",3,"ga amsar mataki-mataki:
+
+**mataki na 1: nemo jimillar kuɗin da ake kashewa a kowane zuwa.**
+don sanin nawa peter ke kashewa a duk lokacin da ya je gidan kallo, sai a haɗa kuɗin tikiti da na gurguru.
+
+kuɗin tikiti = $7
+kuɗin gurguru = $7
+jimillar kuɗi a kowane zuwa = $7 + $7 = $14
+
+saboda haka, zuwa gidan kallo sau ɗaya zai ci shi $14.
+
+**mataki na 2: raba jimillar kuɗin da peter yake da shi da kuɗin zuwa sau ɗaya.**
+yanzu, don gano sau nawa zai iya zuwa, sai a raba jimillar kuɗin da yake da shi ($42) da kuɗin da yake kashewa a kowane zuwa ($14).
+
+jimillar kuɗin da peter yake da shi = $42
+kuɗin zuwa sau ɗaya = $14
+adadin sau nawa zai iya zuwa = $42 ÷ $14 = 3
+
+**amsa ta ƙarshe:**
+peter zai iya zuwa gidan kallon **sau 3** a makon.",3,1.0
+68,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Akwai maza ninki biyun mata a makarantar Dr. Wertz. Idan akwai ɗalibai mata 60 da ɗalibai 5 maza ga kowane malami, malamai nawa ne? 
+Step-by-step Answer: ",36,"ga amsa da bayani dalla-dalla:
+
+**mataki na 1: nemo adadin ɗalibai maza.**
+an ce adadin maza ninki biyun na mata ne, kuma akwai mata 60. saboda haka, za mu ninka adadin matan sau biyu.
+60 (mata) x 2 = 120 (maza)
+
+**mataki na 2: nemo adadin malamai.**
+yanzu da mun san akwai maza 120, kuma an ce akwai ɗalibai maza 5 ga kowane malami, za mu raba jimillar adadin maza da 5 don samun adadin malamai.
+120 (maza) ÷ 5 = 24 (malamai)
+
+**amsa ta ƙarshe: akwai malamai 24 a makarantar.**",24,0.0
+70,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Judy tana koyar da azuzuwan rawa guda 5, kowace rana, a ranakun mako da kuma azuzuwa 8 a ranar Asabar. Idan kowane aji yana da dalibai 15 kuma tana karbar $15.00 ga kowane dalibi, nawa take samu a sati 1? 
+Step-by-step Answer: ",7425,"ga amsa da bayani mataki-mataki:
+
+**mataki na 1: lissafa jimillar azuzuwan da take koyarwa a ranakun mako.**
+*   adadin azuzuwa a rana ɗaya = 5
+*   adadin ranakun mako (litinin zuwa juma'a) = 5
+*   jimillar azuzuwa a ranakun mako = 5 azuzuwa/rana × 5 ranaku = **azuzuwa 25**
+
+**mataki na 2: lissafa jimillar azuzuwan da take koyarwa a cikin sati guda.**
+*   azuzuwan ranakun mako = 25
+*   azuzuwan ranar asabar = 8
+*   jimillar azuzuwan a sati ɗaya = 25 + 8 = **azuzuwa 33**
+
+**mataki na 3: lissafa jimillar ɗaliban da take koyarwa a cikin sati guda.**
+*   jimillar azuzuwa a sati = 33
+*   adadin ɗalibai a kowane aji = 15
+*   jimillar ɗalibai a sati = 33 azuzuwa × 15 ɗalibai/aji = **ɗalibai 495**
+
+**mataki na 4: lissafa jimillar kuɗin da take samu a sati guda.**
+*   jimillar ɗalibai = 495
+*   kuɗin kowane ɗalibi = $15.00
+*   jimillar kuɗin da take samu a sati = 495 ɗalibai × $15.00/ɗalibi = **$7,425.00**
+
+**amsa:** judy tana samun **$7,425.00** a sati ɗaya.",742500,0.0
+79,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John ya ɗauki ruƙon kare. Ya kai karen wurin karawa karnuka kuzari, wanda farashinsa ya kai $100. Ma'aikacin yayi masa rangwamen kashi 30% saboda kasancewarsa sabon abokin cinikayya. Nawa ne kudin da ya kashe? 
+Step-by-step Answer: ",70,"amsa mataki-mataki:
+
+**mataki na 1: gano ainihin farashin da kashi na rangwame.**
+*   farashin asali: $100
+*   kashi na rangwame: 30%
+
+**mataki na 2: lissafa adadin rangwamen.**
+don nemo adadin rangwamen, za mu nemo kashi 30% na $100.
+*   rangwame = (30 / 100) * $100
+*   rangwame = $30
+
+saboda haka, adadin rangwamen shine $30.
+
+**mataki na 3: cire rangwamen daga ainihin farashin.**
+don gano kuɗin da john ya kashe, za mu cire rangwamen daga farashin asali.
+*   kuɗin da aka kashe = farashin asali - rangwame
+*   kuɗin da aka kashe = $100 - $30
+*   kuɗin da aka kashe = $70
+
+**amsar karshe:**
+jimillar kuɗin da john ya kashe shine **$70**.",70,1.0
+83,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Dan ya dasa flawa guda 3. Kowace flawa na da fure 25. Kowane fure yana da ƙaya 8. Yawan ƙayoyi nawa ne gaba daya? 
+Step-by-step Answer: ",600,"tabbas, ga matakan da za a bi don nemo amsar:
+
+**mataki na 1: nemo jimillar yawan fure.**
+da farko, za a ninka yawan flawa (3) da yawan fure da ke kowace flawa (25) don sanin adadin fure gaba daya.
+*   3 (flawa) x 25 (fure) = **75 (fure)**
+
+**mataki na 2: nemo jimillar yawan ƙayoyi.**
+yanzu, za a ninka jimillar furen (75) da yawan ƙayoyi da ke kan kowane fure (8).
+*   75 (fure) x 8 (ƙaya) = **600 (ƙayoyi)**
+
+**amsar ƙarshe:**
+yawan ƙayoyi gaba daya shine **600**.",600,1.0
+84,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Wata ƙungiyar kwallon kafa ta buga wasanni 22. Sun ci nasara 8 fiye da yadda suka yi rashin nasara. Nawa suka yi nasara? 
+Step-by-step Answer: ",15,"tabbatacce, ga amsar mataki-mataki:
+
+**mataki na 1: ayyanawa**
+bari mu ayyana adadin wasannin da suka ci nasara da **n** (nasarori) da kuma adadin wasannin da suka yi rashin nasara da **r** (rashin nasara).
+
+**mataki na 2: kafa lissafi**
+daga cikin bayanan da aka bayar, za mu iya kafa lissafi guda biyu:
+1.  jimillar wasannin da aka buga: **n + r = 22**
+2.  sun ci nasara 8 fiye da yadda suka yi rashin nasara: **n = r + 8**
+
+**mataki na 3: maye gurbi**
+yanzu, za mu maye gurbin 'n' a cikin lissafi na farko da (r + 8) daga lissafi na biyu:
+(r + 8) + r = 22
+
+**mataki na 4: sauƙaƙewa da neman 'r'**
+2r + 8 = 22
+cire 8 daga kowane gefe:
+2r = 22 - 8
+2r = 14
+raba kowane gefe da 2:
+r = 14 / 2
+**r = 7**
+(wannan yana nufin sun yi rashin nasara a wasanni 7)
+
+**mataki na 5: neman 'n' (adadin nasarori)**
+yanzu da muka san adadin wasannin da suka yi rashin nasara (r = 7), za mu iya amfani da lissafi na biyu don nemo adadin nasarori (n):
+n = r + 8
+n = 7 + 8
+**n = 15**
+
+**amsa ta ƙarshe:**
+ƙungiyar kwallon kafar ta ci nasara a wasanni **15**.",15,1.0
+86,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Greg yana da saitin ƙararrawa don yin ƙara sau uku a rana azaman tunatarwa. Lokacin da ƙararrawar ta buga, tana ci gaba da yin ringi har sai Greg ya kashe ta. A karo na farko da ta tashi a yau, ta buga sau hudu. A karo na biyu kuma da ta tashi, tayi ta yi ta ringi har sau uku kamar na farko. A karo na uku, tayi ringi rabin tsawon lokacin da tayi a karo na biyu. Sau nawa ƙararrawar a ta buga gaba daya? 
+Step-by-step Answer: ",22,"anan ga matakan warware wannan tambayar:
+
+**mataki na 1: nemo adadin ringin da ƙararrawar tayi a karo na biyu.**
+ƙararrawar ta buga sau 4 a farko, sannan a karo na biyu ta buga sau uku na wannan adadin.
+4 x 3 = 12
+
+**mataki na 2: nemo adadin ringin da ƙararrawar tayi a karo na uku.**
+a karo na uku, ta buga rabin adadin da tayi a karo na biyu.
+12 / 2 = 6
+
+**mataki na 3: haɗa duka adadin ringin da tayi.**
+haɗa adadin ringin na farko, na biyu, da na uku.
+4 + 12 + 6 = 22
+
+**amsa:** ƙararrawar ta buga sau 22 gaba ɗaya.",22,1.0
+94,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: A wata unguwa, adadin dabbobin zomaye ya yi kasa da adadin adadin karnukan dabbobi da kuliyoyi goma sha biyu. Idan akwai kuliyoyi biyu ga kowane kare, kuma adadin karnuka 60, dabbobi nawa ne a cikin duka? 
+Step-by-step Answer: ",348,"ga amsar tambayar a matakai:
+
+**mataki na 1: nemo adadin kuliyoyi**
+an ce akwai kuliyoyi biyu ga kowane kare guda daya. tunda akwai karnuka 60, sai a ninka adadin karnukan da biyu.
+60 (karnuka) x 2 = 120 (kuliyoyi)
+*don haka, akwai kuliyoyi 120.*
+
+**mataki na 2: nemo adadin zomaye**
+an ce adadin zomaye ya yi kasa da jimillar karnuka da kuliyoyi da goma sha biyu (12). da farko, sai a hada adadin karnuka da kuliyoyi.
+60 (karnuka) + 120 (kuliyoyi) = 180
+yanzu, sai a cire 12 daga wannan jimlar don samun adadin zomaye.
+180 – 12 = 168 (zomaye)
+*don haka, akwai zomaye 168.*
+
+**mataki na 3: nemo jimillar dukkan dabbobin**
+don samun jimillar duka, sai a hada adadin karnuka, da na kuliyoyi, da na zomaye.
+60 (karnuka) + 120 (kuliyoyi) + 168 (zomaye) = 348
+
+**amsa:**
+jimillar adadin dukkan dabbobin da ke unguwar ita ce **348**.",348,1.0
+106,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John yana da akwatuna 3. Kowane akwati yana da inci 5 da 6 inci da 4 inci. Ganuwar suna da kauri inch 1. Menene jimillar zurfin cikin duka akwatuna 3? 
+Step-by-step Answer: ",72,"ga amsar lissafin a matakai:
+
+**mataki na 1: gano zurfin ciki na akwati guda.**
+
+*   an ba da ma'aunin waje na akwatin, kuma za mu dauka cewa zurfin waje shine **inci 4**.
+*   an ce kaurin ganuwar akwatin shine **inci 1**.
+*   don samun zurfin ciki, dole ne a cire kaurin ganuwar daga sama da kasa. wato, za a cire inci 1 sau biyu.
+*   jimillar kaurin da za a cire = inci 1 (sama) + inci 1 (kasa) = **inci 2**.
+*   zurfin ciki na akwati guda = zurfin waje - jimillar kaurin da aka cire
+*   zurfin ciki = inci 4 - inci 2 = **inci 2**.
+
+**mataki na 2: lissafa jimillar zurfin cikin na duka akwatuna 3.**
+
+*   tunda zurfin cikin kowane akwati shine inci 2, kuma akwai akwatuna 3, za mu ninka zurfin cikin da adadin akwatunan.
+*   jimillar zurfin ciki = zurfin ciki na akwati guda × adadin akwatuna
+*   jimillar zurfin ciki = inci 2 × 3 = **inci 6**.
+
+**amsa ta karshe:**
+jimillar zurfin cikin duka akwatuna 3 shine **inci 6**.",6,0.0
+117,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John ya siyawa ’ya’yansa 3 takalma bibiyu. Kudinsu yakai $60 kowanne. Nawa ya biya? 
+Step-by-step Answer: ",360,"**mataki na 1:** lissafa jimillar takalman da aka saya.
+*   adadin yara: 3
+*   adadin takalma ga kowane yaro: 2
+*   jimillar takalma = 3 × 2 = **6**
+
+**mataki na 2:** lissafa jimillar kudin da aka kashe.
+*   kudin kowane takalmi: $60
+*   jimillar kudi = 6 (adadin takalma) × $60 (kudin kowanne) = **$360**
+
+**amsa:** john ya biya **$360** gaba daya.",360,1.0
+118,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Wani jami'in kwastam a babban tashar jiragen ruwa na SeaSide clearances ya kidaya kwantena 2 na ababan hawa da aka shigo da su, kowace kwantena akwai abin hawa 5 a ciki. Washegari aka kara kawo wasu kwantenoni, adadin ababan hawar da ke tashar ya zama 30.  kididdige yawan kwantenoni da aka shigo da su a rana ta biyu, dauki cewa dukkan kwantenonin na dauke da ababan hawa 5 5. 
+Step-by-step Answer: ",4,"anan ga cikakken bayani da dabarun da aka bi don warware wannan tambaya:
+
+**mataki na 1: lissafin adadin ababan hawa da aka shigo da su a rana ta farko.**
+an ce akwai kwantena 2, kuma kowace kwantena na dauke da ababan hawa 5.
+saboda haka, jimillar adadin ababan hawa a rana ta farko shine:
+2 (kwantena) x 5 (abin hawa) = **10** (ababan hawa).
+
+**mataki na 2: lissafin adadin ababan hawan da aka kara a rana ta biyu.**
+jimillar adadin ababan hawa a tashar bayan an kawo na rana ta biyu ya zama 30. don nemo adadin ababan hawan da aka kawo a rana ta biyu kacal, sai mu cire adadin na rana ta farko daga jimillar.
+30 (jimillar ababan hawa) - 10 (ababan hawan rana ta farko) = **20** (ababan hawa).
+wato, an shigo da ababan hawa 20 a rana ta biyu.
+
+**mataki na 3: lissafin adadin kwantenonin da aka kawo a rana ta biyu.**
+tunda mun san an kawo ababan hawa 20 a rana ta biyu, kuma kowace kwantena na dauke da ababan hawa 5, za mu raba adadin ababan hawan da adadin da kowace kwantena ke dauka.
+20 (ababan hawan rana ta biyu) ÷ 5 (adadin da ke kowace kwantena) = **4** (kwantenoni).
+
+**amsa ta karshe:**
+adadin kwantenonin da aka shigo da su a rana ta biyu shine **4**.",4,1.0
+131,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kudin da Yusuf ya kashe a watan Mayu shine $500. A watan Yuni kuma abinda ya kashe ya ragu zuwa $60. Nawa ne jimillar kuɗin da ya kashe na waɗannan watannin biyu? 
+Step-by-step Answer: ",940,"amsa a matakai:
+
+**mataki na 1:** gano adadin kuɗin da aka kashe a watan mayu.
+kuɗin da aka kashe a watan mayu = $500
+
+**mataki na 2:** gano adadin kuɗin da aka kashe a watan yuni.
+kuɗin da aka kashe a watan yuni = $60
+
+**mataki na 3:** don samun jimillar kuɗin, sai a haɗa kuɗin watan mayu da na watan yuni.
+jimillar kuɗi = kuɗin watan mayu + kuɗin watan yuni
+jimillar kuɗi = $500 + $60
+
+**sakamako na ƙarshe:**
+$500 + $60 = **$560**
+
+jimillar kuɗin da yusuf ya kashe a cikin watanni biyu shine **$560**.",560,0.0
+133,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Walt ya yi tafiya ta mil 4 a ranar Litinin, Ranar Talata, ya yi ninki 6 na tafiyar da yayi ranar Litinin. Jimillar tafiyarsa daga Litinin zuwa Laraba ya kai mil 41. Tafiyar Mil nawa ya yi a ranar Laraba? 
+Step-by-step Answer: ",13,"ga yadda za a warware matsalar mataki-da-mataki:
+
+**mataki na 1: nemo nisan tafiyar ranar talata.**
+an ce tafiyar ranar talata ta ninka ta ranar litinin sau 6.
+tafiyar ranar litinin = mil 4.
+saboda haka, tafiyar ranar talata = 6 x mil 4 = **mil 24**.
+
+**mataki na 2: hada jimillar tafiyar ranakun litinin da talata.**
+a nan za mu hada nisan tafiyar da ya yi a ranakun biyu.
+mil 4 (litinin) + mil 24 (talata) = **mil 28**.
+
+**mataki na 3: nemo nisan tafiyar ranar laraba.**
+jimillar tafiyar kwanakin uku (litinin, talata, da laraba) ita ce mil 41. don nemo na ranar laraba, za mu cire tafiyar litinin da talata daga jimillar tafiyar.
+mil 41 (jimilla) - mil 28 (litinin + talata) = **mil 13**.
+
+**amsa:**
+walt ya yi tafiyar **mil 13** a ranar laraba.",13,1.0
+137,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Rory ta ba da umarnin a kawo mata biredin sub guda 2 akan $7.50 kowanne, buhuna 2 na dankali akan $1.50 kowanne da kuma biskit 2 akan $1.00 ladan kawo kowanne. Akwai ƙarin kuɗin kaiwa da kashi 20% a lissafin kuma tana son ƙara ƙarin $5.00. Menene kudin odar ta? 
+Step-by-step Answer: ",29,"ga amsar mataki-mataki:
+
+**mataki na 1: lissafin kuɗin biredin sub**
+biredi 2 x $7.50 kowanne = $15.00
+
+**mataki na 2: lissafin kuɗin buhunan dankali**
+buhun dankali 2 x $1.50 kowanne = $3.00
+
+**mataki na 3: lissafin kuɗin biskit**
+biskit 2 x $1.00 kowanne = $2.00
+
+**mataki na 4: haɗa jimillar kuɗin kayan da aka saya**
+$15.00 (biredi) + $3.00 (dankali) + $2.00 (biskit) = $20.00
+
+**mataki na 5: lissafin kuɗin kaiwa na kashi 20%**
+20% na $20.00 ($20.00 x 0.20) = $4.00
+
+**mataki na 6: haɗa jimillar kuɗin kayan, kuɗin kaiwa, da ƙarin kuɗin**
+$20.00 (jimillar kuɗi) + $4.00 (kuɗin kaiwa) + $5.00 (karin kuɗi) = **$29.00**
+
+saboda haka, jimillar kudin odar rory shine **$29.00**.",2900,0.0
+142,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jordan yana yin wasannin bidiyo gem na sa'o'i 2 a kowace rana. Yana kuma da aikin wucin gadi inda yake samun dala 10 a sa'a. Nawa ne kudin Jordan zai samu a cikin mako guda idan ya kashe lokacin wasan bidiyo yana aiki maimakonsa? 
+Step-by-step Answer: ",140,"ga amsar mataki-mataki:
+
+**mataki na 1: lissafin jimillar sa'o'in da aka kashe a mako guda**
+da farko, muna buƙatar gano adadin sa'o'in da jordan zai yi aiki a cikin mako guda.
+*   sa'o'i a kowace rana: 2
+*   kwanaki a cikin mako: 7
+*   lissafi: sa'o'i 2 a rana × kwanaki 7 = **sa'o'i 14 a mako**
+
+**mataki na 2: lissafin jimillar kuɗin da za a samu**
+yanzu za mu ninka jimillar sa'o'in da ya yi aiki da adadin kuɗin da yake samu a kowace sa'a.
+*   jimillar sa'o'i a mako: 14
+*   kuɗin da yake samu a sa'a: dala 10
+*   lissafi: sa'o'i 14 × dala 10 a sa'a = **dala 140**
+
+**amsa ta karshe:**
+jordan zai samu **dala 140** a cikin mako guda idan ya yi amfani da lokacin wasan bidiyo wajen aiki.",140,1.0
+143,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John yana sayen madara akan dala 2, ƙwai akan dala 3, kwan lantarki akan dala 3, kofuna akan dala 3, da tarkon roach akan dala 4. Idan akwai haraji na kaso 10% akan duk abubuwan da ba abinci ba, nawa zai kashe wa komai? 
+Step-by-step Answer: ",16,"ga amsa mataki-mataki a cikin harshen hausa:
+
+**mataki na 1: raba kayan abinci da waɗanda ba na abinci ba.**
+
+*   **kayan abinci:** madara (dala 2), ƙwai (dala 3)
+*   **kayan da ba abinci ba:** kwan lantarki (dala 3), kofuna (dala 3), tarkon roach (dala 4)
+
+**mataki na 2: haɗa jimillar kuɗin kayan abinci (waɗannan ba su da haraji).**
+
+*   dala 2 (madara) + dala 3 (ƙwai) = **dala 5**
+
+**mataki na 3: haɗa jimillar kuɗin kayan da ba abinci ba (kafin a saka haraji).**
+
+*   dala 3 (kwan lantarki) + dala 3 (kofuna) + dala 4 (tarkon roach) = **dala 10**
+
+**mataki na 4: lissafa harajin kaso 10% akan kayan da ba abinci ba.**
+
+*   10% na dala 10 = (10 / 100) * 10 = **dala 1**
+
+**mataki na 5: haɗa kuɗin harajin da jimillar kuɗin kayan da ba abinci ba.**
+
+*   dala 10 + dala 1 (haraji) = **dala 11**
+
+**mataki na 6: haɗa jimillar kuɗin komai da komai.**
+
+*   dala 5 (kayan abinci) + dala 11 (kayan da ba abinci ba tare da haraji) = **dala 16**
+
+**amsa ta ƙarshe:** john zai kashe jimillar **dala 16**.",16,1.0
+145,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John yana da kadada10 na gonar abarba. Akwai abarba 100 a kowace kadada. John na iya girbe abarba kowane wata 3. Abarba nawa John zai iya girbewa a cikin shekara guda? 
+Step-by-step Answer: ",4000,"ga amsar tambayar a matakai:
+
+**mataki na 1: lissafa jimillar adadin abarba da ke gonar.**
+*   adadin kadada: 10
+*   adadin abarba a kowace kadada: 100
+*   jimillar adadin abarba a girbi guda = 10 x 100 = **1,000**
+
+**mataki na 2: lissafa sau nawa john zai yi girbi a cikin shekara guda.**
+*   adadin watanni a shekara: 12
+*   yana girbi kowane wata: 3
+*   adadin girbi a shekara = 12 ÷ 3 = **4**
+
+**mataki na 3: lissafa jimillar adadin abarba da zai girba a shekarar.**
+*   adadin abarba a girbi guda: 1,000
+*   adadin girbi a shekara: 4
+*   jimillar abarba a shekara = 1,000 x 4 = **4,000**
+
+**amsa:** john zai iya girbe jimillar abarba **4,000** a cikin shekara guda.",4000,1.0
+150,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Steve da Tim sun yanke shawarar ganin wanda zai fi saurin zuwa gida daga makaranta. Steve yana zaune nesa da Tim, don haka an bar shi ya hau kekensa. Steve yana zaune mil 3 daga makarantar kuma yana iya tuka keken sa a tsahon ƙafa 440 a minti ɗaya. Tim yana zaune mil 2 daga makarantar. Idan Tim zai iya hawa skateboard ɗinsa a ƙafa 264 a cikin minti ɗaya, tsahon wane lokaci ne mai nasara zai jira a gidansu kafin wanda ya yi rashin nasara ya gama nasa tseren? 
+Step-by-step Answer: ",4,"anan ga amsar tambayar a matakai:
+
+da farko, muna buƙatar canza nisan mil zuwa ƙafa domin saurin su yana cikin ƙafa a minti ɗaya. akwai ƙafa 5,280 a cikin mil ɗaya.
+
+**mataki na 1: lissafa lokacin da steve zai ɗauka ya isa gida.**
+
+1.  **canza nisan steve zuwa ƙafa:**
+    3 mil × 5,280 ƙafa/mil = 15,840 ƙafa
+
+2.  **lissafa lokacin da zai ɗauka:**
+    lokaci = jimlar nisa / gudun
+    15,840 ƙafa / 440 ƙafa a minti ɗaya = **minti 36**
+
+**mataki na 2: lissafa lokacin da tim zai ɗauka ya isa gida.**
+
+1.  **canza nisan tim zuwa ƙafa:**
+    2 mil × 5,280 ƙafa/mil = 10,560 ƙafa
+
+2.  **lissafa lokacin da zai ɗauka:**
+    lokaci = jimlar nisa / gudun
+    10,560 ƙafa / 264 ƙafa a minti ɗaya = **minti 40**
+
+**mataki na 3: nemo bambancin lokaci.**
+
+don gano tsawon lokacin da mai nasara zai jira, sai a cire ƙaramin lokaci daga babban lokaci.
+
+*   lokacin tim: minti 40
+*   lokacin steve: minti 36
+
+bambancin lokaci = 40 minti - 36 minti = **minti 4**
+
+**sakamako:** mai nasara (steve) zai jira na tsawon **minti 4** kafin wanda ya yi rashin nasara (tim) ya iso gida.",4,1.0
+155,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Bill yana gasa rolls 300, croissants masu madara 120, da kuma baguettes 60 kowace rana. Kowane nadi yana da tsayin inci 4, kowane croissant kuma na da inci 6 na tsayi, kuma kowane baguette yana da tsayin ƙafa biyu. Idan Bill ya sanya duk kayan da aka toya a jere har ƙarshe, tsahon kafa nawa za su kasance? 
+Step-by-step Answer: ",280,"ga amsar dalla-dalla:
+
+domin gano jimillar tsayin a ƙafa, dole ne mu fara lissafin tsawon kowane abu a cikin inci, mu tattara su waje guda, sannan mu canza jimillar daga inci zuwa ƙafa. akwai inci 12 a cikin kafa 1.
+
+**mataki na 1: lissafa jimillar tsawon rolls a inci.**
+akwai rolls 300, kuma kowane ɗaya tsayinsa inci 4 ne.
+300 x 4 inci = **inci 1200**
+
+**mataki na 2: lissafa jimillar tsawon croissants a inci.**
+akwai croissants 120, kuma kowane ɗaya tsayinsa inci 6 ne.
+120 x 6 inci = **inci 720**
+
+**mataki na 3: lissafa jimillar tsawon baguettes a inci.**
+kowane baguette tsayinsa kafa biyu ne. tunda akwai inci 12 a kowace kafa, kowane baguette tsayinsa inci 24 ne (2 kafa x 12 inci/kafa).
+akwai baguettes 60.
+60 x 24 inci = **inci 1440**
+
+**mataki na 4: haɗa dukkan tsawon waje guda don samun jimillar tsayi a inci.**
+inci 1200 (rolls) + inci 720 (croissants) + inci 1440 (baguettes) = **inci 3360**
+
+**mataki na 5: canza jimillar tsayin daga inci zuwa ƙafa.**
+tunda akwai inci 12 a cikin kafa 1, sai mu raba jimillar inci da 12.
+3360 inci ÷ 12 inci/kafa = **ƙafa 280**
+
+**amsar ƙarshe:**
+jimillar tsawon dukkan kayan da aka toya idan aka jera su zai zama **ƙafa 280**.",280,1.0
+159,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Finn yana kallon tadpoles 11 suna iyo a cikin tafki. Ba zato ba tsammani sai yaga 6 daga cikinsu sun fito daga buyan da sukai daga ƙarƙashin wata lily pad, sai ya kara ganin 2 daga cikinsu wanda suka ɓoye a ƙarƙashin wani dutse. Tadpoles nawa Finn ke iya gani a cikin tafki yanzu? 
+Step-by-step Answer: ",15,"anan ga amsar mataki-mataki:
+
+**mataki na 1:** fara da adadin tadpoles da finn ya fara gani.
+*   finn ya ga tadpoles **11**.
+
+**mataki na 2:** ƙara adadin tadpoles da suka fito daga ƙarƙashin lily pad.
+*   11 + 6 = **17**
+
+**mataki na 3:** ƙara adadin tadpoles da suka fito daga ƙarƙashin dutsen.
+*   17 + 2 = **19**
+
+**amsa:** finn zai iya ganin jimillar tadpoles **19** yanzu.",19,0.0
+161,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Anakin da Locsin sun tafi bakin ruwa yau. Anakin ya kama kifi mai tauraro guda 10, ragon ruwa guda 6, da kuma clownfish guda 3. Yayin da Locsin ya kama kifi mai tauraro kasa da abinda Anakin ya kamo da guda 5, ragon ruwa kuma kasa da guda 3 na Anakin, clownfish kuma fiye dana Anakin da guda 2. Kifi nawa suka iya kamawa? 
+Step-by-step Answer: ",32,"ga amsar a jere mataki-da-mataki:
+
+**mataki na 1: lissafin jimillar kifin da anakin ya kama.**
+*   kifi mai tauraro: 10
+*   ragon ruwa: 6
+*   clownfish: 3
+*   **jimilla (anakin): 10 + 6 + 3 = kifi 19**
+
+**mataki na 2: lissafin adadin kifin da locsin ya kama.**
+*   kifi mai tauraro: ya kama kasa da na anakin da 5 (10 - 5 = **5**)
+*   ragon ruwa: ya kama kasa da na anakin da 3 (6 - 3 = **3**)
+*   clownfish: ya kama fiye da na anakin da 2 (3 + 2 = **5**)
+
+**mataki na 3: lissafin jimillar kifin da locsin ya kama.**
+*   jimilla (locsin): 5 + 3 + 5 = **kifi 13**
+
+**mataki na 4: hada jimillar kifin da suka kama gaba daya.**
+*   jimillar kifin anakin + jimillar kifin locsin = jimilla gaba daya
+*   19 + 13 = **32**
+
+**amsar karshe:** sun kama jimillar kifi **32** gaba daya.",32,1.0
+162,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Idan buhun marmara ya kai $20 kuma farashin yana ƙaruwa da 20% cikin na ainihin farashin kowane wata biyu, nawa ne buhun marmara zai kasance bayan watanni 36? 
+Step-by-step Answer: ",92,"tabbas, ga amsar tambayar a matakai:
+
+an ba mu:
+*   farashin farko na buhun marmara: $20
+*   adadin karin kashi: 20% (wato 0.20)
+*   lokacin da ake samun karin: kowane wata biyu
+*   jimillar lokaci: watanni 36
+
+---
+
+### **mataki na 1: nemo adadin sau nawa farashin zai karu a cikin watanni 36.**
+tunda karin yana faruwa ne kowane wata biyu, za mu raba jimillar watannin da biyu.
+*   adadin karin = watanni 36 / watanni 2 = **sau 18**
+wannan yana nufin farashin zai ƙaru sau 18 a cikin wannan lokacin.
+
+### **mataki na 2: lissafa ainihin adadin kuɗin da ake ƙarawa a kowane lokaci.**
+karin shine 20% na *ainihin farashin* ($20).
+*   adadin karin kuɗi = 20% na $20
+*   adadin karin kuɗi = 0.20 × $20 = **$4**
+don haka, a kowane wata biyu, ana ƙara $4 akan farashin.
+
+### **mataki na 3: lissafa jimillar karin da za a samu a cikin watanni 36.**
+tunda farashin zai karu sau 18, kuma kowane karin $4 ne, sai mu ninka su.
+*   jimillar karin = adadin karin × adadin kuɗin karin
+*   jimillar karin = sau 18 × $4 = **$72**
+
+### **mataki na 4: nemo sabon farashin buhun marmara bayan watanni 36.**
+don samun sabon farashin, za mu haɗa ainihin farashin da jimillar karin da aka samu.
+*   sabon farashi = farashin farko + jimillar karin
+*   sabon farashi = $20 + $72 = **$92**
+
+---
+
+### **amsa ta karshe:**
+sakamakon haka, farashin buhun marmara bayan watanni 36 zai zama **$92**.",92,1.0
+169,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Pancho yana tafiya ta mil 20 a rana. Banda karshen mako, inda yake tafiyar mil 10. Tafiyar mil nawa yake a cikin mako guda? 
+Step-by-step Answer: ",120,"ga lissafin mataki-mataki:
+
+**mataki na 1: lissafa nisan tafiyar ranakun aiki (litinin zuwa juma'a)**
+*   akwai ranakun aiki guda 5 a mako.
+*   yana tafiyar mil 20 a kowace rana ta aiki.
+*   5 (ranaku) x 20 (mil) = **mil 100**
+
+**mataki na 2: lissafa nisan tafiyar karshen mako (asabar da lahadi)**
+*   akwai ranakun karshen mako guda 2.
+*   yana tafiyar mil 10 a kowace rana ta karshen mako.
+*   2 (ranaku) x 10 (mil) = **mil 20**
+
+**mataki na 3: haɗa jimillar nisan tafiyar gaba ɗaya**
+*   jimillar ranakun aiki + jimillar karshen mako = jimillar mako guda.
+*   mil 100 + mil 20 = **mil 120**
+
+**amsa:** pancho yana tafiyar jimillar mil **120** a cikin mako guda.",120,1.0
+172,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Akwai tsuntsaye hudu a Caboose. Sally Two ya girmi Granny Red da shekara uku. Shekarun Granny Red ya ninka na Sally Four sau biyu. Idan shekarun  Sally Four  daya ne da na Sally Thirtytwo, kuma Sally Thirtytwo yana da shekaru 8, menene jimillar shekarun tsuntsaye huɗun? 
+Step-by-step Answer: ",51,"ga amsar tambayar dalla-dalla:
+
+**mataki na 1: nemo shekarun sally four.**
+an ce shekarun sally four daidai suke da na sally thirtytwo. kuma an ce sally thirtytwo yana da shekaru 8.
+saboda haka, **sally four yana da shekaru 8**.
+
+**mataki na 2: nemo shekarun granny red.**
+an ce shekarun granny red sun ninka na sally four sau biyu.
+lissafi: 2 x shekarun sally four = 2 x 8 = 16.
+don haka, **granny red tana da shekaru 16**.
+
+**mataki na 3: nemo shekarun sally two.**
+an ce sally two ya girmi granny red da shekara uku.
+lissafi: shekarun granny red + 3 = 16 + 3 = 19.
+saboda haka, **sally two yana da shekaru 19**.
+
+**mataki na 4: nemo jimillar shekarunsu duka.**
+yanzu za mu haɗa shekarun dukkan tsuntsaye huɗun:
+shekarun sally thirtytwo + shekarun sally four + shekarun granny red + shekarun sally two
+8 + 8 + 16 + 19 = 51
+
+jimillar shekarun tsuntsaye huɗun shine **shekaru 51**.",51,1.0
+174,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Billy yana barewa da yanka dankali a shirye-shiryen yin potato salad don barbecue na sake haduwar yan danginsa. Babban taro ne, don haka yana da dankali 60 don yin hakan. Dankalin yana da kusan girma iri ɗaya, don haka yana ɗaukar sa kusan adadin lokaci ɗaya don feraye da kuma yanke kowane ɗaya. Yana ɗaukar Billy kamar minti ɗaya da rabi don feraye dankali daya, amma kusan daƙiƙa 5 kawai don yanke shi. Har tsahon wane lokaci Billy zai ɗauka kafin ya gama shirya dankalin? 
+Step-by-step Answer: ",95,"anan ga amsar tambayar taka-taka:
+
+**mataki na 1: nemo jimillar lokacin da za a ɗauka wajen feraye duka dankalin.**
+lokacin da ake ɗauka don feraye dankali ɗaya shine minti ɗaya da rabi (minti 1.5). don nemo jimillar lokacin feraye duka dankali 60, za mu ninka:
+*   minti 1.5 a kowanne dankali × dankali 60 = **minti 90**
+
+**mataki na 2: nemo jimillar lokacin da za a ɗauka wajen yanka duka dankalin.**
+lokacin da ake ɗauka don yanka dankali ɗaya shine daƙiƙa 5. don nemo jimillar lokacin yanka duka dankali 60, za mu ninka:
+*   daƙiƙa 5 a kowanne dankali × dankali 60 = **daƙiƙa 300**
+
+**mataki na 3: mai da lokacin yankawa daga daƙiƙa zuwa mintuna.**
+don mu iya haɗa lokutan wuri guda, muna buƙatar su kasance a ma'auni iri ɗaya. za mu mai da daƙiƙa 300 zuwa mintuna. akwai daƙiƙa 60 a cikin kowane minti ɗaya.
+*   daƙiƙa 300 ÷ 60 = **minti 5**
+
+**mataki na 4: haɗa jimillar lokacin ferayewa da lokacin yankawa.**
+yanzu za mu haɗa lokacin da aka ɗauka wajen ferayewa da lokacin da aka ɗauka wajen yankawa don samun ainihin lokacin da billy ya ɗauka gaba ɗaya.
+*   lokacin ferayewa (minti 90) + lokacin yankawa (minti 5) = **minti 95**
+
+**amsa ta ƙarshe:**
+zai ɗauki billy jimillar **minti 95** don ya gama shirya duka dankalin.
+wannan lokacin yayi daidai da **awa 1 da minti 35**.",35,0.0
+177,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Zaid yana kashe kaso 1/4 na albashinsa a haya, 1/3 akan man mota sannan yana bayar da rabin sauran kudin da ya rage sadaka. Yakan bai wa diyarsa $200 don yin amfani dasu wajen biyan bukatun ta na mako-mako da kuma $700 ga matarsa don yin kasafin kudin cefane da sauran kayayyakin gida. Idan Zaid yana samun 6000$ a kowane wata, nawa zai samu bayan wannan kashe-kashen kudin da gudummawar? 
+Step-by-step Answer: ",350,"ga amsa dalla-dalla mataki-mataki:
+
+**mataki na 1: jimillar albashin zaid**
+jimillar albashin da zaid yake samu a kowane wata shine **$6000**.
+
+**mataki na 2: lissafin kudin haya**
+zaid yana kashe kaso 1/4 na albashinsa akan haya.
+1/4 na $6000 = $6000 ÷ 4 = **$1500**
+
+**mataki na 3: lissafin kudin man mota**
+yana kashe kaso 1/3 na albashinsa akan man mota.
+1/3 na $6000 = $6000 ÷ 3 = **$2000**
+
+**mataki na 4: lissafin kudin da ya rage bayan haya da man mota**
+don sanin abin da ya rage, za mu cire kudin haya da na man mota daga jimillar albashin.
+$6000 - ($1500 + $2000)
+$6000 - $3500 = **$2500**
+
+**mataki na 5: lissafin kudin sadaka**
+zaid yana bayar da rabin sauran kudin da ya rage a matsayin sadaka.
+rabin $2500 = $2500 ÷ 2 = **$1250**
+
+**mataki na 6: lissafin kudin da ya rage bayan sadaka**
+bayan ya bayar da sadaka, kudin da ya rage masa shine sauran rabin.
+$2500 - $1250 = **$1250**
+
+**mataki na 7: lissafin kudin da ya bai wa iyalinsa**
+yana ba 'yarsa $200 sannan ya ba matarsa $700.
+$200 + $700 = **$900**
+
+**mataki na 8: lissafin adadin kudin karshe da ya rage wa zaid**
+yanzu, za mu cire kudin da ya bai wa iyalinsa daga abin da ya rage masa bayan ya yi sadaka.
+$1250 - $900 = **$350**
+
+sakamakon karshe: adadin kudin da zai rage wa zaid bayan duk wadannan kashe-kashe shine **$350**.",350,1.0
+180,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Yan takara biyu ne ke takarar neman wakilcin aji a makarantar Sarai. Idan wanda ya samu nasara ya samu kashi 3/4 na kuri’u sannan jimillar daliban da suka kada kuri’a a ajin sun kai 80, lissafta adadin kuri’un da wanda ya fadi ya samu. 
+Step-by-step Answer: ",20,"tabbatacce, ga amsar tambayar a matakai:
+
+**mataki na 1: lissafin adadin kuri'un da wanda ya yi nasara ya samu.**
+an ce wanda ya yi nasara ya samu kashi 3/4 na dukkanin kuri'un, wadanda suke 80. don haka, za mu lissafta 3/4 na 80:
+
+(3/4) x 80 = (3 x 80) / 4
+= 240 / 4
+= 60
+
+wanda ya yi nasara ya samu kuri'u **60**.
+
+**mataki na 2: lissafin adadin kuri'un da wanda ya fadi ya samu.**
+tunda jimillar kuri'un 80 ne, kuma wanda ya yi nasara ya samu 60, za mu cire kuri'un wanda ya yi nasara daga jimillar kuri'un don samun na wanda ya fadi.
+
+jimillar kuri'u - kuri'un wanda ya nasara = kuri'un wanda ya fadi
+80 - 60 = 20
+
+**amsa:**
+adadin kuri'un da wanda ya fadi ya samu shine **20**.",20,1.0
+182,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jean ya girmi Mark da shekaru biyu. Shekaru biyu da suka wuce Mark ya girmi Jan da shekaru 5 fiye da rabin nasa. Idan Jan yana da shekaru 30 nawa ne na Jean? 
+Step-by-step Answer: ",23,"ga amsar mataki-mataki:
+
+**mataki na 1: nemo shekarun jan shekaru biyu da suka wuce.**
+an ba mu cewa shekarun jan na yanzu 30 ne. don gano shekarunsa shekaru biyu da suka wuce, za mu rage 2 daga shekarunsa na yanzu.
+*   shekarun jan a da = 30 - 2 = 28
+
+don haka, shekaru biyu da suka wuce, jan yana da shekaru 28.
+
+**mataki na 2: nemo shekarun mark shekaru biyu da suka wuce.**
+an ce mana shekaru biyu da suka wuce, mark ya girmi jan da shekaru 5 fiye da rabin shekarun jan na lokacin.
+*   rabin shekarun jan a lokacin = 28 / 2 = 14
+*   shekarun da mark ya girmi jan = 5 + 14 = 19
+*   shekarun mark a lokacin = shekarun jan a lokacin + 19
+*   shekarun mark a lokacin = 28 + 19 = 47
+
+don haka, shekaru biyu da suka wuce, mark yana da shekaru 47.
+
+**mataki na 3: nemo shekarun mark na yanzu.**
+idan shekaru biyu da suka wuce mark yana da shekaru 47, to shekarunsa na yanzu zai zama:
+*   shekarun mark na yanzu = 47 + 2 = 49
+
+a yanzu, mark yana da shekaru 49.
+
+**mataki na 4: nemo shekarun jean.**
+an fada a farkon tambayar cewa jean ya girmi mark da shekaru biyu.
+*   shekarun jean = shekarun mark + 2
+*   shekarun jean = 49 + 2 = 51
+
+**amsa:**
+shekarun jean shekaru **51** ne.",51,0.0
+193,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Sue yana zaune a cikin unguwa mai daɗi. Wani karshen mako, makwabta sun yanke shawarar zolayar Sue. A safiyar Juma'a, makwabta sun sanya tsuntsun flamingos na robobi ruwan hoda guda 18 a farfajiyar Sue. A safiyar ranar Asabar, makwabta sun dawo da kashi daya bisa uku na tsuntsayen flamingos din, sai suka yi musu farin fenti, suka mayar da wadannan sabbin tsuntsun flamingos farfajiyar Sue. Sannan, a safiyar Lahadi, sun kara wasu tsuntsun flamingos na roba18 ruwan hoda a cikin tarin wadan can. Da tsakar ranar Lahadi, tsuntsun flamingos na robobi nawa ne suka fita fiye da fararen? 
+Step-by-step Answer: ",24,"step-by-step answer:
+**mataki na 1: lissafin adadin flamingos da aka fentin fari a ranar asabar.**
+makwabtan sun ɗauki kashi ɗaya bisa uku (1/3) na flamingos 18 masu ruwan hoda.
+18 ÷ 3 = 6
+don haka, an fentin flamingos 6 zuwa fari.
+
+**mataki na 2: lissafin adadin flamingos masu ruwan hoda da suka saura a ranar asabar.**
+da farko akwai flamingos ruwan hoda guda 18. bayan an cire 6 don fenti, saura:
+18 - 6 = 12
+don haka, flamingos masu ruwan hoda guda 12 sun rage a farfajiyar a ranar asabar.
+
+**mataki na 3: lissafin jimillar adadin flamingos masu ruwan hoda a ranar lahadi.**
+a ranar lahadi, an ƙara wasu flamingos 18 masu ruwan hoda.
+12 (waɗanda suka saura) + 18 (sabuwar ƙari) = 30
+don haka, a ranar lahadi, akwai jimillar flamingos 30 masu ruwan hoda.
+
+**mataki na 4: nemo bambancin da ke tsakanin flamingos masu ruwan hoda da farare.**
+adadin flamingos masu ruwan hoda = 30
+adadin flamingos farare = 6
+30 - 6 = 24
+
+amsa ta ƙarshe: akwai flamingos na robobi masu ruwan hoda guda **24** da suka fi fararen yawa.",24,1.0
+196,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Pounds 200 na karas za a raba zuwa gidajen cin abinci 40 a wani birni. Kowane gidan abinci zai karɓi pounds 2 na karas. Pounds nawa ne na karas da baza a yi amfani da shi ba? 
+Step-by-step Answer: ",120,"ga matakai na amsa tambayar:
+
+**mataki na 1: lissafa jimillar adadin karas da aka raba.**
+a ninka adadin gidajen cin abinci da adadin karas da kowanne zai karɓa.
+40 (gidajen abinci) x 2 (pounds na karas) = pounds 80
+
+**mataki na 2: cire adadin da aka raba daga jimillar adadin karas.**
+a ɗauki jimillar adadin karas da ake da shi, a cire adadin da aka raba wa gidajen abinci.
+200 (jimillar karas) - 80 (karas da aka raba) = pounds 120
+
+**amsa:**
+adadin karas da ba za a yi amfani da shi ba shine **pounds 120**.",120,1.0
+199,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Mark ya kasance editan-kwafi. A sati daya yana gyara adadin jimloli daidai na mawallafa biyu daban-daban, waɗanda kowannensu ke biyansa adadin farashi daban-daban na kowace jimla. Mawallafin B yana biyan Mark sau biyu na abinda Mawallafin A ke biyan sa. Mark yana gyara jimillar jimlolin 1000 kowane mako, kuma Mawallafin A yana biyan shi cent 5 a kan kowace jimla. Nawa ne Mark yake samu a cikin mako guda, a lissafin cent? 
+Step-by-step Answer: ",7500,"ga matakan warware tambayar:
+
+**mataki na 1: nemo adadin jimlolin da mark ya gyara wa kowane mawallafi.**
+tun da mark yana gyara jimillar jimloli 1000 kuma ya raba su daidai tsakanin mawallafa biyu, za mu raba 1000 gida biyu.
+1000 ÷ 2 = jimloli 500 ga kowane mawallafi.
+*   mawallafin a: jimloli 500
+*   mawallafin b: jimloli 500
+
+**mataki na 2: nemo kuɗin da mawallafin b ke biya a kowace jimla.**
+an ba mu cewa mawallafin a yana biyan cent 5 a kowace jimla. mawallafin b yana biyan sau biyu na wannan adadin.
+2 × cent 5 = cent 10 a kowace jimla.
+
+**mataki na 3: lissafa kuɗin da ya samu daga kowane mawallafi.**
+*   kuɗin da ya samu daga mawallafin a: 500 jimloli × cent 5 = cent 2500
+*   kuɗin da ya samu daga mawallafin b: 500 jimloli × cent 10 = cent 5000
+
+**mataki na 4: lissafa jimillar kuɗin da ya samu a cikin mako.**
+don samun jimillar kuɗin da mark ya samu, sai a haɗa kuɗin da ya samu daga mawallafa biyu.
+cent 2500 + cent 5000 = **cent 7500**
+
+amsa: mark yana samun **cent 7500** a cikin mako guda.",7500,1.0
+202,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Josie tana noman inabi a gonarta mai girman eka 10. Kowace kadada tana samar da ton 5 na inabi a kowace shekara, kuma kowane ton na inabi yana yin ganga 2 na ruwan giya. Gangunan giya nawa ne gonakinta ke samarwa a shekara? 
+Step-by-step Answer: ",100,"ga amsar mataki-mataki:
+
+1.  da farko, za mu nemo jimillar adadin ton na inabi da ake nomawa a shekara. a ninka girman gonar (eka 10) da adadin ton da kowace eka ke bayarwa (ton 5).
+    *   10 eka × ton 5/eka = **ton 50 na inabi**
+
+2.  na biyu, za mu gano adadin gangunan giya da za a iya samu daga wannan inabin. a ninka jimillar adadin ton na inabi (ton 50) da adadin ganguna da kowane ton ke bayarwa (ganga 2).
+    *   ton 50 × ganga 2/ton = **ganguna 100 na giya**
+
+amsa ta karshe ita ce, gonar josie tana samar da **gangunan giya 100** a kowace shekara.",100,1.0
+218,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Shekarun Adrian ya ninka shekarun Harriet sau uku, kuma Harriet na da rabin shekarun Zack. Yi lissafin matsakaicin shekaru su ukun a cikin shekaru uku idan Harriet na da shekaru 21 yanzu. 
+Step-by-step Answer: ",45,"ga amsa dalla-dalla mataki-mataki:
+
+**mataki na 1: nemo shekarun kowannensu a yanzu.**
+
+*   **shekarun harriet:** an ba mu, wato shekaru **21**.
+*   **shekarun adrian:** ya ninka na harriet sau uku. saboda haka, 21 x 3 = **63**. adrian na da shekaru 63.
+*   **shekarun zack:** harriet na da rabin shekarun zack, wanda ke nufin zack ya ninka harriet sau biyu. saboda haka, 21 x 2 = **42**. zack na da shekaru 42.
+
+**mataki na 2: nemo shekarunsu a cikin shekaru uku masu zuwa.**
+
+*   **shekarun harriet:** 21 + 3 = **24**.
+*   **shekarun adrian:** 63 + 3 = **66**.
+*   **shekarun zack:** 42 + 3 = **45**.
+
+**mataki na 3: lissafin matsakaicin shekarunsu.**
+
+*   da farko, a hada shekarunsu na cikin shekaru uku: 24 + 66 + 45 = **135**.
+*   sai a raba jimillar shekarunsu da adadinsu (wato su 3): 135 ÷ 3 = **45**.
+
+**amsa:** matsakaicin shekarun su ukun a cikin shekaru uku masu zuwa zai zama **shekaru 45**.",45,1.0
+245,5,"For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Akwai dodon kodi guda 4 a cikin akwatin kifaye daya da wasu dodon kodin 32 a wani akwatin kifayen. Bambanci tsakanin adadin dodon kodi a cikin akwatunan guda biyu shine adadin kifaye sau biyu na cikin duka akwatunan. Idan duka akatunan suna da adadin kifaye iri ɗaya a cikinsu, kifaye nawa ne a kowace akwatin kifayen? 
+Step-by-step Answer: ",7,"anan ga amsar tambayar tare da bayani mataki-mataki:
+
+**mataki na 1: nemo bambancin adadin dodon kodi**
+da farko, cire adadin dodon kodin da ke karamin akwati daga wanda ke babban akwati.
+32 - 4 = 28
+bambancin adadin dodon kodin shine 28.
+
+**mataki na 2: nemo jimillar adadin kifaye a duka akwatunan**
+tambayar ta ce bambancin adadin dodon kodin (wato 28) yayi daidai da adadin kifaye sau biyu na cikin duka akwatunan. saboda haka, don samun jimillar adadin kifayen, sai a raba 28 gida biyu.
+28 ÷ 2 = 14
+akwai jimillar kifaye 14 a cikin duka akwatunan biyu.
+
+**mataki na 3: nemo adadin kifaye a kowane akwati**
+tambayar ta kuma ce adadin kifayen da ke kowane akwati daidai yake. don haka, sai a sake raba jimillar adadin kifayen (14) gida biyu.
+14 ÷ 2 = 7
+
+**amsa:** akwai kifaye guda **7** a kowace akwatin kifaye.",7,1.0

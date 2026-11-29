@@ -1,0 +1,102 @@
+You will receive 15 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK afrimgsm_hau_53 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Makaniki yana cajin kuɗi daban-daban don gyara tayoyin manyan motoci da kananun motoci. Ga kowace tayar babbar motar da aka gyara, makanikin yana cajin $60 sannan kuma ga kowace tayar karamar motar da aka gyara, makaniken yana cajin  $40. A ranar Alhamis, makanikin ya gyara tayoyin manyan motoci 6 da tayoyin kananun motoci 4. A ranar Juma’a, makanikin ya gyara tayar kananun motoci 12  kuma bai gyara  tayoyin manyan motoci ba. Nawa ne karin kudaden shiga da makanikin ya samu a ranar da ya samun karin aikin gyara? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_56 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Peter yana shirin zuwa gidan kallo a wannan makon. Koyaushe yana samun tikiti akan $7 da gurguru akan $7. Idan yana da dala 42 a makon, sau nawa zai iya zuwa gidan kallon? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_68 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Akwai maza ninki biyun mata a makarantar Dr. Wertz. Idan akwai ɗalibai mata 60 da ɗalibai 5 maza ga kowane malami, malamai nawa ne? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_70 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Judy tana koyar da azuzuwan rawa guda 5, kowace rana, a ranakun mako da kuma azuzuwa 8 a ranar Asabar. Idan kowane aji yana da dalibai 15 kuma tana karbar $15.00 ga kowane dalibi, nawa take samu a sati 1? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_79 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John ya ɗauki ruƙon kare. Ya kai karen wurin karawa karnuka kuzari, wanda farashinsa ya kai $100. Ma'aikacin yayi masa rangwamen kashi 30% saboda kasancewarsa sabon abokin cinikayya. Nawa ne kudin da ya kashe? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_83 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Dan ya dasa flawa guda 3. Kowace flawa na da fure 25. Kowane fure yana da ƙaya 8. Yawan ƙayoyi nawa ne gaba daya? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_84 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Wata ƙungiyar kwallon kafa ta buga wasanni 22. Sun ci nasara 8 fiye da yadda suka yi rashin nasara. Nawa suka yi nasara? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_86 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Greg yana da saitin ƙararrawa don yin ƙara sau uku a rana azaman tunatarwa. Lokacin da ƙararrawar ta buga, tana ci gaba da yin ringi har sai Greg ya kashe ta. A karo na farko da ta tashi a yau, ta buga sau hudu. A karo na biyu kuma da ta tashi, tayi ta yi ta ringi har sau uku kamar na farko. A karo na uku, tayi ringi rabin tsawon lokacin da tayi a karo na biyu. Sau nawa ƙararrawar a ta buga gaba daya? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_94 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: A wata unguwa, adadin dabbobin zomaye ya yi kasa da adadin adadin karnukan dabbobi da kuliyoyi goma sha biyu. Idan akwai kuliyoyi biyu ga kowane kare, kuma adadin karnuka 60, dabbobi nawa ne a cikin duka? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_106 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John yana da akwatuna 3. Kowane akwati yana da inci 5 da 6 inci da 4 inci. Ganuwar suna da kauri inch 1. Menene jimillar zurfin cikin duka akwatuna 3? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_117 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John ya siyawa ’ya’yansa 3 takalma bibiyu. Kudinsu yakai $60 kowanne. Nawa ya biya? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_118 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Wani jami'in kwastam a babban tashar jiragen ruwa na SeaSide clearances ya kidaya kwantena 2 na ababan hawa da aka shigo da su, kowace kwantena akwai abin hawa 5 a ciki. Washegari aka kara kawo wasu kwantenoni, adadin ababan hawar da ke tashar ya zama 30.  kididdige yawan kwantenoni da aka shigo da su a rana ta biyu, dauki cewa dukkan kwantenonin na dauke da ababan hawa 5 5. 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_131 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kudin da Yusuf ya kashe a watan Mayu shine $500. A watan Yuni kuma abinda ya kashe ya ragu zuwa $60. Nawa ne jimillar kuɗin da ya kashe na waɗannan watannin biyu? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_133 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Walt ya yi tafiya ta mil 4 a ranar Litinin, Ranar Talata, ya yi ninki 6 na tafiyar da yayi ranar Litinin. Jimillar tafiyarsa daga Litinin zuwa Laraba ya kai mil 41. Tafiyar Mil nawa ya yi a ranar Laraba? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_137 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Rory ta ba da umarnin a kawo mata biredin sub guda 2 akan $7.50 kowanne, buhuna 2 na dankali akan $1.50 kowanne da kuma biskit 2 akan $1.00 ladan kawo kowanne. Akwai ƙarin kuɗin kaiwa da kashi 20% a lissafin kuma tana son ƙara ƙarin $5.00. Menene kudin odar ta? 
+Step-by-step Answer: 
+
+===== END OF TASKS =====

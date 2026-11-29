@@ -1,0 +1,62 @@
+You will receive 10 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK mafand_hau_1240 =====
+You are a translation expert. Translate the following English sentences to Hausa 
+English: The enemy did not manage to achieve its goals through these sanctions.
+Hausa: . Return only the translated sentence.
+
+===== TASK mafand_hau_1289 =====
+You are a translation expert. Translate the following English sentences to Hausa 
+English: One of the big plots of the enemies of the Iranian nation is to foment discord inside the country under ethnic, religious, political and partisan pretexts.
+Hausa: . Return only the translated sentence.
+
+===== TASK mafand_hau_1317 =====
+You are a translation expert. Translate the following English sentences to Hausa 
+English: If Hosni Mubarak had not cooperated with Israel in the case of the siege on Gaza, Israel could not have pressured the people of Gaza like that.
+Hausa: . Return only the translated sentence.
+
+===== TASK mafand_hau_1319 =====
+You are a translation expert. Translate the following English sentences to Hausa 
+English: Then they realized that the people of Gaza had dug tunnels under the ground. In order to stop the oppressed people of Gaza from using these tunnels, they built steel walls around them which ran 30 meters below the surface and cut through the tunnels.
+Hausa: . Return only the translated sentence.
+
+===== TASK mafand_hau_1326 =====
+You are a translation expert. Translate the following English sentences to Hausa 
+English: The same thing can be seen in all the countries whose people have revolted against their governments.
+Hausa: . Return only the translated sentence.
+
+===== TASK mafand_hau_1355 =====
+You are a translation expert. Translate the following English sentences to Hausa 
+English: These are the policies. These are what the hearts, minds and tongues of our people and government officials say.
+Hausa: . Return only the translated sentence.
+
+===== TASK mafand_hau_1356 =====
+You are a translation expert. Translate the following English sentences to Hausa 
+English: There are two things which are worthy of attention. One is the issue of Libya, and the other is the issue of Bahrain.
+Hausa: . Return only the translated sentence.
+
+===== TASK mafand_hau_1367 =====
+You are a translation expert. Translate the following English sentences to Hausa 
+English: If they want to help the people of Libya, the door is open: they can help and equip the people, and the people will settle their issues with Gadhafi and others. Why do you enter Libya?
+Hausa: . Return only the translated sentence.
+
+===== TASK mafand_hau_1442 =====
+You are a translation expert. Translate the following English sentences to Hausa 
+English: If you know about a good thing that a person or a government official has done, that is what you should reveal about him.
+Hausa: . Return only the translated sentence.
+
+===== TASK mafand_hau_1478 =====
+You are a translation expert. Translate the following English sentences to Hausa 
+English: This is wrong too. It is necessary to see both negative and positive points.
+Hausa: . Return only the translated sentence.
+
+===== END OF TASKS =====

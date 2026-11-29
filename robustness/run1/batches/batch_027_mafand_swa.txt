@@ -1,0 +1,112 @@
+You will receive 20 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK mafand_swa_717 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: In Oman, where FGM is not officially recognized, there is no protection or support for victims.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_781 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Due to the COVID-19 pandemic, only students in exit classes were allowed to come back to school.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_825 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Other Christians were angry about the tone he took with the Bishop and some even sent him death threats.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_839 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Bangladesh crackdown on social media.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_883 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: I dedicate the peace that we signed today in the brotherly State of South Sudan, to our children who were born in displacement and asylum camps, to mothers and fathers who long for their villages and cities, waiting for the glorious December revolution, the promise of return, the promise of justice, the promise of development, and the promise of safety.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_904 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: The state shall not establish an official religion.No citizen shall be discriminated against based on their religion.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_910 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: While peace has brought happy news to Sudan, the Nile River continues to flood, ushering in an unprecedented humanitarian disaster.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_948 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Why is there no compensation for me?
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1010 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: It unknown whether or not the accusations against Amade and Germano are concerning this same page.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1116 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: https://globalvoices.org/wp-content/uploads/2019/05/WhatsApp-Video-2019-05-15-at-21.00.30.mp4
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1149 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: In Uganda, female journalists who embrace digital tools to report, share views and access information face attacks and harassment for investigating and publishing sensitive political content.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1160 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Its so sad what Ive witnessed today with my own eyes  part of the palace of the kingdom Im from, the Rwenzururu Kingdom, burning down.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1208 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Police should stop shifting their problems to innocent journalists.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1283 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: TEDGlobal Internet Room.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1345 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: In a calculated move to consolidate newfound political power and ensure an electoral victory during the presidential and legislative elections scheduled for next year, Mnangagwa instructed his ruling ZANU PF (Zimbabwe African National Union-Patriotic Front) party youth league to enter the social media and online firmament and batter the opponent, back in March 2018.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1411 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: The order came in the heat of opposition-led walk to work protests over rising fuel and food prices.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1482 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Their violinist, Felician Mussa, 20, has only been studying the violin for 3.5 years; TaraJazz is one of the most sought-after bands on the islands, captured here by photographer Aline Coquelle:
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1507 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Muyembe-Tamfum has been researching Ebola since its first known outbreak in DR of Congo in 1976 when he became the first researcher to travel to the area of the first outbreak.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1521 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Between 2014 and 2016 there were more than 28,600 recorded cases of Ebola within West Africa.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1554 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: It seems that for the past week, authorities have been searching for a way to justify their detention of this critical freelance journalist.
+Swahili: . Return only the translated sentence.
+
+===== END OF TASKS =====

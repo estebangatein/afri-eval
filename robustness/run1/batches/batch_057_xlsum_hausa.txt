@@ -1,0 +1,76 @@
+You will receive 8 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK xlsum_hausa_677 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in hausa. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Akan yi allurar rigakafin kamuwa da cutar tun mutum na jariri a asibitoci Masana harkar lafiya sun ce cutar ta fi kisa fiye da cutar Malaria a shekara. Binciken ya ce kimanin mutane miliyan 257 ne ke fama da cutar samfurin 'B' a duniya, kuma Najeriya na daga cikin kasashe biyar da ke da kashi 60% na masu fama da wannan cutar. Kuma masu fama da cutar na kokawa kan cewa idan mutum ba mai wadata ba ne abu ne mai wahala ya warke daga cutar. Ibrahim Na-Yahaya wani bawan Allah ne da ya yi fama da cutar amma ya warke, ya kuma shaida wa BBc Cewa: "Rana daya na same ta kuma na sha magunguna har ma na warke, sai dai likitana ya ce min idan lokacin zafi ya zo na dinga yawan shan maganinta. "Na kusa shekara biyar ina fama da ita, amma na warke yanzu. Magungunanta da tsada sosai, kuma a baya ma wahala suke," in ji shi. Yaya cutar take? Cuta ce da ke yi wa mutane kisan mummuke Dr Nura Abubakar na kungiyar likitoci reshen jihar Kano a Najeriya ya yi karin bayani kan yadda cutar take. Cuta ce da kwayoyin cuta da ake kira virus ke haifar da ita. Kuma kala-kala ce akwai Hepatitis A, B C, D, E har da G. Wadanda aka fi sani su ne biyar din farko. A da E ana samun su ne ta hanyar bayan gida, "idan mai cutar ya yi bayan gida, aka yi rashin sa'a aka yi amfani da ruwan kwatamin to sai wani ya dau cutar," in ji Dakta Nura. Hepatitis B da C kuma sun fi illa, don har ita C ta kan jawo cutar sankarar hanta. B da C a kan same su ta hanyar jima'i ko ta karin jinin mai dauke da kwayar cuta. "Ko kwanan nan na san wajen mutum biyar da aka yi musu karin jini da jinin masu dauke da Hepatitis B, hakan ya sa suka kamu su ma," a cewar likitan. 
+
+Summary:
+
+===== TASK xlsum_hausa_679 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in hausa. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Keswick shi ne tsohon shugaban bankinis Hambros kuma daraktan bankin Ingila Mai shekara 80 yana cikin jami'an kungiyar tun 2005 ya kuma zama shugaba a 2013, bayan da ya maye gurbin Peter Hill-Wood. Arsenal ta ce za ta ci gaba da aiki manyan jami'anta da suka hada da Stan da Josh Kroenke da Lord Harris da kuma Ken Friar. Keswick ya ce a karshen kakar bana ya yanke shawarar yin ritaya, sai kuma bullar cutar korona ta tsayar da komai. Stan da Josh sun yi wa Keswick godiya da fatan alheri kan yadda ya gabatar da aikinsa, musamman daga darajar Arsenal a shekara 15 da ya yi mata aiki. A lokacin da Kewsick ke shugabancin Arsenal, kungiyar ta ci FA Cup uku, sannan ba ta taba karkare Premier League a wajen 'yan shidan farko a gasar ba 
+
+Summary:
+
+===== TASK xlsum_hausa_696 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in hausa. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Har yanzu Jihar Legas ce kan gaba a yawan masu cutar korona a Najeriya Wannan ya biyo bayan samun karin mutum 176 da suka sake kamuwa da cutar korona a cikin sa'o'i 24 da suka gabata. Yanzu dai adadin mutane da cutar ta hallaka a fadin kasar ya kai 176, yayinda mutum 1,472 suka warke. A Legas, jihar da ta fi yawan masu fama da korona, sabbin alkaluma sun nuna an sake samun mutum 95 da suka kamu. A jihar Oyo an samu mutum 31, birnin Tarayya Abuja ke mataki na Uku a jadawalin daren Asabar da mutum 11 sabbin kamu. Jihar Neja na da mutum 8, haka ma a Borno mutum 8, inda jihohin Jigawa 6 Kaduna kuma 4. Haka kuma, mutum 3 sun sake kamuwa da cutar a Anambra, Edo da Ribas da Nasarawa da Bauchi kowanne na da mutum biyu-biyu. Sai kuma Benue da Zamfara da ke da mutum guda kowanne. Jihar Kano a wannan lokaci ba a samu mutum ko daya da ya kamu ba, sai dai an samu mutuwa 2, yayinda wasu karin mutum biyu suka warke daga cutar. Muhimman bayanai kan annobar korona An fara gano cutar korona a Najeriya ne a jikin wani baturen kasar Italiya ranar 27 ga watan Fabrairu bayan ya shiga kasar ta filin jirgin sama na Murtala Mohammed da ke Legas. Shi da mutum na farko da ya kamu da cutar ranar 20 ga watan Maris a arewacin Najeriya, Mohammed Atiku duk sun warke kuma an sallame su daga asibiti. A ranar Juma'a 17 ga watan Afrilu ne cutar korona ta yi sanadin mutuwar Malam Abba Kyari, shugaban ma'aikatan fadar shugaban Najeriya. Shi ne mutum mafi girman mukami da ya mutu dalilin korona a kasar. Gwamnoni irinsu Bala Mohammed da Nasir El-rufa'i da kuma Seyi Makinde na jihar Oyo duk sun kamu da annobar kafin su warke daga bisani. Har yanzu a hukumance ba a samu bullar cutar a jihohin Kogi da Cross river ba, amma wasu na da ra'ayin cewa hakan ta faru ne saboda ba a gwajin cutar a cikin johohin biyu. Hukumomin Najeriya dai sun ce sun rubanya adadin gwaje-gwajen da suke yi a kasar, inda a yanzu suka ce akan yi gwaji kimanin dubu guda cikin sa'a 24. Ga jerin bayanan jihohin da korona ta bulla cikinsu ya zuwa daren Asabar 15 ga watan Mayu. 
+
+Summary:
+
+===== TASK xlsum_hausa_715 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in hausa. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Taron wanda ake yi a Riyadh ya samu halartar Sakataren Baitul Malin Amurka Steven Mnuchin, wanda ya ki halartar taron a karon baya. Wadanda kuma suka sauya ra'ayi tun wancan lokacin sun hada da shugabannin Credit Suisse, Blackstone da BlackRock. Shugaban bankin HSBC John Flint ya janye daga halartar taron a 2018, amma a wannan karon shugaban rikon kwarya Noel Quinn ya halarta. Wannan ne karo na uku na taron, wanda a hukumance ake kira Future Investment Iniative, kuma ana kallonsa a matsayin taron tattalin arziki mai muhimmanci na masarautar. Asusun zuba jari na Saudiyya ke shirya taron kuma duk da lakabinsa, ba shi da wata alaka da taron Tattalin Arziki na Duniya na shekara-shekara a Davos. Taron ya kasance da ce-ce-ku-ce a bara, inda aka rika alla-wadai bayan da wasu ma'aikatan Saudiyyar suka kashe wani shaharraren mai sukar kasar a cikin ofishin jakadancinta a birnin Santanbul. Masu shigar da kara a Saudiyya na sauraren karar mutane 11 da suka ce suna da hannu a kisan Khashoggi. Suna neman a bai wa mutane biyar a cikinsu hukuncin kisa. Amma kungiyar kare hakkin dan Adam ta Human Rights Watch ta ce shari'ar ba ta cika ka'ida ba kuma hukumomin Saudiyya sun toshe hanyoyin gano gaskiyar lamarin. Manyan mutane da za su gabatar da jawabi ranar Laraba, wanar farko ta taron su ne Firai Ministan Indiya, Narendra Modi, Shugaban Babban Bankin Duniya David Malpass da sirikin Shugaban Amurka Jared Kushner. 
+
+Summary:
+
+===== TASK xlsum_hausa_721 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in hausa. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Tun bayan fara wasa a LaLiga ta bana, Fati ya ci kwallo biyu tare da taimakawa wajen cin wata daban Dan shekara 16 da kwana 351, Fati ya zama dan wasa mafi karancin shekaru da ya buga wa Barcelona wasa a gasar Zakarun Turai ta Champions League. Kafin wannan lokaci dai dan wasa Bojan Krkic ne ke rike da kambun, inda ya buga wasa tsakanin Barcelona da Lyon a shekarar 2007 yana dan shekara 17 da kwana 22. Celestine Babayaro na Najeriya shi ne ke rike da kambun baki daya a gasar ta Champions League. Ya fara buga wasa a kulab din Anderlecht yana dan shekara 16 da wata biyu. Tun bayan fara wasa a LaLiga ta bana, Fati ya ci kwallo biyu tare da taimakawa wajen cin wata daban. An haifi Ansu Fati a ranar 30 ga Oktoban 2002 a kasar Guinea-Bissau da ke yankin Afirka ta Yamma. Ya zauna tsawon wata shida a kasar kafin daga bisani ya koma garin Herrera a kudancin Sifaniya bayan mahaifinsa mai suna Bori ya samu aikin tukin mota a fadar magajin garin. Mahaifinsa ya ce dan wasan ya koma Barcelona ne bayan Albert Puig, daraktan kungiyar ta matasa, ya mika tayin daukarsa. Bori ya shaida wa gidan rediyon RAC1 cewa bayan daraktan ya kawo masu ziyara har gida, Barcelona ta ba su wurin zama a cikin farfajiyar hedikwatar kungiyar ta matasa. Saboda haka ne suka koma birnin Barcelona baki daya da zama. 
+
+Summary:
+
+===== TASK xlsum_hausa_731 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in hausa. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Benzema ne ya ci kwallon da ta ba su maki uku rigis Dan wasan kasar Faransa ya zura kwallon ne a minti na 56 daga fasin din da Ferland Mendy ya ba shi bayan Vinicius Jr ya sarrafa kwallon a bangaren hagu. Atletico wadda ke matsayi na biyar, ba ta ci wasa ba a cikin biyar da ta buga kuma ba ta buga kwallon kirki ba a yau, duk da cewa Angel Correa ya buga kwallon da ta daki tirke. Real za ta iya cin sama da haka da a ce Jan Oblak bai kare shot biyu da Vinicius ya buga ba. Wasa na 21 da Real ta buga ke nan ba tare da an doke tawagar Zinedine Zidane din ba kuma ta ci takwas a jere, ciki har da bugun finareti da suka yi da Atletico din a wasan karshe na Spanish Super Cup. Barcelona da ke mataki na biyu za ta karbi bakuncin Levente ranar Lahadi da karfe 9:00 agogon Najeriya da Nijar. 
+
+Summary:
+
+===== TASK xlsum_hausa_738 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in hausa. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: A yadda tsarin zaɓen Amurka yake, duk wanda ya fara samun ƙuri'un wakilai na musamman da ke zaɓe har 270, shi ya samu nasara a zaɓen ƙasar. A nasarar da Mista Biden ya samu a jihar Pennsylvania, hakan na nufin ya ci zaɓen Amurka domin kuwa ya samu ƙarin ƙuri'u 20 daga wakilai na musamman masu zaɓe, wanda hakan ya sa ya samu ƙuri'u 273, ya ma wuce 270 ɗin da ake buƙata. Sai dai da alamu Trump ɗin na da niyyar maka Mista Biden ɗin ƙara a kotu biyo bayan wasu zarge-zargen da Trump ɗin ya fara tun a ranar zaɓen inda yake zargin an yi maguɗi, zargin da har yazu bai kawo gamsashiyyar hujja a kai ba. A ƙarƙashin tsarin zaɓen Amurka, masu zaɓe suna zaɓar wakilai na musamman waɗanda ke haɗuwa makonni kaɗan su kaɗa ƙuri'a domin tantance wanda zai zama shugaban ƙasa. Ko wane wakilin zaɓe na musamman na da ƙuri'a ɗaya, kuma adadin wakilan zaɓe da kowace jiha ke da shi ya danganta ne da adadin yawan jama'ar jihar. Manyan jihohin ƙasar ne suka fi yawan wakilan zaɓen inda California ke da 55 sai Texas na 38, inda kuma ƙananan jihohi kamar Delaware na da uku da Idaho huɗu. Jumullar adadin ƙuri'un wakilai na musamman masu zaɓe ita ce 538, inda ɗan takara ke buƙatar 270 ya lashe zaɓen. 
+
+Summary:
+
+===== TASK xlsum_hausa_756 =====
+You are an advanced Summarizer, a specialized assistant designed to summarize documents in hausa. Your main goal is to ensure summaries are concise and informative. 
+Ensure you return the summary only and nothing else. 
+
+Document: Kotu ta ba da umarnin tsare Maryam a gidan yarin Suleja Ana zargin ta ne da kashe mai gidanta, Bilyaminu Bello, bayan ta daba masa kwalba a sassan jikinsa. Al'amarin ya faru ne a gidan ma'auratan da ke unguwar Wuse a Abuja. Lauya mai shigar da kara ya ce suna so su sauya tuhume-tuhume saboda sabbin hujjoji da aka samu sakamakon bincken da ake yi mata. Maryam ta shiga kotun ne tana rungume da jaririyarta da kuma Al-Kur'ani a hannunta, inda ta lullube fuskarta ba a iya gani. An karanta mata tuhume-tuhume da ake mata. Ana tuhumurta da daba wa mijinta fasasshiyar kwalba a kirji wanda ya yi sanadin mutuwarsa, amma ta musanta hakan tana mai zubar da hawaye. Tuhuma ta biyu an ce ta ji masa ciwo da kwalba a kirji wanda ya yi sanadin mutuwarsa, a nan ma Maryam ba ta amsa yin laifin ba. Maryam yayin da take zaune a cikin kotu Lauya mai kare wadda ake kara ya ce ba sa sukar dage zaman shari'ar sai dai suna so a ba da wadda ake zargi beli. Kotun dai ta bayar da umarni a atsare ta a gidan yari na Suleja. Daga nan ne Alkalin Kotun Yusuf Halilu ya dage zaman shari'ar zuwa ranar 7 ga watan Disamba. 
+
+Summary:
+
+===== END OF TASKS =====

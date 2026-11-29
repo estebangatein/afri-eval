@@ -1,0 +1,162 @@
+You will receive 25 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK afrixnli_ibo_0 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ọdịmma, anaghị m echedi maka nke ahụ, mana adaara m nọọ mba n'obi, ma, m mechaa gwawa ya okwu ọzọ. 
+Hypothesis: A gwa beghị m ya okwu ọzọ.
+
+===== TASK afrixnli_ibo_5 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ha gwara m na, uh, na a ga-akpọrọ m otu nwamadi ma emecha ka m hụ. 
+Hypothesis: Nwamadi ahụ gburu ntakịrị oge tutu ọ pụta.
+
+===== TASK afrixnli_ibo_14 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Abụ m naanị onye na uh, gbaturula ihe eji agbago ma ọ bụ agbatu ngwaorụ ndị ahụ maka, nlele ihe ahụ n'ime ụlọ elu ntakịrị ndị ahụ.  
+Hypothesis: E nwere mmadụ ole na ole n'ime anyị bụ ndị gbaturu ngwaọrụ ahụ eji agbago ma ọ bụ agbatu ngwaorụ maka ule ahụ.
+
+===== TASK afrixnli_ibo_34 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ọ bụrụgodị na ụgbọelu na-agba ọ́kụ́, gịnị mere ọ, ọ ga uh, agba ọ́kụ́ ma ọ ga agbazee site n'akụkụ ígwè ka ọ́kụ́ ahụ nwuputa. 
+Hypothesis: Ịcha-ọ́kụ́ ahụ ga-enwuputa site n'akụkụ ígwè ka ụgbọelu ahụ gbachara ọ́kụ́.
+
+===== TASK afrixnli_ibo_45 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Achọrọ m ị sị na o nweghị ịhe égwù ọbụla dị n'ịji ogbunigwe ahụ baa n'ime maka na ọ gaghị agbawa agbanyeghị otu ọbụla o siri dasie ị́ké n'ala. 
+Hypothesis: Ogbunigwe ahụ bụ nke onye n'akwọ ụgbọ elu menyụrụ.
+
+===== TASK afrixnli_ibo_65 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: éè ọ dị nọọ mma mmiri ọ na-ezo kemgbe 
+Hypothesis: Ọ bụ nnọọ óké ihe iyi egwu na anwụ a na-adịghị akwụsị akwụsị.
+
+===== TASK afrixnli_ibo_85 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: kedụ ka ị ga-esi e mmegharị ahụ 
+Hypothesis: Enwere m mmasị na mmegharị ahụ maka na achọrọ ụfọdụ ọrụ na-emetụ n'obi.
+
+===== TASK afrixnli_ibo_86 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: kedụ ka ị ga-esi e mmegharị ahụ 
+Hypothesis: Biko kwụsị ikwu maka mmegharị ahụ.
+
+===== TASK afrixnli_ibo_94 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: nke ahụ bụ ebumnobi ha oh 
+Hypothesis: Nke ahụ abụghị kwa ịhe ha chọọrọ. 
+
+===== TASK afrixnli_ibo_98 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: njikwa egbe pụtara ịji aka abụọ eme ịhe 
+Hypothesis: Jiri aka abụọ ma ọ bụrụ na-ịchọrọ ímù njikwa egbe.
+
+===== TASK afrixnli_ibo_100 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: na uh mana ọ nọkatara bịa n'ebe a na-amaghị amaghị m ebe o si bịa mana 
+Hypothesis: Ọ bịara ọsịsọ mana ama m nọ ebe o nwere ị́ké ị sị abịa.
+
+===== TASK afrixnli_ibo_123 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ọmụmatụ, na ọ karịsịa, jinu niile tụgharịrị chaa ododo. 
+Hypothesis: Na ịkachasị, nanị ọkara jinu ahụ ga-agbanwe ododo. 
+
+===== TASK afrixnli_ibo_134 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Na e nwere, echere m, ịhe ngosi mọlịkụl na biosphere nọ nọọ na-akpụkọrita onwe ya  n'oge kwere nnapụta maka ịdị na-agbasa ịhe ndị e tinye kọrọ ọnụ. 
+Hypothesis: Biosphere ahụ adịghị agbanwe.
+
+===== TASK afrixnli_ibo_138 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ya mere, ndị okenye ekwesịghị ị na-akụziri ụmụntakịrị na-ebidobeghị akwụkwọ ịghọ aghụghọ, dịka ha si eme mgbe ụfọdụ oge ha chọrọ ị nyere ha aka ịmụta izu okwe maọbụ ịhe ndị ọzọ yiri ha.  
+Hypothesis: Ụmụntakịrị ebidobeghi akwụkwọ site n'ebumpụta ụwa ka mma n'idozi izu okwe karịa n'egwuregwu ịghọ aghụghọ.
+
+===== TASK afrixnli_ibo_149 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: E nwere ị́ké ị wu atụmatụ ndị spin netwọk n'akụkụ dị iche iche.  
+Hypothesis: E nweghị ike ịche gbasara Spin Network n'akụkụ dị iche iche.
+
+===== TASK afrixnli_ibo_158 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: N'oge ọgba-aghara ahụ, osimiri ndụ ndụ ahụ na-egbuke egbuke na-asọpụta.  
+Hypothesis: Osimiri ahụ na-acha akwụkwọ ndụ akwụkwọ ndụ, ma dịkwa ka ọ na-ésī.
+
+===== TASK afrixnli_ibo_163 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ụdị echiche ogo elu ọbụla, ọ rụtụrụ aka, dịka o siri pụta na mkparịta ụka na sosha midia, n'etiti nwata ahụ na ndị nnọchiteanya omenala ya dịka ha na-esonye n'ọrụ arụkọtara ọnụ.  
+Hypothesis: Ị́kụ̀ ázụ̀ bụ otu ọrụ e nwekọrọ ọnụ n'etiti ọtụtụ omenala ndị dị iche iche. 
+
+===== TASK afrixnli_ibo_187 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mana agaghị m echefu na mgbe m nọ dịka ohu n'ezinụlọ nwannenna gi nke nwoke na Barbados, ị ji obiọma were leeta m. 
+Hypothesis: Ị taara m nnukwu ahụhụ, ma metọọ m karịa unyi.
+
+===== TASK afrixnli_ibo_199 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: E kwesịrị m ịma na ọ dịghị mma ị bịa nso na Jamaica n'abalị. 
+Hypothesis: E meere m njem gaa Jamaica site na nnukwu ụgbọ mmiri.
+
+===== TASK afrixnli_ibo_203 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Echiche Blood nọ na nke a nakwa ịhe ndị ọzọ dịka ọ tọgbọrọ n'ebe ahụ n'elu àkwà ndina.  
+Hypothesis: Blood n'echesi echiche ike gbasara mgbe ikpeazụ ọ hụrụ nne ya.
+
+===== TASK afrixnli_ibo_228 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: N'aga nwayọọ, ọ gaara gburugburu mgbịdị nsogbu ahụ, ma gafee ọnụ ụzọ ámá ukwuu ahụ banye n'ime ogige. 
+Hypothesis: Ebe ọnụ ụzọ ámá ukwuu gbachiri agbachi, o mafere ihe mgbochi, banye n'ime ogige.
+
+===== TASK afrixnli_ibo_253 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: N'ụdị doro anya, mgbe ahụ, na ịsonye na World War II bidoro na British Commonwealth Air Training Plan, jiri eluigwe nwere nchekwa nke Canada gwado ndị ọkwọ ụgbọelu maka agha. 
+Hypothesis: Eluigwe Canada enweghị ogbunigwe.
+
+===== TASK afrixnli_ibo_265 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ọ bụrụ na-okwere ịme, kwee ka ịghọta izu nzuzo ahụ n'ọdịnihu.  
+Hypothesis: Gbaa mbọ ka ịghọta izu nzuzo ahụ n'ọdịnihu, ma ọbụrụ na ọ ga-ekwe gị mee.
+
+===== TASK afrixnli_ibo_272 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Cheta ka ị zoo ịhe onwunwe niile a na-ebupu ebupu pụọ n'ebe enwe nọ. 
+Hypothesis: Ọ dịghị mkpa ka ị zoo ihe onwunwe gị n'ebe enwe nọ.
+
+===== TASK afrixnli_ibo_274 =====
+Given the following premise and hypothesis in Igbo, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ịhe dịka áfọ̀ 1,400 tupu e wue Palace of Estei ahụ, Milreu bụ kwa nnukwu ụlọ obibi onye ámá àmà .  
+Hypothesis: Milreu anọghị n'obodo ahụ. 
+
+===== END OF TASKS =====

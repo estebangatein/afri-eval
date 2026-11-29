@@ -1,0 +1,112 @@
+You will receive 20 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK mafand_amh_444 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Before he threw the shoe, he said, even if your talk is not good, you can go back to your hotel.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_454 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Please don't interrupt me.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_476 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: If I argue against that I would be locked up in a tiny dark room (This is all I can remember, sorry).
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_497 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: This time Sima Nan does not have the power to punish the student.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_540 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Register here to join Blog Action Day 2012 for ‘The Power of We’ on October 15 and reach an audience of millions.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_542 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: After witnessing its biggest protest, the anonymous organizers of the Dignity March called for another one.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_543 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Tens of thousands showed up in the areas of Mishref and Sabah Al-Salem protesting the Kuwaiti ruler's amendment of the voting law, which now allows a citizen to vote for one candidate instead of four.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_564 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: @MARYAMALKHAWAJA: there r many of whom supported the bahrain protests who r taking part in the kuwaiti protests as well. but thats not the point
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_612 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Then we feel these people are with us and hope good things are yet to come!
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_628 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Perfect match.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_639 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: He was forced to appear before General Rodolfo Graziani to submit and declare the Ethiopian patriots as bandits.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_644 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: The statute of Pope Abune Petros in Addis Ababa, Ethiopia.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_650 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: We might need vehicles but the vehicles should not cut off our feet.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_697 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: But then, I fear that this could be against Meles’s belief because when he decided to name the dam renaissance dam” he probably had a good reason for that.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_703 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Open memo to W/ro Azeb Mesfin: Can you please, please, please, tell the Addis Ababa .A city administration to stop violating the wish of the late PM. You openly told Ethiopians and the world that Meles was not a kind of person that indulges individual fame or cult.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_725 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: The cheerful Oromo crowd in South Africa today is a good example of that.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_735 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: In EPRDF's Ethiopia, while linguistic and cultural rights are - at least in theory - respected, wearing or displaying an OLF flag amounts to an act of terrorism.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_737 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: I concur with you that, at the absence of national consensus, the way forward is to recognize our differences and respect people's rights to identify however they see fit.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_763 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Portrait of Jedewanadi from the Ye'kwana indigenous community.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_767 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: The crónica is a Portuguese writing form that is very suited to blogging - originally published in newspapers, they are tales, sometimes true and sometimes fictionalized, that convey a point or a conceit in a very short form. In her blog Sweet Cliché, Alves writes short tales, often about love and intimate encounters.
+Amharic: . Return only the translated sentence.
+
+===== END OF TASKS =====

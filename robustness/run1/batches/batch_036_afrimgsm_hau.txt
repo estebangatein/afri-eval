@@ -1,0 +1,42 @@
+You will receive 5 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK afrimgsm_hau_196 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Pounds 200 na karas za a raba zuwa gidajen cin abinci 40 a wani birni. Kowane gidan abinci zai karɓi pounds 2 na karas. Pounds nawa ne na karas da baza a yi amfani da shi ba? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_199 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Mark ya kasance editan-kwafi. A sati daya yana gyara adadin jimloli daidai na mawallafa biyu daban-daban, waɗanda kowannensu ke biyansa adadin farashi daban-daban na kowace jimla. Mawallafin B yana biyan Mark sau biyu na abinda Mawallafin A ke biyan sa. Mark yana gyara jimillar jimlolin 1000 kowane mako, kuma Mawallafin A yana biyan shi cent 5 a kan kowace jimla. Nawa ne Mark yake samu a cikin mako guda, a lissafin cent? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_202 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Josie tana noman inabi a gonarta mai girman eka 10. Kowace kadada tana samar da ton 5 na inabi a kowace shekara, kuma kowane ton na inabi yana yin ganga 2 na ruwan giya. Gangunan giya nawa ne gonakinta ke samarwa a shekara? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_218 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Shekarun Adrian ya ninka shekarun Harriet sau uku, kuma Harriet na da rabin shekarun Zack. Yi lissafin matsakaicin shekaru su ukun a cikin shekaru uku idan Harriet na da shekaru 21 yanzu. 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_245 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Akwai dodon kodi guda 4 a cikin akwatin kifaye daya da wasu dodon kodin 32 a wani akwatin kifayen. Bambanci tsakanin adadin dodon kodi a cikin akwatunan guda biyu shine adadin kifaye sau biyu na cikin duka akwatunan. Idan duka akatunan suna da adadin kifaye iri ɗaya a cikinsu, kifaye nawa ne a kowace akwatin kifayen? 
+Step-by-step Answer: 
+
+===== END OF TASKS =====

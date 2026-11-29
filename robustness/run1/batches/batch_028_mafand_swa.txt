@@ -1,0 +1,62 @@
+You will receive 10 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK mafand_swa_1581 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: He truly inspired me!
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1612 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Kenyan writer Binyavanga Wainaina at the Brooklyn Book Fest, 2009.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1645 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: However, unlike other writers who went into exile, Wainaina returned home, and as Nanjala Nyabola points out for BBC on Twitter, that was major:
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1651 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Courageously  within a growing community supportive of LGBTQ  he insisted on bending those frames.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1703 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Today, I write thank you
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1711 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Now that he's among the stars, you can join Planet Binya with a full archive of his work.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1722 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Skit Van Darken, an editor and event organizer, said on Facebook:
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1755 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: The outlet decided to publish data from her transcripts, claiming that Nagy almost failed history last term and is on the verge of failing in a few other subjects as well.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1772 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: This disgusting band of thieves,this oligarch-government are filling their pockets for their old days, while you will suffer in poverty as a pensioner.
+Swahili: . Return only the translated sentence.
+
+===== TASK mafand_swa_1775 =====
+You are a translation expert. Translate the following English sentences to Swahili 
+English: Defamation and disinformation are common weapons of Hungarian pro-government media.
+Swahili: . Return only the translated sentence.
+
+===== END OF TASKS =====

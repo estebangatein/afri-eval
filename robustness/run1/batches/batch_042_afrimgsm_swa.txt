@@ -1,0 +1,102 @@
+You will receive 15 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK afrimgsm_swa_86 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Greg ameweka king'ora kilie mara tatu kwa siku kama kikumbusho. King'ora kikianza kulia, huwa kinaendelea kulia hadi Greg akizime. Mara ya kwanza kilipoanza kulia leo, kililia mara nne. Mara ya pili kilipoanza kulia, kililia mara tatu zaidi ya mara ya kwanza kilipolia. Mara ya tatu kilipolia, kililia nusu ya kilivyolia mara ya pili. King'ora hicho kililia mara ngapi kwa jumla? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_92 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Emily ana watoto 4 wanaojulikana kama Amy, Jackson, Corey, na James. Ami ana miaka 5 zaidi ya Jackson na miaka 2 mdogo kwa Corey. Iwapo James ana miaka 10 na ni mdogo kwa Corey kwa mwaka 1, Jackson ana umri wa miaka mingapi? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_98 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Magari yamejipanga kwenye barabara. Baadhi ya magari hayo yanapita katika dakika 15 za kwanza za trafiki, kisha magari 20 zaidi yanapita katika dakika 15 zinazosalia za trafiki. Magari 5 kutoka kwenye laini yanaondoka kwenye barabara kuu ili yasiendshwe kwenye trafiki hiyo. Ikiwa awali kulikuwa na magari 30 kwenye barabara, ni magari mangapi yalipita trafiki katika dakika 15 za kwanza? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_109 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kituo cha mafuta katika eneo lako linauza galoni ya mafuta kwa $3.00. Kampuni ya programu inatoa rejesho la fedha la $.20 kwa kila galoni ukiongeza mafuta katika kituo hiki. Mtu akinunua galoni 10 za mafuta, mafuta yao yatakuwa pesa ngapi baada ya tuzo za kurejeshewa pesa? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_118 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Afisa wa forodha katika bandari kuu ya ukaguzi wa SeaSide alihesabu kontena 2 za magari yaliyotolewa nje ya nchi, kila kontena ikiwa na magari 5 ndani yake. Siku iliyofuata, kontena zaidi zililetwa, na jumla ya idadi ya magari katika bandari hiyo ilikuwa 30. Piga hesabu ya idadi ya kontena ambazo zilinunuliwa kutoka nje ya nchi siku ya pili, ukichukulia kuwa kontena zote zilikuwa na magari 5. 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_123 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Rosie anaweza kukimbia maili 10 kwa saa kwa saa 3 mfululizo. Baada ya hapo, atakimbia maili 5 kwa saa. Anaweza kukimbia maili ngapi kwa saa 7? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_125 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Julia alikuwa anaandaa sherehe ya chakula cha jioni katika nyumba yake, ambapo alikuwa amelenga kupakulia watu mchuzi. Aligundua kuwa vijiko vyake vya plastiki vilikuwa vimeisha, hivyo alinunua kifurushi cha vijiko vipya. Baadaye, mume wake pia alinunua kifurushi cha vijiko 5 vipya na akapatia Julia. Wakati Julia alikuwa anaandaa mchuzi, alitumia vijiko vitatu kati ya vijiko vyote kuonja mchuzi wake. Baadaye, alipoenda kuandaa meza, alikuwa na jumla ya vijiko 12. Vijiko vingapi vilikuwa katika kifurushi ambacho Julia alinunua? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_130 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Nissa anaajiri wafanyakazi 60 wa kimsimu kucheza mchezo wa elvu katika kijiji cha Santa cha idara ya duka lake. Theluthi moja yao wanaondoka baada ya watoto kuwatapikia, kisha 10 kati ya waliosalia wanaondoka baada ya watoto kuwapiga teke. Wangapi wamesalia? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_131 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Matumizi ya Joseph mwezi wa Mei yalikuwa $500. Mwezi wa Juni, matumizi yake yalipungua kwa $60. Jumla ya matumizi yake kwa miezi hiyo miwili ilikuwa ngapi? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_133 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jumatatu, Walt alitembea maili 4. Jumanne, alitembea mara 6 zaidi ya maili alizotembea Jumatatu. Jumla ya maili alizotembea Jumatatu hadi Jumatano zilikuwa maili 41. Alitembea maili ngapi siku ya Jumatano? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_134 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Tom huoshewa gari mara 4 kwa mwezi. Ikiwa kila akioshewa gari yeye hulipa $15, huwa analipa pesa ngapi kwa mwaka kuoshewa gari? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_135 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Bobby rafikiye Brian ana michezo ya video ambayo ni kidogo na 5 kwa mara 3 ya michezo ya video ya Brian. Ikiwa Bria ana michezo 20 ya video lakini alipoteza 5 kabla ya ulinganisho kufanywa, Bobby ana michezo mingapi ya video? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_136 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kuna vifarasi 27 waliosalia duniani. Theluthi moja yao wapo katika Nyanda za Juu za Uskoti. Theluthi mbili ya vifaransi wa Uskoti ni wa kike. Kuna vifarasi wangapi wa kike wa Uskoti? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_143 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John hununua maziwa kwa dola 2, mayai kwa dola 3, balbu za mataa kwa dola 3, vikombe kwa dola 3, na mitego ya mende kwa dola 4. Ikiwa kuna 10% ya ushuru kwa bidhaa zote zisizo za chakula, jumla ya gharama ilikuwa ngapi. 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_152 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Carl ananunua vifurushi kumi vya biskuti. Kila kifurushi cha biskuti kina biskuti sita ndani yake. Kila biskuti inagharimu $0.10. Carl atarudushiwa pesa ngapi iwapo atalipa kwa kutumia noti ya $10? 
+Step-by-step Answer: 
+
+===== END OF TASKS =====

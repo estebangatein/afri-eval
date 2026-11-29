@@ -1,0 +1,102 @@
+You will receive 15 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK afrimgsm_hau_142 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jordan yana yin wasannin bidiyo gem na sa'o'i 2 a kowace rana. Yana kuma da aikin wucin gadi inda yake samun dala 10 a sa'a. Nawa ne kudin Jordan zai samu a cikin mako guda idan ya kashe lokacin wasan bidiyo yana aiki maimakonsa? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_143 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John yana sayen madara akan dala 2, ƙwai akan dala 3, kwan lantarki akan dala 3, kofuna akan dala 3, da tarkon roach akan dala 4. Idan akwai haraji na kaso 10% akan duk abubuwan da ba abinci ba, nawa zai kashe wa komai? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_145 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John yana da kadada10 na gonar abarba. Akwai abarba 100 a kowace kadada. John na iya girbe abarba kowane wata 3. Abarba nawa John zai iya girbewa a cikin shekara guda? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_150 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Steve da Tim sun yanke shawarar ganin wanda zai fi saurin zuwa gida daga makaranta. Steve yana zaune nesa da Tim, don haka an bar shi ya hau kekensa. Steve yana zaune mil 3 daga makarantar kuma yana iya tuka keken sa a tsahon ƙafa 440 a minti ɗaya. Tim yana zaune mil 2 daga makarantar. Idan Tim zai iya hawa skateboard ɗinsa a ƙafa 264 a cikin minti ɗaya, tsahon wane lokaci ne mai nasara zai jira a gidansu kafin wanda ya yi rashin nasara ya gama nasa tseren? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_155 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Bill yana gasa rolls 300, croissants masu madara 120, da kuma baguettes 60 kowace rana. Kowane nadi yana da tsayin inci 4, kowane croissant kuma na da inci 6 na tsayi, kuma kowane baguette yana da tsayin ƙafa biyu. Idan Bill ya sanya duk kayan da aka toya a jere har ƙarshe, tsahon kafa nawa za su kasance? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_159 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Finn yana kallon tadpoles 11 suna iyo a cikin tafki. Ba zato ba tsammani sai yaga 6 daga cikinsu sun fito daga buyan da sukai daga ƙarƙashin wata lily pad, sai ya kara ganin 2 daga cikinsu wanda suka ɓoye a ƙarƙashin wani dutse. Tadpoles nawa Finn ke iya gani a cikin tafki yanzu? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_161 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Anakin da Locsin sun tafi bakin ruwa yau. Anakin ya kama kifi mai tauraro guda 10, ragon ruwa guda 6, da kuma clownfish guda 3. Yayin da Locsin ya kama kifi mai tauraro kasa da abinda Anakin ya kamo da guda 5, ragon ruwa kuma kasa da guda 3 na Anakin, clownfish kuma fiye dana Anakin da guda 2. Kifi nawa suka iya kamawa? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_162 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Idan buhun marmara ya kai $20 kuma farashin yana ƙaruwa da 20% cikin na ainihin farashin kowane wata biyu, nawa ne buhun marmara zai kasance bayan watanni 36? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_169 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Pancho yana tafiya ta mil 20 a rana. Banda karshen mako, inda yake tafiyar mil 10. Tafiyar mil nawa yake a cikin mako guda? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_172 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Akwai tsuntsaye hudu a Caboose. Sally Two ya girmi Granny Red da shekara uku. Shekarun Granny Red ya ninka na Sally Four sau biyu. Idan shekarun  Sally Four  daya ne da na Sally Thirtytwo, kuma Sally Thirtytwo yana da shekaru 8, menene jimillar shekarun tsuntsaye huɗun? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_174 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Billy yana barewa da yanka dankali a shirye-shiryen yin potato salad don barbecue na sake haduwar yan danginsa. Babban taro ne, don haka yana da dankali 60 don yin hakan. Dankalin yana da kusan girma iri ɗaya, don haka yana ɗaukar sa kusan adadin lokaci ɗaya don feraye da kuma yanke kowane ɗaya. Yana ɗaukar Billy kamar minti ɗaya da rabi don feraye dankali daya, amma kusan daƙiƙa 5 kawai don yanke shi. Har tsahon wane lokaci Billy zai ɗauka kafin ya gama shirya dankalin? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_177 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Zaid yana kashe kaso 1/4 na albashinsa a haya, 1/3 akan man mota sannan yana bayar da rabin sauran kudin da ya rage sadaka. Yakan bai wa diyarsa $200 don yin amfani dasu wajen biyan bukatun ta na mako-mako da kuma $700 ga matarsa don yin kasafin kudin cefane da sauran kayayyakin gida. Idan Zaid yana samun 6000$ a kowane wata, nawa zai samu bayan wannan kashe-kashen kudin da gudummawar? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_180 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Yan takara biyu ne ke takarar neman wakilcin aji a makarantar Sarai. Idan wanda ya samu nasara ya samu kashi 3/4 na kuri’u sannan jimillar daliban da suka kada kuri’a a ajin sun kai 80, lissafta adadin kuri’un da wanda ya fadi ya samu. 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_182 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jean ya girmi Mark da shekaru biyu. Shekaru biyu da suka wuce Mark ya girmi Jan da shekaru 5 fiye da rabin nasa. Idan Jan yana da shekaru 30 nawa ne na Jean? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_hau_193 =====
+For mathematical questions provided in Hausa language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Sue yana zaune a cikin unguwa mai daɗi. Wani karshen mako, makwabta sun yanke shawarar zolayar Sue. A safiyar Juma'a, makwabta sun sanya tsuntsun flamingos na robobi ruwan hoda guda 18 a farfajiyar Sue. A safiyar ranar Asabar, makwabta sun dawo da kashi daya bisa uku na tsuntsayen flamingos din, sai suka yi musu farin fenti, suka mayar da wadannan sabbin tsuntsun flamingos farfajiyar Sue. Sannan, a safiyar Lahadi, sun kara wasu tsuntsun flamingos na roba18 ruwan hoda a cikin tarin wadan can. Da tsakar ranar Lahadi, tsuntsun flamingos na robobi nawa ne suka fita fiye da fararen? 
+Step-by-step Answer: 
+
+===== END OF TASKS =====

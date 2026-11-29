@@ -1,0 +1,102 @@
+You will receive 15 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK afrimgsm_ibo_5 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kylar gaara n'ọnụ ụlọahia ịzụta ugegbe maka ụlọ ọhụrụ ya. Otu ugegbe dara ọnụ ego $5, mana nke abụọ ọbụla dara ọnụ ego bụ naanị 60% ego nke mbụ. Kylar na-achọ ịzụ ugegbe iri na isii. Ego ole ka o kwesịrị ịkwụ maka ha?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_9 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Ọnụego Eliza na otu awa ọrụrụ ọrụ n'awa iri anọ nke mbu n'izu uka ọ bụla bụ $10. Ọ na enwetakwa ugwọ irufere oge ugboro 1.2 ọnụego ọrụ awa ya. Ọ bụrụ na Eliza rụrụ ọrụ awa iri anọ na ise n'izu uka a, ego ole ka ọ rụtara n'izu uka nke a? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_11 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Toula gara n'ụlọ achịcha ma zụta achịcha dị iche iche. Ọ zụtara dozin donut atọ nke ọnụ ahịa ya bụ $68 kwa otu dozin,  cupcakes dozin abụọ ndị obere nke ọnụ ahịa ya bụ $80 kwa otu dozin, ma dozịn isii ndi obere cheesecakes na $55 kwa otu dozịn. Ego ole bu ọnụ ahịa na ngụkọta.  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_13 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Melanie bụ nwannyị onyeahịa na-aga site n'ọnụ ụzọ n'ọnụ ụzọ ere ahịa. O rere ihe atọ eji ehicha ụlọ n'ulo akwụkwọ ndụ akwụkwọ ndụ, abụọ ọzọ n'ụlọ ọbara ọbara, na okara ihe ndị ọzọ fọdụrụ n'ulo oroma. Ọ bụrụ na Melanie nwere ihe e ji ehicha ụlọ ise fọdụrụ, ole ka oọ jiri malite? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_16 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Ụgbọoloko abụọ hapụrụ San Rafael n'otu oge. Ha bidoro njem ọdịda anyanwụ, ha abụọ na-aga mailụ iri asatọ. N'echi ya, ha gaara mgbago ugwu, weere gaa mailụ otu narị na iri ise. Ụzọ ole ka otu n'ime ụgbọoloko ahụ gaara n'ụbọchị abụọ?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_34 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Siobhan nwere ọla abụọ pere mpe karịa Aaron. Aaron nwere ọla ise karịa ọkara ọla Raymond. Ọ bụrụ na Raymond nwere ọla iri anọ, ọla ole ka Siobhan nwere?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_47 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John zụtara okpukpu abụọ dị ka ọtụtụ taị na-acha ọbara ọbara dị ka ọ zụtara nke na-acha anụnụ anụnụ. O ji $200 zụta taị anụnụ anụnụ nke ọnụ ahia ya bụ $40 otunaotu. Ego ole ka ọ mefuru n'izụta taị? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_50 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Lloyd nwere otu ugbo àkwá. Ọkụkọ ndị o nwere na-eyi àkwá narị abụọ, iri ise na abụọ kwa ụbọchị ma ọ na-ere ha $2 otu dọzinụ. Ego ole ka Lloyd na-enweta n'àkwá kwa izu ụka?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_55 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jean nwere lọlipọp iri atọ. Jean riri lọlipọp abụọ. Ya na lọlịpọp fọdụrụ, Jean chọrọ ikechi ngwugwu lọlịpọp abụọ n'ime otu akpa. Akpa ole ka Jean ga-ekpojunwu? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_59 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Ọhịa rasberi nwere ụyọkọ isii nke mkpụrụọsisi iri abụọ otunaotu na mkpụrụ osisi iri isi na asaa icheiche gbasasịrị n'ọhịa . Rasberi ole dị ebe ahụ na ngụkọta? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_64 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Sophia na-eche maka ịga njem n'ụgbọala ya, ma ọ chọrọ ịmata ebe ọ ga-agaru n'otu tanki mmanụ ụgbọala. Ọ gaala mailụ narị kemgbe o gbajuru mmanụ tanki ya nke ikpeazụ, ma ọ chọrọ itinye galọnu anọ iji gbajue ya ọzọ. Akwụkwọ nkọwa ụgbọala ya ahụ sịrị na tanki ya ga-ejide galọnu mmanụ ụgbọala iri abụọ. Kedụ mailụ ole Sophia nwere ike iji otu tanki mmanụ ụgbọala nyaa ụgbọala?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_65 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jim na-eji awa abụọ ekiri TV ma kpebie ịga n'àkwà na-igụ akwụkwọ maka ọkara ogologo oge. Ọ na-eme nke a ugboro atọ n'izu ụka. Awa ole ka o ji ekiri TV na ị gu akwụkwọ n'ime izu ụka anọ? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_69 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Bailley ji ụfọdụ ego were malite. Mgbe ahụ ọ na-anata ụgwọ $5 n'izu maka izu ụka asatọ. Na ngwụcha izu ụka asatọ, ọ bụrụ na o nwere ngụkọta $100, ego ole ka Bailey jiri malite? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_70 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Judy na-akụzi klasị égwú ise, kwa ụbọchị, na ụbọchị ọrụ na klasị asatọ n'ụbọchị Satọdee. Ọ bụrụ na klasị ọbụla nwere ụmụ akwụkwọ iri na ise ma ọ na-ana $15.00 maka otu nwata akwụkwọ, ego ole ka ọ na-enweta n'otu izu ụka?  
+Step-by-step Answer: 
+
+===== TASK afrimgsm_ibo_77 =====
+For mathematical questions provided in Igbo language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Ọ bụrụ na Raymond na-asa ákwà ọkara dị ka Sarah, na Sarah na-asakwu ugboro anọ dị ka David, gbakọo ndiiche dị na-ákwà ole Raymond na nke David sara ma ọ bụrụ na Sarah n'asa ákwà nari paụnds anọ. 
+Step-by-step Answer: 
+
+===== END OF TASKS =====

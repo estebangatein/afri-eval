@@ -1,0 +1,112 @@
+You will receive 20 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK mafand_amh_10 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: The beginning of the Internet freedom funeral in front of the Jordanian Parliament.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_23 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Shahzeydo reflects:
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_37 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: As per the Ministry's proposal, a model is being framed which will allow for valuation of the work done by homemakers in economic terms and then recognition of this contribution to the economy by compensating homemakers for their labour.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_76 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Gives me more ways to save tax. :-)
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_77 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Blogger Surya Murali goes on to offer, what she feels is a more practical solution to the issue, something that will truly benefit the women without getting her into the employer-employee hierarchy within the family.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_91 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: #DearEgyptAir would it be possible for me to once fly without having pilots smoking in the cockpit @AmyMowafi
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_115 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: It is one year today since Eskinder Nega was thrown to jail , he was then falsely charged with terrorism and sentenced to 18 years imprisonment.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_119 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: None of them tried to comfort the terrified baby.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_172 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Some news reports have already pointed out that the numbers in the Politburo Standing Committee (top leadership of the Communist Party of China) will be reduced from 9 to 7 seats and the secretary of the Political and Legislative Committee will be dismissed from the core leadership.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_183 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Do we have to go through this again?
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_206 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: As the violence has elevated, riot police have adopted stronger measures.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_282 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Account hacked by his opponents
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_283 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Omar Ilyas backed it:
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_308 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Learning Chinese in Zambia':
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_314 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: She continues:
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_324 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: None of these products need to be sold by Chinese, of course.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_353 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: As an example of this causal linkage, Keita wrote: The volume of trade between Rwanda and China increased fivefold between 2005 and 2009. During the same period, the government has eviscerated virtually all critical press and opposition and has begun filtering Rwandan dissident news Web sites based abroad.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_367 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Feel free to report it in order to complete the database.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_384 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: Political reasons: regarding foreign relations with friendly countries, the censor pays considerable attention to the political sensitivities of Arab regimes and endeavors to safeguard diplomatic relations with these countries as well as banning attacks on the Palestinian cause and Arabs in general.
+Amharic: . Return only the translated sentence.
+
+===== TASK mafand_amh_411 =====
+You are a translation expert. Translate the following English sentences to Amharic 
+English: @DiabloHaddad: Turkey isn't today what it was during the rule of Ataturk. The famous Erdogan took Turkey to the pre-Ataturk era
+Amharic: . Return only the translated sentence.
+
+===== END OF TASKS =====
