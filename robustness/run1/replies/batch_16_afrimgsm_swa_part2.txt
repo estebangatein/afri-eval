@@ -1,0 +1,330 @@
+### RESPONSE afrimgsm_swa_134
+Hatua 1: Kwa mwaka kuna miezi 12, na Tom huosha gari mara 4 kila mwezi.
+4 × 12 = mara 48
+
+Hatua 2: Kila kuosha kunagharimu $15.
+48 × 15 = $720
+
+**Jibu: $720**
+### END
+
+### RESPONSE afrimgsm_swa_135
+Hatua 1: Brian alikuwa na michezo 20 lakini alipoteza 5.
+20 − 5 = michezo 15
+
+Hatua 2: Mara 3 ya michezo ya Brian ni:
+3 × 15 = 45
+
+Hatua 3: Bobby ana michezo 5 pungufu ya hiyo.
+45 − 5 = 40
+
+**Jibu: Bobby ana michezo 40 ya video.**
+### END
+
+### RESPONSE afrimgsm_swa_136
+Hatua 1: Theluthi moja ya vifarasi 27 wako Uskoti.
+27 ÷ 3 = 9
+
+Hatua 2: Theluthi mbili ya hao 9 ni wa kike.
+(2/3) × 9 = 6
+
+**Jibu: Kuna vifarasi wa kike 6 wa Uskoti.**
+### END
+
+### RESPONSE afrimgsm_swa_143
+Hatua 1: Bidhaa zisizo za chakula ni balbu za mataa ($3), vikombe ($3) na mitego ya mende ($4).
+3 + 3 + 4 = $10
+
+Hatua 2: Ushuru wa 10% kwa bidhaa hizo:
+10% ya 10 = $1
+
+Hatua 3: Bidhaa za chakula ni maziwa ($2) na mayai ($3), jumla $5.
+
+Hatua 4: Jumla ya gharama:
+5 + 10 + 1 = $16
+
+**Jibu: Jumla ya gharama ilikuwa $16.**
+### END
+
+### RESPONSE afrimgsm_swa_152
+Hatua 1: Idadi ya biskuti:
+10 × 6 = biskuti 60
+
+Hatua 2: Gharama ya biskuti zote:
+60 × $0.10 = $6
+
+Hatua 3: Chenji kutoka noti ya $10:
+10 − 6 = $4
+
+**Jibu: Carl atarudishiwa $4.**
+### END
+
+### RESPONSE afrimgsm_swa_155
+Hatua 1: Skonzi: 300 × inchi 4 = inchi 1200
+
+Hatua 2: Kroisanti: 120 × inchi 6 = inchi 720
+
+Hatua 3: Bageti: futi 2 = inchi 24, kwa hiyo 60 × 24 = inchi 1440
+
+Hatua 4: Jumla ya inchi:
+1200 + 720 + 1440 = inchi 3360
+
+Hatua 5: Kubadilisha kuwa futi (futi 1 = inchi 12):
+3360 ÷ 12 = futi 280
+
+**Jibu: Mstari huo utakuwa na urefu wa futi 280.**
+### END
+
+### RESPONSE afrimgsm_swa_157
+Hatua 1: Kwenda na kurudi uwanjani ni yadi 100 × 2 = yadi 200.
+
+Hatua 2: Blake: 15 × 200 = yadi 3000
+
+Hatua 3: Kelly: mara ya kwanza ni yadi 200. Kisha anakimbia kwenda mstari wa yadi 40 na kurudi, yaani 40 × 2 = yadi 80, mara 34:
+34 × 80 = yadi 2720
+Jumla ya Kelly: 200 + 2720 = yadi 2920
+
+Hatua 4: Tofauti:
+3000 − 2920 = yadi 80
+
+**Jibu: Mshindi (Blake) alikimbia yadi 80 zaidi.**
+### END
+
+### RESPONSE afrimgsm_swa_161
+Hatua 1: Anakin: 10 + 6 + 3 = 19
+
+Hatua 2: Locsin:
+- Pweza: 10 − 5 = 5
+- Farasi-maji: 6 − 3 = 3
+- Juhabahari: 3 + 2 = 5
+Jumla ya Locsin: 5 + 3 + 5 = 13
+
+Hatua 3: Jumla kwa wote wawili:
+19 + 13 = 32
+
+**Jibu: Walishika jumla ya samaki 32.**
+### END
+
+### RESPONSE afrimgsm_swa_165
+Hatua 1: Jumla ya alivyonunua:
+1090 + 157 + 74 + 102 = yuro 1423
+
+Hatua 2: Pesa iliyosalia:
+1500 − 1423 = yuro 77
+
+**Jibu: Atasalia na yuro 77 za kununua nguo.**
+### END
+
+### RESPONSE afrimgsm_swa_169
+Hatua 1: Siku za kawaida ni 5: 5 × 20 = maili 100
+
+Hatua 2: Siku za wikendi ni 2: 2 × 10 = maili 20
+
+Hatua 3: Jumla: 100 + 20 = maili 120
+
+**Jibu: Hutembea maili 120 kwa wiki.**
+### END
+
+### RESPONSE afrimgsm_swa_174
+Hatua 1: Dakika moja na nusu ni sekunde 90. Kumenya na kukata kiazi kimoja:
+90 + 5 = sekunde 95
+
+Hatua 2: Viazi 60:
+60 × 95 = sekunde 5700
+
+Hatua 3: Kubadilisha kuwa dakika:
+5700 ÷ 60 = dakika 95
+
+**Jibu: Itamchukua dakika 95 (saa 1 na dakika 35).**
+### END
+
+### RESPONSE afrimgsm_swa_184
+Hatua 1: Nambari kubwa kuliko 3 kwenye dadu ni 4, 5, 6, yaani 3 kati ya 6.
+Uwezekano = 3/6 = 50%
+
+Hatua 2: Nambari za zushfwa (witiri/jozi) mbili mfululizo: nambari shufwa ni 2, 4, 6, yaani 3 kati ya 6, uwezekano 1/2 kila mara.
+Uwezekano = 1/2 × 1/2 = 1/4 = 25%
+
+Hatua 3: Tofauti:
+50% − 25% = 25%
+
+**Jibu: Uwezekano ni mkubwa zaidi kwa asilimia 25.**
+### END
+
+### RESPONSE afrimgsm_swa_194
+Hatua 1: Gharama ya krayoni 5:
+5 × $2 = $10
+
+Hatua 2: Salio:
+20 − 10 = $10
+
+**Jibu: Atarudishiwa $10.**
+### END
+
+### RESPONSE afrimgsm_swa_196
+Hatua 1: Karoti zitakazosambazwa:
+40 × 2 = pauni 80
+
+Hatua 2: Zisizotumika:
+200 − 80 = pauni 120
+
+**Jibu: Pauni 120 za karoti hazitatumika.**
+### END
+
+### RESPONSE afrimgsm_swa_198
+Hatua 1: Mwanzoni: kadi 20.
+
+Hatua 2: Mwezi wa kwanza alikusanya mara tatu ya 20:
+3 × 20 = kadi 60
+
+Hatua 3: Mwezi wa pili alikusanya kadi 20 pungufu ya mwezi wa kwanza:
+60 − 20 = kadi 40
+
+Hatua 4: Mwezi wa tatu alikusanya mara mbili ya (60 + 40):
+2 × 100 = kadi 200
+
+Hatua 5: Jumla:
+20 + 60 + 40 + 200 = 320
+
+**Jibu: Ana jumla ya kadi 320 za Pokemon.**
+### END
+
+### RESPONSE afrimgsm_swa_202
+Hatua 1: Tani za zabibu kwa mwaka:
+10 × 5 = tani 50
+
+Hatua 2: Mitungi ya divai:
+50 × 2 = mitungi 100
+
+**Jibu: Shamba lake huzalisha mitungi 100 ya mvinyo kwa mwaka.**
+### END
+
+### RESPONSE afrimgsm_swa_204
+Hatua 1: Kalamu za awali: 22 + 10 = 32
+
+Hatua 2: Kalamu za buluu: 6 × 9 = 54
+
+Hatua 3: Kalamu nyekundu: 2 × 6 = 12
+
+Hatua 4: Jumla:
+32 + 54 + 12 = 98
+
+**Jibu: Janet ana kalamu 98 kwa jumla.**
+### END
+
+### RESPONSE afrimgsm_swa_213
+Hatua 1: Siku ya kwanza: wateja 100.
+
+Hatua 2: Siku ya pili: 100 + 50 = wateja 150.
+
+Hatua 3: Jumla ya siku mbili za kwanza:
+100 + 150 = 250
+
+Hatua 4: Siku ya tatu:
+500 − 250 = 250
+
+**Jibu: Alihesabu wateja 250 siku ya tatu.**
+### END
+
+### RESPONSE afrimgsm_swa_218
+Hatua 1: Umri wa sasa wa Harriet ni miaka 21.
+
+Hatua 2: Harriet ni nusu ya umri wa Zack, kwa hiyo Zack ana:
+21 × 2 = miaka 42
+
+Hatua 3: Umri wa Adrian ni mara tatu ya Harriet:
+3 × 21 = miaka 63
+
+Hatua 4: Baada ya miaka 3: Harriet 24, Zack 45, Adrian 66.
+
+Hatua 5: Jumla: 24 + 45 + 66 = 135
+
+Hatua 6: Wastani:
+135 ÷ 3 = 45
+
+**Jibu: Umri wa wastani ni miaka 45.**
+### END
+
+### RESPONSE afrimgsm_swa_219
+Hatua 1: Naomi alipata alama 68.
+
+Hatua 2: Yuri: nusu ya 68 ni 34, kisha ongeza 10:
+34 + 10 = alama 44
+
+Hatua 3: Brianna: 68 + 17 = alama 85
+
+Hatua 4: Jumla ya Naomi, Yuri na Brianna:
+68 + 44 + 85 = 197
+
+Hatua 5: Jojo:
+251 − 197 = 54
+
+**Jibu: Jojo alipata alama 54.**
+### END
+
+### RESPONSE afrimgsm_swa_221
+Hatua 1: Maji yaliyosalia baada ya kunyunyuzia:
+120 − 90 = lita 30
+
+Hatua 2: Maji ya mvua ni mara mbili ya yaliyosalia:
+2 × 30 = lita 60
+
+Hatua 3: Jumla kwenye tangi:
+30 + 60 = lita 90
+
+**Jibu: Kwa sasa kuna lita 90 za maji kwenye tangi.**
+### END
+
+### RESPONSE afrimgsm_swa_235
+Hatua 1: Vipande vinavyohitajika:
+20 × 4 = vipande 80
+
+Hatua 2: Kila pizza ina vipande 8:
+80 ÷ 8 = 10
+
+**Jibu: John anahitaji kuagiza pizza 10.**
+### END
+
+### RESPONSE afrimgsm_swa_236
+Hatua 1: Ram ananunua kalamu 25.
+
+Hatua 2: Kila kalamu 5 tupu hutengeneza kalamu 1 mpya:
+25 ÷ 5 = kalamu 5 mpya
+
+Hatua 3: Kalamu hizo 5 mpya zikiisha wino, zinaweza kutengeneza kalamu 1 zaidi:
+5 ÷ 5 = kalamu 1
+
+Hatua 4: Jumla ya kalamu atakazokuwa nazo:
+25 + 5 + 1 = 31
+
+**Jibu: Atakuwa na kalamu 31 kwa jumla.**
+### END
+
+### RESPONSE afrimgsm_swa_246
+Hatua 1: Saa za kazi kwa wiki:
+6 × 4 = saa 24
+
+Hatua 2: Saa kwa wiki 5:
+24 × 5 = saa 120
+
+Hatua 3: Gharama kamili:
+120 × $250 = $30,000
+
+Hatua 4: Kipunguzo cha 10%:
+10% ya 30,000 = $3,000
+
+Hatua 5: Malipo:
+30,000 − 3,000 = $27,000
+
+**Jibu: Jean alimlipa $27,000.**
+### END
+
+### RESPONSE afrimgsm_swa_247
+Hatua 1: Jumla ya gharama:
+12 + 43 + 15 + 4 + 22 = $96
+
+Hatua 2: Kugawanya kwa watatu (Isabelle na wazazi wawili):
+96 ÷ 3 = $32
+
+**Jibu: Kila mmoja alilipa $32.**
+### END

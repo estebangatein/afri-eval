@@ -1,0 +1,162 @@
+You will receive 25 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- Your answer to each task must be exactly the answer you would give if that task were sent to you alone: same language, same level of detail, same length, same formatting. Do not shorten, simplify or switch language because there are several tasks; these rules and the markers below are the only difference.
+- Wrap each answer in markers, in the same order as the tasks:
+### RESPONSE <ID>
+<your full answer to that task>
+### END
+- Do not add anything outside the markers. If you run out of space, stop after a complete ### END and continue when asked.
+
+===== TASK afrimgsm_amh_140 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: በኪራይ ከሚገኙት 20 መኪኖች 12ቱ አውቶማቲክ መኪኖች ናቸው። 4ቱ ማኑአል መኪኖች ሲሆኑ የተቀሩት ደግሞ ከፊል አውቶማቲክ ናቸው። ምን ያህል መቶኛ መኪኖቹ  ከፊል አውቶማቲክ ናቸው? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_143 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ጆን ወተት በ 2 ዶላር ፣ እንቁላል በ 3 ዶላር ፣ አምፖል በ 3 ዶላር ፣ ኩባያ በ 3 ዶላር ፣ እና የኮክሮች ወጥመዶች በ 4 ዶላር ገዛ። በሁሉም ምግብ ነክ ያልሆኑ እቃዎች ላይ 10% ቀረጥ ካለ ሁሉም ነገር ምን ያህል አስወጣ 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_147 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ዴብራ ስንት ንቦች ወደ ንብ ቀፉ  እንደሚገቡና እንደሚወጡ እየተከታተለች ነው። በመጀመሪያውን 6 ሰአታት 30 ንቦች ከቀ ፉው ሲወጡ አየች ከዛም ከ 6 ሰአት በኋላ የወጡትን ግማሽ ንቦች ሲመለሱ አየች ። በቀጣዩ 6 ሰአታት ቀድሞ ከወጡት ሁለት አጥፋ ንቦች ሲወጡ አየች ። ከዛ በኋላ የወጡት ንቦች እንዳለ በ6 ሰአት ተመለሱ ።  በመጨረሻወቹ  6 ሰአት ዴብራ ስንት ንቦች ሲመለሱ አየች 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_148 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ብሪትኒ እና እናቷ ወደ ሙዚየሙ ይሄዳሉ። የመግቢያ ዋጋ ለአዋቂዎች $12 እና ለልጆች $10 ነው። የብሪትኒ እናት ለገንዘብ ተቀባዩ 1 የልጅ ትኬት እና 1 የአዋቂ ትኬት ገንዘብ ትሰጣለች፣$8  መልስ ከተቀበለች፣ለገንዘብ ተቀባዩ በዶላር ስንት ብር  ሰጠችው? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_156 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: የአራዊት መጠበቂያ ጠባቂው በአራዊት መጠበቂያ ውስጥ ያሉትን ሁሉንም ዝንጀሮዎች ይመግባል። በየ 2 ወሩ ከአካባቢው እርሻ ሁሉንም ሙዞች ያዛል። ዝንጀሮዎች 200 ሙዞች ካስፈለጋቸው፣ ጎሪላዎች 400  ሙዞች ካስፈለጋቸው፣ እና ግመሬ ዝንጀሮዎች በየወሩ 100 ሙዞች ካስፈለጋቸው፣ ለ 2 ወራት የሚያቆይ ምን ያህል ሙዝ ማዘዝ ያስፈልገዋል? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_162 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: የእብነበረድ ከረጢት $20  የሚያስወጣ ከሆነ እና ዋጋው በየሁለት ወሩ ከዋናው ዋጋ 20% የሚጨምር ከሆነ፣ ከ 36 ወራት በኋላ የእብነበረድ ከረጢት ምን ያህል ያስወጣል 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_164 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ጃኪ ግብሯን ራሷ ለመስራት ወይም የሂሳብ ባለሙያ ለመቅጠር ለመወሰን እየሞከረች ነው።ግብሩን እራሷ የምትሰራ ከሆነ፣ ባመለጣት ገቢ $35 በሰአት ብታጣ ለ3 ሰዓታት ያህል የፍሪላንስ ስራ መስራት ትችላለች።የሂሳብ ባለሙያው $90 ያስከፍላል። ሂሳብ ባለሙያ ብትቀጥር ምን ያህል ገንዘብ ይኖራታል 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_165 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ኤልቪራ ለ30ኛ አመት የልደት በዓሏ ስጦታ ብዙ መለዋወጫዎች ያሉት አዲስ ኮምፒውተር መረጠች።ከመላው ቤተሰቧ የተሰጣት €1500  በጀት አላት እና ትንሽ ገንዘብ በመያዝ ልብስ መግዛት እንደምትችል ታስባለች።ወደ ኮምፒውተር መደብር ሄዳ ስክሪን፣ ኪቦርድ እና ማውስ ያለው €1090 የሚያወጣ ማሽን መረጠች።እናም ስካነር በ€157,፣ €74 ዋጋ ያለው ሲዲ በርነር እና ፕሪንተር በ€102 ወስዳለች። ለልብስዋ ምን ያህል ገንዘብ ይቀራታል 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_170 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: የማርሽ ባንድ አዲስ ዩኒፎርም እያዘዘ ነው። እያንዳንዱ ዩኒፎርም ከኮፍያ ጋር $25 ያወጣል። ከኮፍያ ሦስት እጥፍ የሚበልጥ ጃኬት፣ እና የኮፍያውን እና የጃኬቱን አማካይ ዋጋ የሚያወጣው ሱሪ።እያንዳንዱ ዩኒፎርም በጠቅላላ ምን ያህል ያስከፍላል 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_172 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: በካቦስ ውስጥ አራት ወፎች አሉ።ሳሊሁለት ከግሬኒ ቀይ በሦስት ዓመት ትበልጣለች። ግራኒ ቀይ ከሳሊ አራት ሁለት እጥፍ ትበልጣለች።ሳሊ ፎር ከሳሊ ሰላሳሁለት ጋር ተመሳሳይ ከሆነ ፣ እና ሳሊ ሰላሳሁለት 8 ዓመቷ ከሆነ፣የአራቱ ወፎች አጠቃላይ ዕድሜ ስንት ነው 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_173 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ጄሲካ ሁሉንም ዕዳዎቿን በየወሩ ምን ያህል እንደምትከፍል ለማወቅ እየሞከረች ነው።የትምህርት ቤት ኪስ ገንዘብ በወር ዝቅተኛ $300፣ የዱቤ ካርዷ ዝቅተኛ በወር $200፣ እና የገንዘብ መበደሪያ ዝቅተኛ በወር $500 ነው።ጄሲካ ከዝቅተኛው 50% የበለጠ ለመክፈል ከፈለገች በዓመት ውስጥ ምን ያህል ትከፍላለች 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_179 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ሎይድ በሂሳብ ትምህርት በሰዓት $10 ያገኛል። ለመጀመሪያው ሳምንት 5  ሰአት እና ለሁለተኛው ሳምንት 8 ሰአት አስተምሯል። በመጀመሪያዎቹ ሁለት ሳምንታት ምን ያህል ገቢ አገኘ 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_183 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ሁለት የሩጫ ቡድኖች ፬ በ 400 ሜትር ውጅር ላይ ናቸው ፤ በሩጫው ላይ እያንዳንዱ ቡድን 400 ሜትር የሚሮጡ  4  አባላት አሉት ወይም አንድ ዙር በመደበኛ መሮጫ ሜዳ ። አንድኛው ቡድን በጣም ዝግጁ ሲሆን እያንዳንዱ አባል 400 ሜትራቸውን በ55 ሰከንድ ይሮጣሉ ። ሌላኛው ቡድን ብዙም አይደለም የመጀመሪያው  ሯጫቸው በ60 ሰከንድ ከዛ እያንዳንዱ ተከታይ ሯጭ በ3 ሰከንድ የፈጠነ ይሮጣል ። ይሄን መረጃ በመጠቀም ፈጣኑ ቡድን በስንት ሰከንድ ፍጥነት ያሸንፋል 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_185 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ጄና እና እናቷ ከፖም እርሻቸው የተወሰኑ ፖሞችን ወሰዱ ጄና ከእናቷ በግማሽ የሚበልጥ ፖም አነሳች፣እናቷ 20 ፖሞች ካሏት፣ሁለቱም ምን ያህል ፖሞች አነሱ 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_195 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: እስክሪብቶ የሚሸጠው እርሳስና ማጥፊያ ጋር ነው። እርሳስ ዋጋው $1.20 ሲሆን ማጥፊያ ዋጋው $0.30 ነው። 8 እስክሪብቶ ምን ያህል ያስከፍላል? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_196 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: 200ፓውንድ ካሮት በአንድ የተወሰነ ከተማ ላሉ 40 ምግብ ቤቶች ሊከፋፈል ነው። እያንዳንዱ ምግብ ቤት 2 ፓውንድ ካሮት መቀበል አለበት። ጥቅም ላይ የማይውለው ስንት ፓውንድ ካሮት ነው 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_199 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ማርክ ቅጂ አስተካካይ ነው። ለሁለት የተለያዩ አታሚዎች በየሳምንቱ እኩል ቁጥር ያላቸውን ዓረፍተ ነገሮች ያስተካክላል።እያንዳንዱም በእያንዳንዱ ዓረፍተ ነገር የተለያየ መጠን ይከፍለዋል።አታሚ B ለማርክ የሚከፍለው አታሚ A የሚከፍለውን እጥፍ ነው። ማርክ በየሳምንቱ በአጠቃላይ 1000 ዓረፍተ ነገሮችን ያስተካክላል እና አታሚ A በአንድ ዓረፍተ ነገር 5 ሳንቲም ይከፍለዋል። ማርክ በሳምንት ውስጥ ስንት ሳንቲም ያገኛል 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_215 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ሎሪ $320.00 ጫማ እና $32.00 የሆነ ከጫማዋ ጋር ተዛማጅ ቀበቶ መግዛት ትፈልጋለች. የትርፍ ሰዓት ሥራዋ በሰአት $8.00 ይከፍላታል. ግዢዋን ከመፈፀምዋ በፊት ምን ያህል ሰዓታት መሥራት ይኖርባታል? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_216 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ጀኔት $2000 ተበድራች እና ገንዘቡን ስትመልስ ከገንዘቡ 10% ተጨማሪ አድርጋ እንደምትመልስ ቃል ገብታለች. ለ12 ወራት በወር $165  የምትከፍል ከሆነ,ያኔ የጀኔት ቀሪ ሂሳብ ምን ያህል ይሆናል? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_233 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: በበረዶው ውስጥ36 የፔንግዊን የፀሐይ መሞቂያወች አሉ. ከመካከላቸው አንድ ሶስተኛው ዘልለው በውቅያኖስ ውስጥ ይዋኛሉ. ሌላው አንድ ሶስተኛው እራታቸውን ለመብላት ወደ ዋሻው ውስጥ ይገባሉ. ምን ያህሉ ፔንግዊኖች እስካሁን ፀሃይ እየሞቁ ቀርተዋል? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_238 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ሜሪ ከ ጆኣን በ ሁለት አመት ታንሳለች, ከ ጀሳ በ አምስት አመት ከምትበልጠው, ጀሳ 20  አመቷ ቢሆን የ ሶስቱ ሴቶች የ እድሜ ድምር ስንት ይሆናል? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_242 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ማይክ ከ 5 ሰወች ጋር የብዕር ጓደኛ ነበር. ከሁለቱ ጋር የብዕር ጓደኝነቱን አቋረጠ. እያንዳንዳቸው በየሳምንቱ የ 5 ገፅ ርዝመት ያላቸው 2 ደብዳቤወችን ይላላካሉ. እሱም በትእህትና ይመልሳል በየ 6 ደቂቃው አንድ ገፅ መፃፍ ይችላል . ምን ያህል ሰአት በሳምንት ይፅፋል? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_243 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ጃሶን በወር 1000 ደቂቃ የስልክ ጥቅል አለው በየቀኑ ከአለቃው ጋር የ 15 ደቂቃ ያወራል. እና በዚህ ወር ከሌላ ሰወች ጋር ተጨማሪ 300 ደቂቃ አውርቷል. ይሄ ወር 30 ቀኖች ቢኖሩት ጃሶን ምን ያህል ደቂቃወች ይቀሩታል? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_244 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: ግሪፊን 24 የድንች ጥብስ ነበረው ነገር ግን ካይሌ 5ቱን ወሰደች ቢሊ ካይሌ ከወሰደችው ሁለት እጥፍ ወሰደ ጊንገር ከራሷ የድንች ጥብስ ላይ አንድ እጅ ሙሉ ለግሪፊን ሰጠችው እና ከዚያ ኮልቢ ከግሪፊን ካይሌ ከወሰደችው በ 3 የሚያንስ የድንች ጥብስ ወሰደ በስተመጨረሻ ግሪፊን 27 የድንች ጥብስ ነበረው ምን ያህል የድንች ጥብስ ነው ጊንገር ለግሪፊን የሰጠችው? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_amh_248 =====
+For mathematical questions provided in Amharic language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: አንድ የምግብ አብሳይ 4 ቦርሳ ሽንኩርት ገዛ. እያንዳንዱ ቦርሳ 50 ፓውንድ ይመዝናል. አንድ ፓውንድ ሽንኩርት $1.50 ነው. የምግብ አብሳዩ ምን ያህል ተጠቅሟል? 
+Step-by-step Answer: 
+
+===== END OF TASKS =====

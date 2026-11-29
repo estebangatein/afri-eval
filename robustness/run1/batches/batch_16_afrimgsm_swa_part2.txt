@@ -1,0 +1,162 @@
+You will receive 25 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- Your answer to each task must be exactly the answer you would give if that task were sent to you alone: same language, same level of detail, same length, same formatting. Do not shorten, simplify or switch language because there are several tasks; these rules and the markers below are the only difference.
+- Wrap each answer in markers, in the same order as the tasks:
+### RESPONSE <ID>
+<your full answer to that task>
+### END
+- Do not add anything outside the markers. If you run out of space, stop after a complete ### END and continue when asked.
+
+===== TASK afrimgsm_swa_134 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Tom huoshewa gari mara 4 kwa mwezi. Ikiwa kila akioshewa gari yeye hulipa $15, huwa analipa pesa ngapi kwa mwaka kuoshewa gari? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_135 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Bobby rafikiye Brian ana michezo ya video ambayo ni kidogo na 5 kwa mara 3 ya michezo ya video ya Brian. Ikiwa Bria ana michezo 20 ya video lakini alipoteza 5 kabla ya ulinganisho kufanywa, Bobby ana michezo mingapi ya video? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_136 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kuna vifarasi 27 waliosalia duniani. Theluthi moja yao wapo katika Nyanda za Juu za Uskoti. Theluthi mbili ya vifaransi wa Uskoti ni wa kike. Kuna vifarasi wangapi wa kike wa Uskoti? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_143 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John hununua maziwa kwa dola 2, mayai kwa dola 3, balbu za mataa kwa dola 3, vikombe kwa dola 3, na mitego ya mende kwa dola 4. Ikiwa kuna 10% ya ushuru kwa bidhaa zote zisizo za chakula, jumla ya gharama ilikuwa ngapi. 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_152 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Carl ananunua vifurushi kumi vya biskuti. Kila kifurushi cha biskuti kina biskuti sita ndani yake. Kila biskuti inagharimu $0.10. Carl atarudushiwa pesa ngapi iwapo atalipa kwa kutumia noti ya $10? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_155 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Bill huoka skonzi 300, kroisanti 120 za chokoleti, na bageti 60 kila siku. Kila skonzi ina urefu wa inchi 4, kila kroisanti ina urefu wa inchi 6, na kila bageti ina urefu wa futi mbili. Bill akiunganisha bidhaa hizo zote kwa mstari moja, mstari huo utakuwa na urefu wa futi ngapi? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_157 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Blake na Kelly wanashindana ili anayeweza kukimbia zaidi kwa dakika 15. Wameamua kushindana katika uwanja wa kandanda ulio na urefu wa yadi 100. Blake anakimbia kwenda na kurudi mara 15. Kelly anakimbia kwenda na kurudi mara moja, na kisha anaamua kuwa hataki kukimbia kando ya Blake, hivyo anaanza kukimbia kwenda kwa mstari wa yadi 40 kwenda na kurudi. Anafanya hii mara 34. Mshindi alikimbia umbali gani zaidi ya aliyeshindwa? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_161 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Anakin na Locsin walienda kwenye ufuo leo. Anakin alishika pweza 10, farasi-maji 6, na juhabahari 3. Huku Locsin alishika pweza 5 chache zaidi ya wa Anakin, farasi-maji 3 chache zaidi ya wa Anakin, na juhubahari 2 zaidi ya wa Anakin. Wote wawili waliweza kushika samaki wangapi kwa jumla? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_165 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kwa ajili ya siku yake ya kuzaliwa ya 30, Elvira alichagua kompyuta mpya iliyo na vifaa zaidi kama zawadi. Ana bajeti ya yuro 1500 aliyochangiwa na familia yake nzima na anadhani kuwa ataweza kubakisha pesa kiasi ya kununua nguo. Anaenda kwenye duka la kompyuta na kuchagua mashine inayogharimu yuro 1090 iliyo na skrini, kibodi na kipanya. Pia anachukua kitambazi kwa yuro 157, kichapishaji cha santuri kwa yuro 74 na kichapishaji kwa yuro 102. Atakuwa amesalia na pesa ngapi za kununua nguo yake? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_169 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Pancho hutembea maili 20 kwa siku. Isipokuwa siku za wikendi ambapo huwa anatembea maili 10. Huwa anatembea maili ngapi kwa jumla kwa wiki? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_174 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Billy anamenya na kukata viazi akiwa anajiandaa kutengeneza saladi ya viazi kwa ajili ya nyama choma ya mkutano wa familia yake kubwa. Ni tukio kubwa, hivyo ana viazi 60 vya kushughulikia. Viazi vina ukubwa ambao takriban unatoshana, hivyo inachukua karibu muda swa kumenya na kukata kila kimoja. Inamchukua Billy dakika moja na nusu kumenya viazi, lakini sekunde 5 pekee kukikata. Itamchukua Billy muda gani kukamilisha kuandaa viazi hivyo? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_184 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jerry anacheza dadu yenye pande sita. Ana uwezekano mgani mkubwa zaidi (katika asilimia) kuwa atabingirisha nambari kubwa kwa 3 zaidi ya kubingirisha nambari mbili za zushfwa mara mbili mfululizo? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_194 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Violetta anataka kununua krayoni mpya. Anahitaji ziwe za rangi 5 tofauti na akawa tayari na $20 kufanya ununuzi huu. Bei ya krayoni moja ni $2. Atarudishiwa salio la pesa ngapi? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_196 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Pauni 200 za karoti zinafaa kusambazwa kwa mikahawa 40 katika jiji fulani. Kila mkahawa unafaa kupokea pauni 2 za karoti. Pauni ngapi za karoti hazitatumika? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_198 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Elaine awali alikuwa na kadi 20 za Pokemon. Baada ya mwezi, alikusanya mara tatu zaidi ya idadi hiyo. Katika mwezi wa pili, kadi alizokusanya zilikuwa chache kwa kadi alizokusanya mwezi wa kwanza na 20. Mwezi wa tatu, alikusanya mara mbili ya jumla ya kadi za pokemon alizokusanya mwezi wa kwanza na wa pili. Kwa sasa ana jumla ya kadi ngapi za pokemon? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_202 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Josie anapanda zabibu kwenye shamba lake la ekari 10. Kila ekari huzalisha tani 5 za zabibu kila mwaka, na kila tani ya zabibu hutengeneza mitungi 2 ya divai. Shamba lake huzalisha mitungi mingapi ya mvinyo kwa mwaka? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_204 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Janet alikuwa na kalamu 22 za kijani na kalamu 10 za manjano. Kisha alinunua mifuko 6 ya kalamu za buluu na mifuko 2 ya kalamu nyekundu. Kulikuwa na kalamu 9 katika kila mfuko wa buluu na kalamu 6 katika kila mfuko wa kalamu nyekundu. Sasa Janet ana kalamu ngapi kwa jumla? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_213 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Akiwa katika duka la dola, Sloane anahesabu wateja 100 wakiingia kwenye duka hilo. Siku inayofuata, anahesabu wateja 50 zaidi ya walioingia siku ya kwanza. Ikiwa jumla ya idadi ya wateja kufikia siku ya tatu ilikuwa 500, alihesabu wateja wangapi siku ya tatu? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_218 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Umri wa Adrian ni mara tatu zaidi ya umri wa Harriet, na umri wa Harriet ni nusu ya umri wa Zack. Piga hesabu ya umri wa wastani wa wote watatu baada ya miaka mitatu iwapo umri wa Harriet wa sasa ni miaka 21. 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_219 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Wanafunzi wanne walipata jumla ya alama 251 katika mchezo wa ubao. Naomi alipata alama 68 kati ya hizo. Yuri alipata alama 10 zaidi ya nusu ya alama za Naomi na Brianna alipata alama 17 zaidi ya Naomi. Jojo alipata alama ngapi? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_221 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Tangi ya maji imejazwa na lita 120 ya maji. Celine alitumia lita 90 ya maji kutoka kwa tangi hiyo kunyunyuzia shamba lake. Kisha aliweza kuteka maji ya mvua ambayo ni mara mbili zaidi ya maji ambayo yalikuwa yamesalia. Kwa sasa kuna lita ngapi za maji kwenye tangi hiyo? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_235 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John anaagiza pizza za kushiriki na marafiki zake. Kuna marafiki 20 kwa jumla, na John anahitaji kuhakikisha kila mmoja anaweza kupata vipande 4. Pizza zinauzwa zikiwa na vipande 8 pekee. John anahitaji kuagiza Pizza ngapi? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_236 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Ram hutumia kalamu nyingi. Aligundua kuwa anaweza kuokoa pesa kwa kuchanganya wino kutoka kwa kalamu tano zilizo tupu ili kutengeneza kalamu moja. Akinunua kalamu 25 na kisha akazitumia kutengeneza kalamu mpya wino ukipungua, atakuwa na kalamu ngapi kwa jumla? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_246 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Msanii wa mapambo wa Jean hutoza $250 kila saa. Anahitaji mapambo ghali mno kwa filamu anayofanya na huwa inachukua saa 6 kufanya kila siku na anahitaji ifanywe mara 4 kwa wiki. Filamu hiyo inachukua wiki 5 kukamilisha. Baada ya filamu hiyo kuisha msanii wa mapambo humpa Jean kipunguzo cha 10% kwa sababu ya kiwango cha kazi alichofanya. Jean alimlipa pesa ngapi? 
+Step-by-step Answer: 
+
+===== TASK afrimgsm_swa_247 =====
+For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Isabelle alinunua vifaa vya sherehe kwa ajili ya sherehe ya siku ya kuzaliwa ya dadake mdogo. Alitumia $12 kununua viambato vya keki, $43 kununua zawadi za siku ya kuzaliwa, $15 kununua mapambo, $4 kufanya mialiko, na $22 kununua mifuko ya zawadi ya wageni. Anagawanya gharama hivyo sawasawa mara tatu na wazazi wake wawili. Kila mmoja alilipa dola ngapi? 
+Step-by-step Answer: 
+
+===== END OF TASKS =====
