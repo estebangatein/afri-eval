@@ -1,0 +1,812 @@
+You will receive 100 independent tasks, each marked with an ID.
+
+Rules:
+- Treat every task as if it were the only message in a brand-new conversation. Tasks are unrelated; never let one influence another and never refer to other tasks.
+- For each task, give exactly the answer you would give to that prompt on its own, following that prompt's own instructions (format, language, length).
+- Output format, for every task, in the same order:
+### RESPONSE <ID>
+<your answer to that task>
+### END
+- Output nothing else: no introduction, no summary, no comments.
+
+===== TASK afrisenti_amh_10 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'ሶማሊያ የአሜሪካ እና የእንግሊዝ የተቀነባበረ መፈንቅለ መንግስት አሸንፋለች። @user አህመድ አሊ የነፃነት በሮችን ከፈተ እና እንደገና አይዘጋም። @user 6ኛውን ጎሳ (ኢምፔሪ' 
+label:
+
+===== TASK afrisenti_amh_161 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'ይህ አደገኛ አካሄድ ነው አጥፍቶ እንኳን ቢሆን እንዲታረም ዕድል መስጠት የሰራውም ወንጀል ካለ በህግ እንዲጠየቅ ማድረግ። አልያ በደቦ ፍርድ እንቀጣዋለን የሚባለው አካሄድ ትክክል' 
+label:
+
+===== TASK afrisenti_amh_190 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'Feyiso Kedir Ilmasabaa 7h የተስፋፊዎች ፖለቲካ በዋናነት መሠረቱ ጸረ ኦሮሞነት ነው!! (ተጻፈ በአንድነት ዘለቀ)' 
+label:
+
+===== TASK afrisenti_amh_193 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user መቅደላ አፋፍ ላይ ጩኀት በረከተ የሴቱን አናውቅም ወንድ አንድ ሰው ሞተ። Prime minister of Ethiopia Dr . Abiy Ahmed ከብዙ ዘመናት በኃላ' 
+label:
+
+===== TASK afrisenti_amh_245 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'እንዲሁም አማራ ባንክ በፍጥነት ወደስራ ገብቶ ይህን እንዲያግዝ አባይ ፣አቢሲኒያ ፣ኅብረት ፣ዳሽን ባንኳች እንዲያግዙ ይደረግ ችግሩ ይህ ባለ 10 ነጥብ ልዩ የኢኮነሚ ማካካሻን መተግበ' 
+label:
+
+===== TASK afrisenti_amh_328 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'ምንችግር ቺቺንግ ካለ በመሬት ላይ መንገድ አለ????' 
+label:
+
+===== TASK afrisenti_amh_357 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user በግሌ ታምራት በራሱ መንገድ ሀገሩን ሊወድ ይችላል ፣ ባለፉት ጥቂት ወራት ግን ሲያወራ የነበረው ነገር ለሚወዳት ሀገሩ ሳይሆን ለጠላት ስነ ልቦና ጠቃሚ ነበር። እጅህ እላያችን ላይ ፍርሀት ሲለቅብን ነበር ።' 
+label:
+
+===== TASK afrisenti_amh_362 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user ኧረ የመንገስት አካል የሆናችሁ ዲረሱላቸው አለቁኮ' 
+label:
+
+===== TASK afrisenti_amh_380 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'ያገረሸው የሰሜን ጦረነት እና የመቕለ የአይር ጥቃት ህጻናት ለጥይት ማብረጃ የማንነት አስመላሽ ተስፋፊ ፋኖ ታጥቆ እንደኪራሙ በቢሶፍቱ፣በአዳማ፣በደራራ፣ ሰላሌ ውስጥ ለውስጥ ሌላ ጦ' 
+label:
+
+===== TASK afrisenti_amh_383 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user ዋዜማ ሬድዮ አዘጋገባችሁ ስርዓት ይኑረው ወይም ስርዓት ያዙ ልዩ ሃይል ፋኖ ሚኒሻ እየተዋደቀ እናተ ስራውን አፈር ማልበስ ጀመራችሁ መንግስት መከላከያ ብቻ ብሎ አይፅፍም እናተ ናችሁ ።' 
+label:
+
+===== TASK afrisenti_amh_438 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'እንደው አያቶቻችንና ቅድመ አያቶቻችንን በጀግንነታቸው ስናሞግስ አይተው እንደነሱ በጦርና ጋሻ የምንዋጋ መስሏቸው ነበር እንዴ? ፋራ ሁላ' 
+label:
+
+===== TASK afrisenti_amh_473 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user @user @user @user አንዳድ ለአማራ ከኛ በላይ የለም ለምትሉ፣ ስለ ወሎ ህብረት እኛን የወሎን ልጆች ጠይቁን የወሎ ህብረት' 
+label:
+
+===== TASK afrisenti_amh_539 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'ኣረ እየተናበባችው ግራ አጋባችውን እኮ::' 
+label:
+
+===== TASK afrisenti_amh_558 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'በሰውነት ውስጥ የሚታዩትን እነዚህን 7 ለውጦች በጭራሽ ችላ አትበሉ።' 
+label:
+
+===== TASK afrisenti_amh_560 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'ደሞ ሳማርር ባየችኝ ኖሮ እያልኩኝ። እቺን ቦታዋ ላይ ላስቀምጥና እሱን ጥያቄ ባቀረብኩኝ ኖሮ። መልሱን እናቀዋለን። ምንም ይሁን ግን ቤተሰብ አገኘው። የምታኮራ ልጅ፣ እህት ነበረቻቹ።' 
+label:
+
+===== TASK afrisenti_amh_589 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user @user ውርጋጥ የምትባል አንተ ደደብ ነብሰ በላ አረመኔ' 
+label:
+
+===== TASK afrisenti_amh_624 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'እነሆ፥ የእግዚአብሔር ዓይኖች ወደሚፈሩት ናቸው፥ በምሕረቱም ወደሚታመኑ፥ መዝሙር 33፥18' 
+label:
+
+===== TASK afrisenti_amh_667 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user አይደለም ፣ እና እርስዎ ??' 
+label:
+
+===== TASK afrisenti_amh_676 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user ሕዝብ በሕዝብ ላይ መንግሥትም በመንግሥት ላይ ይነሣልና፥ ራብም ቸነፈርም የምድርም መናወጥ በልዩ ልዩ ስፍራ ይሆናል፤ እነዚህም ሁሉ የምጥ ጣር መጀመሪያ ናቸ' 
+label:
+
+===== TASK afrisenti_amh_704 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'ሰርተን ራሳችንን መመገብ ካልቻልን ስንዴ እየለመን ነፃነት የሚባል ነገር የለም ። (D.r Abiy Ahmed) የሚመግብህ እርሱ ይቆጣጠርሃል (Thomas Sankara) ስለዚህ' 
+label:
+
+===== TASK afrisenti_amh_784 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'እርሱ ሁሉን ነገር ነበር ምሉደይአ ቼኞደጓ ምንም ሳይነሱ ልናሆይ ዜጊ ምጅረ ምጣበ ትፊበ ያዚከ ናእ' 
+label:
+
+===== TASK afrisenti_amh_798 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user @user እኔ እግዚአብሔርን ነምናአልኝ ጅን ነሽናፍአለን' 
+label:
+
+===== TASK afrisenti_amh_835 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user @user ሽብርተኝነት ልዋጋ ባለች ማዕቀብ የሚጣልበት ብቸኛ ሀገር ግን ኢትዮጵያ ሳትሆን አትቀርም #NoMore' 
+label:
+
+===== TASK afrisenti_amh_848 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user ለወንድሜ ዶ/ር @user ጥልቅ ፍቅርና አክብሮት አለኝ ለዚች ቅድስት ሀገርና ህዝቦቿ ለከፈልከው መዕስዋትነት እጅጉን አመሰግንሀለው። እኔ ገና ወጣት' 
+label:
+
+===== TASK afrisenti_amh_851 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'በስነ ምግባር ያልታነፁ የአዲስ አበባ ፖሊሶች ከየት እንደተመለመሉ አታውቁም እንዴ? ከመንግስት ጎን ቆሞ ለለውጥ ለሚታገል ህዝብ ድብደባ እንግልት ስቃይ አይከብድም? ሕዝብ በመንግስት' 
+label:
+
+===== TASK afrisenti_amh_871 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'ሀገራችንን ሰላም ያድርግልን መልካም ቅዳሜ' 
+label:
+
+===== TASK afrisenti_amh_910 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user በጣም ነው እኮ የሚገርመው' 
+label:
+
+===== TASK afrisenti_amh_930 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user አንተን እራሱ ማሰር ነው።' 
+label:
+
+===== TASK afrisenti_amh_950 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user ለመልካም ስራህ ታላቅ ምስጋና: ይሄ ጦርነት የእማራና አፉር ብቻ አይደለም:: ኢትዮጵያ የሁሉም ናት' 
+label:
+
+===== TASK afrisenti_amh_957 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'እንድትረዱት የምፈልገው ሌሎች ኃይሎች በኢትዮጵያ ክብርና ጥቅም ከመጣቹ አንገቴ ይቀላል እንጂ አይደረግም ። በመጠምዘዝ የሚሆን ነገር የለም፤ ተላላኪ መንግስት ኢትዮጵያ ውስጥ አይፈጠ' 
+label:
+
+===== TASK afrisenti_amh_987 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'ሁላችንም #NoMore የሚለውን ዘመቻ መቀላቀል ይኖርብኔል::' 
+label:
+
+===== TASK afrisenti_amh_1019 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user @user ዛሬም ውሸትአይሰለቻቹሁም ግን እሜገርመዉ ሙትን አይፈሩትም እድል ነዉ ያኑራቸዉ እንጄ የዛሬ አርባ አምስት አመት ለመስዋት እንደወጡ ነዉ ሙ' 
+label:
+
+===== TASK afrisenti_amh_1063 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user ኢትዮጵያ የተመሰረተችው በወረራ ሲሆን የምትተዳደረው በግፍና ስቃይ ነው! የዘረዘርካቸው ሶስቱ የነዚህ ሁለት ቀዳሚ ሀጢያቶች ፍሬ ናቸው!' 
+label:
+
+===== TASK afrisenti_amh_1074 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user @user በማን ጥፋት በጌቾ አና TPLF በዘር ያበዱ አመራሮቻችሁ አማራ አና አፋር ላይ ላደረሳችሁት ግፍና መከራ አንተ/ቺ ሄደሽ ማየት እና መገንዘብ' 
+label:
+
+===== TASK afrisenti_amh_1079 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user ሁሉንም የመገናኛ መሳሪያዎችን ይቁረጡ2' 
+label:
+
+===== TASK afrisenti_amh_1091 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user ታላቋ ኢትዮጵያን እያበጀህልን ያለህ ኖህን ትመስላለህ እኛም ተሳፍረና.' 
+label:
+
+===== TASK afrisenti_amh_1116 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user ኧረ ምን አይነት ጀዝባ ብንመስላችሁ ይሆን የምትመክሩን? አንዳንዶቻችን እኮ ስንመክር የከረምነውን ምክር ነው የምትመክሩን ፡) ፈረንጅ አገር ብንኖር አበሽነት' 
+label:
+
+===== TASK afrisenti_amh_1322 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user ልክ አንት ፍቅር እና ዳንስ ነው ምናምን የሚል ርባና ቢስ ፊልምህን ከ ሆሊውድ እንደ ሰረከው ማለት ነው?' 
+label:
+
+===== TASK afrisenti_amh_1354 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user @user በ 27 አመት ውስጥ ያለፍንበትን እናውቃለን ምስኪን የተጋሩ ህፃናት' 
+label:
+
+===== TASK afrisenti_amh_1597 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user @user ከምንም በላይ የፋኖ ታጋዮቻችን ነው ማበራታት ያለብን ያለ ፋኖ አማራ ከንቱ ነው' 
+label:
+
+===== TASK afrisenti_amh_1604 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user የዘንድሮን ውሻ እንኳ እርሳው' 
+label:
+
+===== TASK afrisenti_amh_1631 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'መናፍቃን ልሳን እንናገራለን ይላሉ፣ ትርጉሙን ግን አይነግሩንም። ወይም አያውቁትም! በልሳን የሚናገር ቢኖር ሁለት ወይም ቢበዛ ሦስት ሆነው በተራቸው ይናገሩ አንዱም ይተርጉም 1' 
+label:
+
+===== TASK afrisenti_amh_1669 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user እንደ አንድ ኢትዮጵያዊ ምክር ቢጤ ልስጥህ። ጁንታው እና ሎሌዎቹ ለፖለቲካ ቁማር እንደ ሀጫሉ እና ኢንጂነር ስመኘው እንዳይበሉህ። አደራ ተጠንቀቅ። መንግስት' 
+label:
+
+===== TASK afrisenti_amh_1671 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'ጥያቄ ወደ 13 ጊዜ የ ኦሮሚያ ልዩ ሀይል አስመርቋል በሌላ በኩል አማራ ልዩ ሀይል ደግሞ ከ አሳምነው ሞት በኋላ ለመጀመሪያ ጊዜ ያስመረቀው ከ 2 ቀን በፊት ነበር ይሄ ለምን ሆነ ?' 
+label:
+
+===== TASK afrisenti_amh_1707 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user እባክህ መንግሥት የምናዉቀዉ የህዝቦቹን ቺግር ሢፊታ ነዉ የወሎ ህዝብ አለቀ ባንተ ጊዜ' 
+label:
+
+===== TASK afrisenti_amh_1729 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'የትግራይ ህዝብ በሰላም ለመኖር ከፈለገ በብብቱ አቅፎ የደበቀውን ወንጀለኛ terrorist group TPLF ለህግ አሳልፎ ሊሰጥ ይገባል' 
+label:
+
+===== TASK afrisenti_amh_1736 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'የተረገመ ሽንት የቅድማያቶቻቸውን የክህደትና የዝርፊያ ባህል ደግመው አሳዮን ሊጥና ዶሮ ሰረቁ እንስሳትን እረሸኑ ህጻኗን አባቷ ሚስትን ባሏ ፊት ደፈሩ የእምነት ቦታዎችን አረከሱ ምን' 
+label:
+
+===== TASK afrisenti_amh_1777 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: 'ልጅ እያለን ለበዓል ዋዜማ የምናደርገውን ልክ እንደ አዲስ እንዲህ ብለው ይፎግሩናል ????? #እስከወዲያኛው ታሸልባላችሁ::' 
+label:
+
+===== TASK afrisenti_amh_1799 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user @user @user አይቀርም የተናቁትን ከፍ የሚያደርግ እግዚአብሔር ነው ምእራባዊያን በኢትዮጵያ ላይ የሚያሴሩት የውድቀት ሴራ መቼም አይሳካም' 
+label:
+
+===== TASK afrisenti_amh_1953 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Amharic statement below? Return only the labels. 
+
+text: '@user ይሄ አጥፊ ቡድን ገዳማት ሁሉ አልቀረውም' 
+label:
+
+===== TASK afrisenti_hau_113 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: inna lillahi wa inna ilaihi rajiooon ‍ what a big lost allah ubangiji ya masa gafara ya kuma sanyya aljanna ta xame masa masauki ya kuma bamu wanda xai maye mana gurbinshi tabbas mun yi rashi 
+label:
+
+===== TASK afrisenti_hau_126 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: allah yatemaki sarki allah ya kaika turakar dabo 
+label:
+
+===== TASK afrisenti_hau_222 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: hhhh original i baya buya allah ya karawa baba lafiya da nisan kwanaya kuma kare shi daga sharri masu hassada da zubbace zubbace ameen thumma ameenmuch love mrpresident sir in u we trust again insha allah fatan alkairi 
+label:
+
+===== TASK afrisenti_hau_469 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: munagodiya amma nasan koan baya nigeria mu anna kasar baza musamuba amma kuma haryanzu muna kishin kasarmu 
+label:
+
+===== TASK afrisenti_hau_495 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: muna tafe don gane wa idanuwa abinci matee a zazzau️️️️ 
+label:
+
+===== TASK afrisenti_hau_515 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: na duke tsohon ciniki kowa yazo duniya kai ya tarar noma tushen arziqi ️ 
+label:
+
+===== TASK afrisenti_hau_523 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: allah ubangijin yayi rahama a gare shi allah ya kyautata makwancin sa ya gafarta mai zunuban sa allah ya kyautata tamu idan lokaci yayi 
+label:
+
+===== TASK afrisenti_hau_789 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: allah ya kara miki lafia yija zamaninki da nisan kwana 
+label:
+
+===== TASK afrisenti_hau_831 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: kalamansoyayya️da zaka tsara mace cikin sauki karanta su a nan 
+label:
+
+===== TASK afrisenti_hau_868 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: congrats sarkin waka a dora daga inda aka tsaya 
+label:
+
+===== TASK afrisenti_hau_870 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: a a mutuniyar fa yau ansa hijab gashi har kinyi kyau dole sema munje india gun 
+label:
+
+===== TASK afrisenti_hau_898 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: munyi farin ciki da dawowansa 
+label:
+
+===== TASK afrisenti_hau_1086 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: ba komai baba allah yasa mudace 
+label:
+
+===== TASK afrisenti_hau_1284 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: nima fa wlhy inason wannan hular 
+label:
+
+===== TASK afrisenti_hau_1322 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: allah kawo sauqi wannan qasa tamu 
+label:
+
+===== TASK afrisenti_hau_1403 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: ya allah ka yaye mana wannan masifa bijahi rasulullah saw 
+label:
+
+===== TASK afrisenti_hau_1494 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: kawae dae xamucigaba da kallon irinta a film but agske irin wannan soyayyar batayi existing ba 
+label:
+
+===== TASK afrisenti_hau_1519 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: director abunda yakamata ayi kenan amma dan allah kada taska ya samu komi 
+label:
+
+===== TASK afrisenti_hau_1756 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: in dai abba yayanki ne gsky kinyi saurin girma 
+label:
+
+===== TASK afrisenti_hau_1773 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: inama a niger nake 
+label:
+
+===== TASK afrisenti_hau_2098 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: oga kaima kana crypto ashe 
+label:
+
+===== TASK afrisenti_hau_2105 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: tabbas bbc wannan magana da baba manjo kukeyi wato shugaban kasar lanjeriya 
+label:
+
+===== TASK afrisenti_hau_2136 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: gaskiya mata sunpi 
+label:
+
+===== TASK afrisenti_hau_2160 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: wannan ba ngozi bace 
+label:
+
+===== TASK afrisenti_hau_2196 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: toh ai ma duk yan gari daya ne katsinawa 
+label:
+
+===== TASK afrisenti_hau_2267 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: toh anzo wajen duk fulani dake abuja da legas zasu gudu subar garuruwan saboda basa taba iyawa idan babu burodi da panta 
+label:
+
+===== TASK afrisenti_hau_2297 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: yarinya kawo mangoro 
+label:
+
+===== TASK afrisenti_hau_2384 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: okayyyy amman guda dubu nawa ake sha 
+label:
+
+===== TASK afrisenti_hau_2414 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: dama ankoma makaranta ne 
+label:
+
+===== TASK afrisenti_hau_2568 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: a hade kokuma a rabe 
+label:
+
+===== TASK afrisenti_hau_2577 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: barkan kuda wuni mohammed mubarak musa dan nigeria mazaunin uganda kampala ina har kunane man karen bayane gameda yan nigeria mazaunanna uganda kampala kuna iya men makagana kuku ma interview 
+label:
+
+===== TASK afrisenti_hau_2881 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: bbc hausa me yasa kuke wa ya barcelona haka 
+label:
+
+===== TASK afrisenti_hau_2883 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: kina kama da tiwa savage 
+label:
+
+===== TASK afrisenti_hau_2918 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: habadai su daso sunanan din 
+label:
+
+===== TASK afrisenti_hau_3372 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: point of correction qaryar da dai ya gayamasu 
+label:
+
+===== TASK afrisenti_hau_3395 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: a ina kenan 
+label:
+
+===== TASK afrisenti_hau_3572 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: gaskiya tallakan nigeria andaukemu bamusan abinda mukeyi ba malam idan zakutsaya tsaf kukawa tallakawa tsaro kutsaya kukawu kudaina fakewa dawasu 
+label:
+
+===== TASK afrisenti_hau_4150 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: gaskiya mu ba irin wanann update din muke son ganiba ehen 
+label:
+
+===== TASK afrisenti_hau_4410 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: diyan shaggu yan apc ko a ina idan anyi nasifa ga buhari shikenan ana kiyayya dashi na rantse da allah idan naga dan apc jinnake kamar in yankashi buhari allah yaisa 
+label:
+
+===== TASK afrisenti_hau_4552 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: wannan gaskiya bamaso mun gaji 
+label:
+
+===== TASK afrisenti_hau_4553 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: my bro wan die dan bakinciki 
+label:
+
+===== TASK afrisenti_hau_4603 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: oversabi da ya mutu ai dan shegiya 
+label:
+
+===== TASK afrisenti_hau_4610 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: ta muta dukan kawo wuka 
+label:
+
+===== TASK afrisenti_hau_4653 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: gaskia be kyau ma mutanen kano ba a maimakon ya kara masu kuma sai ya debe masu 
+label:
+
+===== TASK afrisenti_hau_4668 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: gwara masu cire shi wlh domin bbu wani abun arxikin da yake yi a nigeria wlh 
+label:
+
+===== TASK afrisenti_hau_4688 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: hmmm shiya in allah yace zaiyi abin sa dan uwar mutin fa ba yadda zai yi amma akwai allah yasan gaskiya kuma ya na nan amada kata 
+label:
+
+===== TASK afrisenti_hau_4817 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: sadiq s sadiq ke ce kika zama ɓuleliya haka rahma sadau wallahi zan bubburma maka hanu a hanci 
+label:
+
+===== TASK afrisenti_hau_5085 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: shegeya hauka kabari harkaci zaben 
+label:
+
+===== TASK afrisenti_hau_5161 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: tsabar maulace kawai irin ta malam bidia da kuma neman gindin zama 
+label:
+
+===== TASK afrisenti_hau_5291 =====
+You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: ko kuma su suka raina kansu ba 
+label:
+
+===== END OF TASKS =====

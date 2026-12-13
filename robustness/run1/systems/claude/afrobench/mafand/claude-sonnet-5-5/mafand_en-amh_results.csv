@@ -1,0 +1,151 @@
+index,prompt_no,prompt,target,raw_output,filtered_output,chrf,bleu
+10,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: The beginning of the Internet freedom funeral in front of the Jordanian Parliament.
+Amharic: . Return only the translated sentence.",የበይነመረብ ነፃነት ቀብር አጀማመር በዮርዳኖስ ፓርላማ ፊት ለፊት፡፡,የኢንተርኔት ነፃነት የቀብር ሥነ ሥርዓት በዮርዳኖስ ፓርላማ ፊት ተጀመረ።,የኢንተርኔት ነፃነት የቀብር ሥነ ሥርዓት በዮርዳኖስ ፓርላማ ፊት ተጀመረ።,,
+23,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Shahzeydo reflects:
+Amharic: . Return only the translated sentence.",የሻህዘይዶ ምላሽ፤,ሻህዘይዶ እንዲህ ሲል ያሰላስላል፦,ሻህዘይዶ እንዲህ ሲል ያሰላስላል፦,,
+37,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: As per the Ministry's proposal, a model is being framed which will allow for valuation of the work done by homemakers in economic terms and then recognition of this contribution to the economy by compensating homemakers for their labour.
+Amharic: . Return only the translated sentence.",በሚኒስቴሩ ዕቅድ መሰረት፣ ሚስቶች በቤት ውስጥ የሚሰሩት ስራ ዋጋ የሚለካበት ሞዴል የተዘጋጀ ሲሆን፣ በዚሁ መሰረት የቤት ውስጥ ሥራ የሚሰሩትን ሰዎችና ሥራቸው ለኢኮኖሚው ያለውን ተዋፅዖ ዕውቅና መስጠት ይቻላል፡፡,በሚኒስቴሩ ሀሳብ መሠረት በቤት እመቤቶች የሚሠራው ሥራ በኢኮኖሚ ረገድ እንዲገመገም እና ለኢኮኖሚው የሚያበረክቱት አስተዋጽኦ እውቅና እንዲሰጠው፣ ለድካማቸውም ካሳ እንዲከፈላቸው የሚያስችል ሞዴል እየተቀረጸ ነው።,በሚኒስቴሩ ሀሳብ መሠረት በቤት እመቤቶች የሚሠራው ሥራ በኢኮኖሚ ረገድ እንዲገመገም እና ለኢኮኖሚው የሚያበረክቱት አስተዋጽኦ እውቅና እንዲሰጠው፣ ለድካማቸውም ካሳ እንዲከፈላቸው የሚያስችል ሞዴል እየተቀረጸ ነው።,,
+76,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Gives me more ways to save tax. :-)
+Amharic: . Return only the translated sentence.",የገቢ ግብርን ለመቀነስ ብዙ መንገዶችን ይሰጠኛል,ግብር የምቆጥብባቸው ተጨማሪ መንገዶችን ይሰጠኛል። :-),ግብር የምቆጥብባቸው ተጨማሪ መንገዶችን ይሰጠኛል። :-),,
+77,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Blogger Surya Murali goes on to offer, what she feels is a more practical solution to the issue, something that will truly benefit the women without getting her into the employer-employee hierarchy within the family.
+Amharic: . Return only the translated sentence.",ጦማሪዋ ሱራይ ሙራሊ የምትመክረው፣ ሴቷን በቤተሰብ ውስጥ ‹‹ከቀጣሪ-ተቀጣሪ›› ተዋረድ የሚያላቅቁ እና በርግጥም የሚያጠናክሩ ሌሎች የተሻሉ ተግባራዊ መፍትሄዎች እንዲቀርቡ ነው፡፡,ብሎገር ሱሪያ ሙራሊ በቤተሰብ ውስጥ ባለው የቀጣሪና ተቀጣሪ ተዋረድ ውስጥ ሳታስገባቸው ሴቶችን በእውነት የሚጠቅም፣ ተግባራዊ ነው ብላ የምታስበውን መፍትሔ ለጉዳዩ ታቀርባለች።,ብሎገር ሱሪያ ሙራሊ በቤተሰብ ውስጥ ባለው የቀጣሪና ተቀጣሪ ተዋረድ ውስጥ ሳታስገባቸው ሴቶችን በእውነት የሚጠቅም፣ ተግባራዊ ነው ብላ የምታስበውን መፍትሔ ለጉዳዩ ታቀርባለች።,,
+91,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: #DearEgyptAir would it be possible for me to once fly without having pilots smoking in the cockpit @AmyMowafi
+Amharic: . Return only the translated sentence.",#ውድየግብጽአየርመንገድ አብራሪዎቹ ጋቢና ውስጥ ሳያጨሱ አንዴ እንኳን መብረር ብችል @AmyMowafi,#DearEgyptAir አብራሪዎች ኮክፒት ውስጥ ሲጋራ ሳያጨሱ አንድ ጊዜ መብረር ይቻለኝ ይሆን @AmyMowafi,#DearEgyptAir አብራሪዎች ኮክፒት ውስጥ ሲጋራ ሳያጨሱ አንድ ጊዜ መብረር ይቻለኝ ይሆን @AmyMowafi,,
+115,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: It is one year today since Eskinder Nega was thrown to jail , he was then falsely charged with terrorism and sentenced to 18 years imprisonment.
+Amharic: . Return only the translated sentence.",ኋላ ላይ በሐሰት ተመስክሮበት 18 ዓመት የተፈረደበት እስክንድር ነጋ ወደ እስር ቤት ከተወረወረ ዛሬ ድፍን አንድ ዓመት ሞላው፡፡,እስክንድር ነጋ ወደ ወህኒ ከተጣለ ዛሬ አንድ ዓመት ሆነው፤ ከዚያም በሐሰት በሽብርተኝነት ተከስሶ በ18 ዓመት እስራት ተፈርዶበታል።,እስክንድር ነጋ ወደ ወህኒ ከተጣለ ዛሬ አንድ ዓመት ሆነው፤ ከዚያም በሐሰት በሽብርተኝነት ተከስሶ በ18 ዓመት እስራት ተፈርዶበታል።,,
+119,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: None of them tried to comfort the terrified baby.
+Amharic: . Return only the translated sentence.",ማንም የደነገጠውን ልጅ ለማባበል አልሞከረም፡፡,ከእነርሱ መካከል የተሸበረውን ሕፃን ለማረጋጋት የሞከረ አንድም አልነበረም።,ከእነርሱ መካከል የተሸበረውን ሕፃን ለማረጋጋት የሞከረ አንድም አልነበረም።,,
+172,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Some news reports have already pointed out that the numbers in the Politburo Standing Committee (top leadership of the Communist Party of China) will be reduced from 9 to 7 seats and the secretary of the Political and Legislative Committee will be dismissed from the core leadership.
+Amharic: . Return only the translated sentence.",ሌሎች የዜና ወኪሎች ቀድሞውንም የፖሊት ቢሮ ቋሚ ኮሚቴ (የቻይና ኮሙኒስት ፓርቲ አመራር) አባላት ቁጥር ከ9 መቀመጫዎች ወደ 7 እንደሚቀንስና የፖለቲካ እና የሕግ ጉዳዮች ኮሚቴው ከዋና አመራርነት እንደሚወገድ ዘግበዋል፡፡,አንዳንድ የዜና ዘገባዎች በፖሊት ቢሮ ቋሚ ኮሚቴ (የቻይና ኮሚኒስት ፓርቲ ከፍተኛ አመራር) ውስጥ ያሉት የመቀመጫዎች ቁጥር ከ9 ወደ 7 እንደሚቀንስና የፖለቲካና የሕግ ኮሚቴ ፀሐፊ ከዋናው አመራር እንደሚሰናበት አስቀድመው ጠቁመዋል።,አንዳንድ የዜና ዘገባዎች በፖሊት ቢሮ ቋሚ ኮሚቴ (የቻይና ኮሚኒስት ፓርቲ ከፍተኛ አመራር) ውስጥ ያሉት የመቀመጫዎች ቁጥር ከ9 ወደ 7 እንደሚቀንስና የፖለቲካና የሕግ ኮሚቴ ፀሐፊ ከዋናው አመራር እንደሚሰናበት አስቀድመው ጠቁመዋል።,,
+183,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Do we have to go through this again?
+Amharic: . Return only the translated sentence.",አሁንም ደግመን ልናልፍበት ይገባናል?,ይህንን እንደገና ማለፍ አለብን እንዴ?,ይህንን እንደገና ማለፍ አለብን እንዴ?,,
+206,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: As the violence has elevated, riot police have adopted stronger measures.
+Amharic: . Return only the translated sentence.",አመጹ እንደተጧጧፈ፣ አድማ በታኝ ፖሊሶች ጠንካራ እርምጃ ወሰዱ፡፡,ብጥብጡ እየተባባሰ ሲሄድ የሰላም አስከባሪ ፖሊሶች ይበልጥ ጠንካራ እርምጃዎችን ወስደዋል።,ብጥብጡ እየተባባሰ ሲሄድ የሰላም አስከባሪ ፖሊሶች ይበልጥ ጠንካራ እርምጃዎችን ወስደዋል።,,
+282,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Account hacked by his opponents
+Amharic: . Return only the translated sentence.",ተዉት በቃ፣ አካውንቱ በተቀናቃኛቸው ተጠልፏል፡፡,በተቃዋሚዎቹ የተጠለፈ አካውንት,በተቃዋሚዎቹ የተጠለፈ አካውንት,,
+283,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Omar Ilyas backed it:
+Amharic: . Return only the translated sentence.",ኦማር ኢሊያስ መልስ ሰጠ:,ዖማር ኢልያስ ደግፎታል፦,ዖማር ኢልያስ ደግፎታል፦,,
+308,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Learning Chinese in Zambia':
+Amharic: . Return only the translated sentence.",ቻይኒኛን በዛምቢያ መማር':,በዛምቢያ ቻይንኛ መማር፦,በዛምቢያ ቻይንኛ መማር፦,,
+314,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: She continues:
+Amharic: . Return only the translated sentence.",ተመራማሪዋ ቀጥለውም ይናገራሉ:,ቀጥላ፦,ቀጥላ፦,,
+324,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: None of these products need to be sold by Chinese, of course.
+Amharic: . Return only the translated sentence.",ይህ ሁሉንም የቻይና መድሃኒቶችን እምነት በማሳጣት የመድሃኒቶች የውጭ ገበያቸው ላይ ትልቅ ተጽዕኖ ያሳርፋል፡፡,እርግጥ ነው፣ ከእነዚህ ምርቶች መካከል አንዳቸውም በቻይናውያን መሸጥ አያስፈልጋቸውም።,እርግጥ ነው፣ ከእነዚህ ምርቶች መካከል አንዳቸውም በቻይናውያን መሸጥ አያስፈልጋቸውም።,,
+353,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: As an example of this causal linkage, Keita wrote: The volume of trade between Rwanda and China increased fivefold between 2005 and 2009. During the same period, the government has eviscerated virtually all critical press and opposition and has begun filtering Rwandan dissident news Web sites based abroad.
+Amharic: . Return only the translated sentence.",ለነዚህ ጉዳዮች ግንኙነት ምሳሌ ኬታ የሚያቀርበው፣ በ2005 እና በ2009 መካከል የቻይና እና ሩዋንዳ የንግድ ግንኙነት በ5 እጥፍ አድጓል፡፡,ለዚህ መንስኤያዊ ግንኙነት እንደ ምሳሌ ኬይታ እንዲህ ሲል ጽፏል፦ በ2005 እና በ2009 መካከል በሩዋንዳና በቻይና መካከል ያለው የንግድ መጠን በአምስት እጥፍ ጨምሯል። በዚሁ ወቅት መንግሥት ሁሉንም ማለት ይቻላል ተቺ ጋዜጦችንና ተቃዋሚዎችን አጥፍቷል፤ በውጭ አገር የሚገኙ የሩዋንዳ ተቃዋሚ የዜና ድረ ገጾችንም ማጣራት ጀምሯል።,ለዚህ መንስኤያዊ ግንኙነት እንደ ምሳሌ ኬይታ እንዲህ ሲል ጽፏል፦ በ2005 እና በ2009 መካከል በሩዋንዳና በቻይና መካከል ያለው የንግድ መጠን በአምስት እጥፍ ጨምሯል። በዚሁ ወቅት መንግሥት ሁሉንም ማለት ይቻላል ተቺ ጋዜጦችንና ተቃዋሚዎችን አጥፍቷል፤ በውጭ አገር የሚገኙ የሩዋንዳ ተቃዋሚ የዜና ድረ ገጾችንም ማጣራት ጀምሯል።,,
+367,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Feel free to report it in order to complete the database.
+Amharic: . Return only the translated sentence.",ለኛ ለመጠቆም ነጻ ሁኑ ፤ ምክንያቱም የመረጃመረቡን ምሉዕ ያደርጋልና፡፡,የመረጃ ቋቱን ለማሟላት ያለምንም ማመንታት ሪፖርት ያድርጉ።,የመረጃ ቋቱን ለማሟላት ያለምንም ማመንታት ሪፖርት ያድርጉ።,,
+384,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Political reasons: regarding foreign relations with friendly countries, the censor pays considerable attention to the political sensitivities of Arab regimes and endeavors to safeguard diplomatic relations with these countries as well as banning attacks on the Palestinian cause and Arabs in general.
+Amharic: . Return only the translated sentence.",ከወዳጅ ሀገራት ጋር የሚደረግ የውጭ ግንኙነትን በተመለከተ የሳንሱር ሂደቱ ለአረብ ሀገራት የአገዛዝ ስርዓቶች ፖለቲካዊ ትኩሳቶች ላቅ ያለ ትኩረትን ይሰጣል፤ ከእነዚህ ሀገራት ጋር ያለን ዲፕሎማሲያዊ ግንኙነቶች ለመጠበቅ ጥረት ያደርጋል፡፡,የፖለቲካ ምክንያቶች፦ ወዳጅ ከሆኑ አገሮች ጋር ካለው የውጭ ግንኙነት አንጻር ሳንሱሩ ለአረብ መንግሥታት የፖለቲካ ስሜታዊነት ከፍተኛ ትኩረት ይሰጣል፤ ከእነዚህ አገሮች ጋር ያለውን ዲፕሎማሲያዊ ግንኙነት ለመጠበቅም ይጥራል፤ እንዲሁም በፍልስጤም ጉዳይና በአጠቃላይ በአረቦች ላይ የሚሰነዘሩ ጥቃቶችን ይከለክላል።,የፖለቲካ ምክንያቶች፦ ወዳጅ ከሆኑ አገሮች ጋር ካለው የውጭ ግንኙነት አንጻር ሳንሱሩ ለአረብ መንግሥታት የፖለቲካ ስሜታዊነት ከፍተኛ ትኩረት ይሰጣል፤ ከእነዚህ አገሮች ጋር ያለውን ዲፕሎማሲያዊ ግንኙነት ለመጠበቅም ይጥራል፤ እንዲሁም በፍልስጤም ጉዳይና በአጠቃላይ በአረቦች ላይ የሚሰነዘሩ ጥቃቶችን ይከለክላል።,,
+411,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: @DiabloHaddad: Turkey isn't today what it was during the rule of Ataturk. The famous Erdogan took Turkey to the pre-Ataturk era
+Amharic: . Return only the translated sentence.",@DiabloHaddad፤ ዛሬ ቱርክ በመራሔ አታቱርክ እንደነበረችው አይደለችም፤ ታዋቂው ኤርዶጋን ቱርክን ወደ ቅድመ አታቱክ ዘመን መልሷታል፡፡,@DiabloHaddad፦ ቱርክ ዛሬ በአታቱርክ አገዛዝ ጊዜ እንደነበረችው አይደለችም። ታዋቂው ኤርዶጋን ቱርክን ወደ ቅድመ አታቱርክ ዘመን መልሷታል።,@DiabloHaddad፦ ቱርክ ዛሬ በአታቱርክ አገዛዝ ጊዜ እንደነበረችው አይደለችም። ታዋቂው ኤርዶጋን ቱርክን ወደ ቅድመ አታቱርክ ዘመን መልሷታል።,,
+444,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Before he threw the shoe, he said, even if your talk is not good, you can go back to your hotel.
+Amharic: . Return only the translated sentence.",‹‹ከሁሉ አስቀድሜ አቶ ሲማ ናንን እንኳን ወደ ሀይናን ዩንቨርስቲ በሰላም መቱ ለማለት እፈልጋለሁ፡፡,"ጫማውን ከመወርወሩ በፊት ""ንግግርህ ጥሩ ባይሆንም ወደ ሆቴልህ መመለስ ትችላለህ"" አለ።","ጫማውን ከመወርወሩ በፊት ""ንግግርህ ጥሩ ባይሆንም ወደ ሆቴልህ መመለስ ትችላለህ"" አለ።",,
+454,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Please don't interrupt me.
+Amharic: . Return only the translated sentence.",››,እባክዎ አያቋርጡኝ።,እባክዎ አያቋርጡኝ።,,
+476,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: If I argue against that I would be locked up in a tiny dark room (This is all I can remember, sorry).
+Amharic: . Return only the translated sentence.",(ይህ እኔ ላስታውስ የቻልኩት ነገር ነው፣ አዝናለሁ) ፡፡,ይህንን ከተከራከርኩ በትንሽ ጨለማ ክፍል ውስጥ እቆለፋለሁ (የማስታውሰው ይህን ብቻ ነው፣ ይቅርታ)።,ይህንን ከተከራከርኩ በትንሽ ጨለማ ክፍል ውስጥ እቆለፋለሁ (የማስታውሰው ይህን ብቻ ነው፣ ይቅርታ)።,,
+497,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: This time Sima Nan does not have the power to punish the student.
+Amharic: . Return only the translated sentence.",ሲማ ናን ተማሪውን መቅጣት ስልጣን የለውም፡፡,በዚህ ጊዜ ሲማ ናን ተማሪውን የመቅጣት ሥልጣን የለውም።,በዚህ ጊዜ ሲማ ናን ተማሪውን የመቅጣት ሥልጣን የለውም።,,
+540,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Register here to join Blog Action Day 2012 for ‘The Power of We’ on October 15 and reach an audience of millions.
+Amharic: . Return only the translated sentence.",በጥቅምት 15/ 2012 'የእኛ ኃይል' በሚል መሪ ርዕስ የሚካሄደውን የጦማር የተግባር ቀን 2012 እዚህ ላይ በመመዝገብ ይቀላቀሉ፤ ለሚሊዮኖችም ተደራሽ ይሁኑ፡፡,ጥቅምት 15 ቀን ለሚከበረው 'የእኛ ኃይል' የብሎግ እርምጃ ቀን 2012 ለመቀላቀልና በሚሊዮኖች የሚቆጠሩ ታዳሚዎችን ለማግኘት እዚህ ይመዝገቡ።,ጥቅምት 15 ቀን ለሚከበረው 'የእኛ ኃይል' የብሎግ እርምጃ ቀን 2012 ለመቀላቀልና በሚሊዮኖች የሚቆጠሩ ታዳሚዎችን ለማግኘት እዚህ ይመዝገቡ።,,
+542,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: After witnessing its biggest protest, the anonymous organizers of the Dignity March called for another one.
+Amharic: . Return only the translated sentence.",ትልቁን አመጽ ከተመለከቱ በኋላ ህቡዓኑ የክብር ሰልፍ” አዘጋጆች ሌላ የተቃውሞ ጥሪ አቀረቡ፡፡,ስማቸው ያልተጠቀሰው የክብር ሰልፍ አዘጋጆች ትልቁን ተቃውሞ ካዩ በኋላ ሌላ ሰልፍ ጠሩ።,ስማቸው ያልተጠቀሰው የክብር ሰልፍ አዘጋጆች ትልቁን ተቃውሞ ካዩ በኋላ ሌላ ሰልፍ ጠሩ።,,
+543,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Tens of thousands showed up in the areas of Mishref and Sabah Al-Salem protesting the Kuwaiti ruler's amendment of the voting law, which now allows a citizen to vote for one candidate instead of four.
+Amharic: . Return only the translated sentence.",የኪዌት መሪዎች የመምረጥ መብት ህግን በመከለሳቸው በሚሽረፍ እና ሳባህ አል ሳሌም አከባቢዎች በአስር ሺዎች የሚቆጠሩ ሰዎች ተቃውሟቸውን ሲያሰሙ ታይተዋል፡፡ ይህ ህግ አንድ ዜጋ ለአራት እጩ ተወዳዳሪዎች የሚሰጠውን ድምጽ ወደ አንድ ያወርደዋል፡፡,በሺዎች የሚቆጠሩ ሰዎች በሚሽሪፍና በሳባህ አል-ሳሌም አካባቢዎች ተገኝተው የኩዌቱ ገዥ ዜጋ ከአራት እጩዎች ይልቅ ለአንድ እጩ ብቻ እንዲመርጥ የሚፈቅደውን የምርጫ ሕግ ማሻሻያ ተቃውመዋል።,በሺዎች የሚቆጠሩ ሰዎች በሚሽሪፍና በሳባህ አል-ሳሌም አካባቢዎች ተገኝተው የኩዌቱ ገዥ ዜጋ ከአራት እጩዎች ይልቅ ለአንድ እጩ ብቻ እንዲመርጥ የሚፈቅደውን የምርጫ ሕግ ማሻሻያ ተቃውመዋል።,,
+564,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: @MARYAMALKHAWAJA: there r many of whom supported the bahrain protests who r taking part in the kuwaiti protests as well. but thats not the point
+Amharic: . Return only the translated sentence.",@MARYAMALKHAWAJA: የባህሬንን ተቃውሞ የሚደግፉ በርካቶች በኪዌት አመጽም ሱታፌ አላቸው፤ ነጥቡ ግን ያ አይደለም፡፡,@MARYAMALKHAWAJA፦ የባህሬንን ተቃውሞ ከደገፉት መካከል በኩዌቱ ተቃውሞም ላይ የሚሳተፉ ብዙዎች አሉ። ግን ነጥቡ ይህ አይደለም።,@MARYAMALKHAWAJA፦ የባህሬንን ተቃውሞ ከደገፉት መካከል በኩዌቱ ተቃውሞም ላይ የሚሳተፉ ብዙዎች አሉ። ግን ነጥቡ ይህ አይደለም።,,
+612,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Then we feel these people are with us and hope good things are yet to come!
+Amharic: . Return only the translated sentence.",በእውነት እነዚህ የመብት ተሟጋቾች እና ተቋማት ተስፋ ሊያስቆርጡን እየሞከሩ ነው?,ከዚያም እነዚህ ሰዎች ከእኛ ጋር እንደሆኑ ይሰማናል፣ መልካም ነገሮችም ገና እንደሚመጡ ተስፋ እናደርጋለን!,ከዚያም እነዚህ ሰዎች ከእኛ ጋር እንደሆኑ ይሰማናል፣ መልካም ነገሮችም ገና እንደሚመጡ ተስፋ እናደርጋለን!,,
+628,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Perfect match.
+Amharic: . Return only the translated sentence.",ፍጹም ጥምረት!,ፍጹም ተዛማጅ።,ፍጹም ተዛማጅ።,,
+639,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: He was forced to appear before General Rodolfo Graziani to submit and declare the Ethiopian patriots as bandits.
+Amharic: . Return only the translated sentence.",አለመሞታቸው ሲታወቅ ከግራዚያኒ አዛዦች አንዱ በሦስት የሽጉጥ ጥይት ራሳቸውን በመምታት ገደላቸው፡፡,የኢትዮጵያ አርበኞችን ሽፍቶች ብሎ ለማወጅና ለመገዛት በጄኔራል ሮዶልፎ ግራዚያኒ ፊት እንዲቀርብ ተገደደ።,የኢትዮጵያ አርበኞችን ሽፍቶች ብሎ ለማወጅና ለመገዛት በጄኔራል ሮዶልፎ ግራዚያኒ ፊት እንዲቀርብ ተገደደ።,,
+644,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: The statute of Pope Abune Petros in Addis Ababa, Ethiopia.
+Amharic: . Return only the translated sentence.",ለዚህ ጥያቄ ምላሹ ‹አዎን› ከሆነ ስለ ባቡሩ የሚኖረን ግምት ይለያል፡፡,በአዲስ አበባ፣ ኢትዮጵያ የሚገኘው የብጹዕ አቡነ ጴጥሮስ ሐውልት።,በአዲስ አበባ፣ ኢትዮጵያ የሚገኘው የብጹዕ አቡነ ጴጥሮስ ሐውልት።,,
+650,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: We might need vehicles but the vehicles should not cut off our feet.
+Amharic: . Return only the translated sentence.",እናም የሚመለከታቸው ሁሉ ወደ ርምጃ ከመግባታቸው በፊት ሦስት ጊዜ ሊያስቡ ይገባል፡፡,ተሽከርካሪዎች ሊያስፈልጉን ይችላሉ፤ ነገር ግን ተሽከርካሪዎቹ እግሮቻችንን መቁረጥ የለባቸውም።,ተሽከርካሪዎች ሊያስፈልጉን ይችላሉ፤ ነገር ግን ተሽከርካሪዎቹ እግሮቻችንን መቁረጥ የለባቸውም።,,
+697,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: But then, I fear that this could be against Meles’s belief because when he decided to name the dam renaissance dam” he probably had a good reason for that.
+Amharic: . Return only the translated sentence.",ነገር ግን ይህም ራሱ ከመለስ እምነት ውጪ ይሆናል ብዬ እሰጋለሁ… ምክንያቱም እርሳቸው ‹‹የሕዳሴው ግድብ›› ብለው ሲሰይሙት በቂ ምክንያት ይኖራቸዋል ብዬ እገምታለሁ፡፡,"ነገር ግን መለስ ግድቡን ""ህዳሴ ግድብ"" ብሎ ለመሰየም ሲወስን ምናልባት በቂ ምክንያት ስለነበረው ይህ ከመለስ እምነት ጋር የሚቃረን ሊሆን ይችላል ብዬ እፈራለሁ።","ነገር ግን መለስ ግድቡን ""ህዳሴ ግድብ"" ብሎ ለመሰየም ሲወስን ምናልባት በቂ ምክንያት ስለነበረው ይህ ከመለስ እምነት ጋር የሚቃረን ሊሆን ይችላል ብዬ እፈራለሁ።",,
+703,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Open memo to W/ro Azeb Mesfin: Can you please, please, please, tell the Addis Ababa .A city administration to stop violating the wish of the late PM. You openly told Ethiopians and the world that Meles was not a kind of person that indulges individual fame or cult.
+Amharic: . Return only the translated sentence.",- እባክዎ፣ እባክዎ፣ እባክዎ ለአዲስ አበባ አስተዳዳሪዎች እርስዎ መለስ የግል ዝና እና ሰብእና ግንባታ አይወዱም በማለት ለኢትዮጵያ ሕዝብ በግልጽ የተናገሩትን የመለስ ምኞት መጣስ እንዲያቆሙ ይንገሯቸው፡፡,ለወ/ሮ አዜብ መስፍን የተላከ ግልጽ ማስታወሻ፦ እባክዎ፣ እባክዎ፣ እባክዎ የአዲስ አበባ ከተማ አስተዳደር የሟቹን ጠቅላይ ሚኒስትር ፍላጎት መጣሱን እንዲያቆም ይነግሩልን ዘንድ ይችላሉ? መለስ በግለሰብ ዝናና የአምልኮ ባህል የሚደሰት ሰው እንዳልነበረ ለኢትዮጵያውያንና ለዓለም በግልጽ ነግረውናል።,ለወ/ሮ አዜብ መስፍን የተላከ ግልጽ ማስታወሻ፦ እባክዎ፣ እባክዎ፣ እባክዎ የአዲስ አበባ ከተማ አስተዳደር የሟቹን ጠቅላይ ሚኒስትር ፍላጎት መጣሱን እንዲያቆም ይነግሩልን ዘንድ ይችላሉ? መለስ በግለሰብ ዝናና የአምልኮ ባህል የሚደሰት ሰው እንዳልነበረ ለኢትዮጵያውያንና ለዓለም በግልጽ ነግረውናል።,,
+725,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: The cheerful Oromo crowd in South Africa today is a good example of that.
+Amharic: . Return only the translated sentence.",የደስተኞቹ ኦሮሞዎች ስብስብ ዛሬ በደቡብ አፍሪካ ያንን የሚያስመሰክር ነው፡፡,ዛሬ በደቡብ አፍሪካ ያለው ደስተኛው የኦሮሞ ህዝብ ለዚህ ጥሩ ምሳሌ ነው።,ዛሬ በደቡብ አፍሪካ ያለው ደስተኛው የኦሮሞ ህዝብ ለዚህ ጥሩ ምሳሌ ነው።,,
+735,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: In EPRDF's Ethiopia, while linguistic and cultural rights are - at least in theory - respected, wearing or displaying an OLF flag amounts to an act of terrorism.
+Amharic: . Return only the translated sentence.",በኢሕአዴግ ኢትዮጵያ፣ የቋንቋና የባሕል መብቶች - ቢያንስ በኀልዮት ደረጃ ቢከበሩም የኦነግን ባንዲራ ማውለብለብና መልበስ በሽብርተኝነት ያስቀጣል፡፡,በኢሕአዴግ ኢትዮጵያ ውስጥ የቋንቋና የባህል መብቶች ቢያንስ በንድፈ ሐሳብ ደረጃ ቢከበሩም የኦነግ ባንዲራ መልበስ ወይም ማሳየት የሽብርተኝነት ድርጊት ይቆጠራል።,በኢሕአዴግ ኢትዮጵያ ውስጥ የቋንቋና የባህል መብቶች ቢያንስ በንድፈ ሐሳብ ደረጃ ቢከበሩም የኦነግ ባንዲራ መልበስ ወይም ማሳየት የሽብርተኝነት ድርጊት ይቆጠራል።,,
+737,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: I concur with you that, at the absence of national consensus, the way forward is to recognize our differences and respect people's rights to identify however they see fit.
+Amharic: . Return only the translated sentence.",ከናንተ ጋር የምስማማው፣ ልዩነታችንን በመቀበል እና ሕዝቦች ያመኑበትን በማክበር ወደፊት መቀጠል ስንችል ነው፡፡,የሀገራዊ መግባባት በሌለበት ሁኔታ ወደፊት የሚያራምደን መንገድ ልዩነቶቻችንን መቀበልና ሰዎች እንደፈለጉ የመለየት መብታቸውን ማክበር እንደሆነ ከእርስዎ ጋር እስማማለሁ።,የሀገራዊ መግባባት በሌለበት ሁኔታ ወደፊት የሚያራምደን መንገድ ልዩነቶቻችንን መቀበልና ሰዎች እንደፈለጉ የመለየት መብታቸውን ማክበር እንደሆነ ከእርስዎ ጋር እስማማለሁ።,,
+763,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Portrait of Jedewanadi from the Ye'kwana indigenous community.
+Amharic: . Return only the translated sentence.",በካምፓሱ ውስጥ የምታልፍ እና ካኖ ቱቻ የምትባል ወንዝ ላይ የተዘረጋ ድልድይ፡፡,ከየክዋና ተወላጅ ማኅበረሰብ የሆነው የጀደዋናዲ ሥዕል።,ከየክዋና ተወላጅ ማኅበረሰብ የሆነው የጀደዋናዲ ሥዕል።,,
+767,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: The crónica is a Portuguese writing form that is very suited to blogging - originally published in newspapers, they are tales, sometimes true and sometimes fictionalized, that convey a point or a conceit in a very short form. In her blog Sweet Cliché, Alves writes short tales, often about love and intimate encounters.
+Amharic: . Return only the translated sentence.",cronista” ማለት በፖርቱጋል ቋንቋ መጦመር የሚለውን ቃል ተስተካካይ ትርጉም የሚሰጥ ሲሆን - ፅሁፎቹ ባብዛኛ ጊዜ በጋዜጣ የሚታተሙ ታሪኮች አንዳንዴ እውነተኛ ተሪኮች ሌላ ጊዜ ደግሞ የፈጠራ ልብ ወለዶች ሲሆኑ ብዙውን ጊዜ የራስ ችሎታን በአጭሩ ያሳያሉ፡፡,ክሮኒካ በጣም ለብሎግ የሚስማማ የፖርቱጋል የጽሑፍ ዓይነት ነው - መጀመሪያ በጋዜጦች ላይ የታተሙ፣ አንዳንዴ እውነተኛ አንዳንዴም የተፈጠሩ፣ ነጥብን ወይም ሀሳብን በጣም አጭር በሆነ መልኩ የሚያስተላልፉ ተረቶች ናቸው። አልቬስ በብሎጓ ስዊት ክሊሼ ላይ ብዙ ጊዜ ስለ ፍቅርና የቅርብ ግንኙነቶች አጫጭር ተረቶችን ትጽፋለች።,ክሮኒካ በጣም ለብሎግ የሚስማማ የፖርቱጋል የጽሑፍ ዓይነት ነው - መጀመሪያ በጋዜጦች ላይ የታተሙ፣ አንዳንዴ እውነተኛ አንዳንዴም የተፈጠሩ፣ ነጥብን ወይም ሀሳብን በጣም አጭር በሆነ መልኩ የሚያስተላልፉ ተረቶች ናቸው። አልቬስ በብሎጓ ስዊት ክሊሼ ላይ ብዙ ጊዜ ስለ ፍቅርና የቅርብ ግንኙነቶች አጫጭር ተረቶችን ትጽፋለች።,,
+805,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: I think so.
+Amharic: . Return only the translated sentence.",የበይነመረብ ጓደኞች አሉኝ፡፡,እንደዚያ ይመስለኛል።,እንደዚያ ይመስለኛል።,,
+817,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: With that I mean: all ages groups, in the most diverse group of countries.
+Amharic: . Return only the translated sentence.",ይህንንም ስል በተለያዩ የአለማችን ክፍሎች በተለያዩ የእድሜ ክልል ውስጥ ያሉ ስዎችን ማለቴ ነው፡፡,ይህም ማለቴ፦ ሁሉም የዕድሜ ክልሎች፣ እጅግ በጣም የተለያዩ አገሮች ውስጥ ያሉ ማለቴ ነው።,ይህም ማለቴ፦ ሁሉም የዕድሜ ክልሎች፣ እጅግ በጣም የተለያዩ አገሮች ውስጥ ያሉ ማለቴ ነው።,,
+836,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Caring in this context alluding to avoiding pre marital pregnancies, and contracting STI’s- among them HIV and the related adverse effects it has on the family and society at large.
+Amharic: . Return only the translated sentence.",ይህንን የቴሌቭዥን የኮንዶም ማስታወቂያ በተመለከተ #CondomMpangoni የሚል ሃሽ ታግ በመፍጠር ኬኒያውያን ማስታወቂያውን በመደገፍ እና በመቃወም ውይይታቸውን ወደ ቲውተር ይዘው መጥተዋል፡፡,በዚህ ዐውድ ውስጥ መጠንቀቅ ማለት ከጋብቻ በፊት እርግዝናን እንዲሁም ኤችአይቪን ጨምሮ በግብረ ሥጋ ግንኙነት የሚተላለፉ በሽታዎችን መያዝንና በቤተሰብና በአጠቃላይ ማኅበረሰብ ላይ የሚያስከትሉትን አሉታዊ ተጽዕኖዎች ማስወገድን ያመለክታል።,በዚህ ዐውድ ውስጥ መጠንቀቅ ማለት ከጋብቻ በፊት እርግዝናን እንዲሁም ኤችአይቪን ጨምሮ በግብረ ሥጋ ግንኙነት የሚተላለፉ በሽታዎችን መያዝንና በቤተሰብና በአጠቃላይ ማኅበረሰብ ላይ የሚያስከትሉትን አሉታዊ ተጽዕኖዎች ማስወገድን ያመለክታል።,,
+840,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Mathias Ndeta (‏@MNdeta) told Kenyans who are against the spot to face up to the truth:
+Amharic: . Return only the translated sentence.",ማቲያስ ናዴታ (‏@MNdeta) ደግሞ ማስታወቂያውን የተቃወሙ ኬኒያዎች እውነታውን እንደዲጋፈጡ ይናገራል፡,ማቲያስ ንዴታ (@MNdeta) ማስታወቂያውን የሚቃወሙ ኬንያውያንን እውነታውን እንዲጋፈጡ ነገራቸው፦,ማቲያስ ንዴታ (@MNdeta) ማስታወቂያውን የሚቃወሙ ኬንያውያንን እውነታውን እንዲጋፈጡ ነገራቸው፦,,
+855,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: President Ismail Omar Guelleh, who has ruled since 1999, received 80% of votes cast, leading to allegations of fraud on a massive scale.
+Amharic: . Return only the translated sentence.",አ ከ1999 ጀምሮ የመሩ ሲሆን በምርጫውም የ80 በመቶ መራጮች ድምፅ ቢያገኙም በከፍተኛ ሁኔታ በማጭበርበር ተጠርጥረዋል፡፡,ከ1999 ጀምሮ የገዙት ፕሬዝዳንት ኢስማኢል ኦማር ጌሌ ከተሰጠው ድምፅ 80 በመቶውን አግኝተዋል፤ ይህም ሰፊ የማጭበርበር ውንጀላ አስከትሏል።,ከ1999 ጀምሮ የገዙት ፕሬዝዳንት ኢስማኢል ኦማር ጌሌ ከተሰጠው ድምፅ 80 በመቶውን አግኝተዋል፤ ይህም ሰፊ የማጭበርበር ውንጀላ አስከትሏል።,,
+937,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: This trend was facilitated by a bold step taken by a Swedish blogger who had moved to Ghana some five years ago.
+Amharic: . Return only the translated sentence.",ይህ ዕድገት አንድ ወደጋና የዛሬ አምስት ዓመት ገደማ የመጣ ስዊድናዊ በወሰደው ትልቅ ርምጃ ሊሳካ ችሏል፡፡,ይህ አዝማሚያ ከአምስት ዓመት ገደማ በፊት ወደ ጋና በተዛወረ አንድ የስዊድን ብሎገር በወሰደው ደፋር እርምጃ ተመቻችቷል።,ይህ አዝማሚያ ከአምስት ዓመት ገደማ በፊት ወደ ጋና በተዛወረ አንድ የስዊድን ብሎገር በወሰደው ደፋር እርምጃ ተመቻችቷል።,,
+940,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: This selfish desire to spread such knowledge lead to what has today become the nation’s biggest blogging and social media event.
+Amharic: . Return only the translated sentence.",ይህ ዕውቀትን የማሰራጨት የግል ፍላጎት ዛሬ አገሪቱ በጡመራ እና ማኅበራዊ አውታር አጠቃቀም ለደረሰችበት ደረጃ አድርሷታል፡፡,ይህን እውቀት ለማሰራጨት የነበረው ራስ ወዳድ ምኞት ዛሬ የሀገሪቱ ትልቁ የብሎግና የማኅበራዊ ሚዲያ ክስተት ወደሆነው አምርቷል።,ይህን እውቀት ለማሰራጨት የነበረው ራስ ወዳድ ምኞት ዛሬ የሀገሪቱ ትልቁ የብሎግና የማኅበራዊ ሚዲያ ክስተት ወደሆነው አምርቷል።,,
+963,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: They were demonstrating to establish their mother language Bangla as a national language along with Urdu, which was chosen as the sole official language in the then newly created Pakistan.
+Amharic: . Return only the translated sentence.",ሰማዕታቱ ሰልፍ የወጡት በወቅቱ ለተመሰረተችው አዲሷ ፓኪስታን የሥራ ቋንቋ ከሆነው ኡርዱ ጎን ለጎን ብሔራዊ ቋንቋ ሆኖ የአፍ ቋንቋ መፍቻቸው እንዲመረጥ ነበር፡፡,በወቅቱ አዲስ በተፈጠረችው ፓኪስታን ብቸኛ ኦፊሴላዊ ቋንቋ ሆኖ ከተመረጠው ኡርዱ ጋር የእናት ቋንቋቸውን ባንግላን እንደ ብሔራዊ ቋንቋ ለማቋቋም ሰልፍ ወጥተው ነበር።,በወቅቱ አዲስ በተፈጠረችው ፓኪስታን ብቸኛ ኦፊሴላዊ ቋንቋ ሆኖ ከተመረጠው ኡርዱ ጋር የእናት ቋንቋቸውን ባንግላን እንደ ብሔራዊ ቋንቋ ለማቋቋም ሰልፍ ወጥተው ነበር።,,
+970,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Mrunalini feats her mother tongue Telugu:
+Amharic: . Return only the translated sentence.",ምሩናሊኒ የራሷን አፍ መፍቻ ቋንቋ ተሉጉ አጣቅሳ:-,ምሩናሊኒ የእናት ቋንቋዋን ቴሉጉን ታወድሳለች፦,ምሩናሊኒ የእናት ቋንቋዋን ቴሉጉን ታወድሳለች፦,,
+992,3,"You are a translation expert. Translate the following English sentences to Amharic 
+English: Several thousand years old, the Ainu language spoken in northern Japan was dying out due to political pressure from the central government.
+Amharic: . Return only the translated sentence.",ከብዙ ዓመታት በፊት፣ በሰሜናዊ ጃፓን የሚነገር የኤኑ ቋንቋ በማዕከላዊው መንግሥት ግፊት ሊጠፋ ተቃርቦ ነበር፡፡,በሰሜናዊ ጃፓን የሚነገረው የአይኑ ቋንቋ ከብዙ ሺህ ዓመታት በፊት የነበረ ሲሆን ከማዕከላዊ መንግሥት በደረሰ የፖለቲካ ጫና ምክንያት እየጠፋ ነበር።,በሰሜናዊ ጃፓን የሚነገረው የአይኑ ቋንቋ ከብዙ ሺህ ዓመታት በፊት የነበረ ሲሆን ከማዕከላዊ መንግሥት በደረሰ የፖለቲካ ጫና ምክንያት እየጠፋ ነበር።,,

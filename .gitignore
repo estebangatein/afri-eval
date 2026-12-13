@@ -205,3 +205,5 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+# Judge outputs are kept outside the repo (Snellius: ~/robustness_results)
+robustness/judge_outputs/

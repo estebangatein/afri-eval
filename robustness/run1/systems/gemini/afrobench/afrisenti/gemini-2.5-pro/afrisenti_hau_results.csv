@@ -1,0 +1,301 @@
+index,prompt_no,prompt,target,raw_output,filtered_output,f1,acc
+113,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: inna lillahi wa inna ilaihi rajiooon ‍ what a big lost allah ubangiji ya masa gafara ya kuma sanyya aljanna ta xame masa masauki ya kuma bamu wanda xai maye mana gurbinshi tabbas mun yi rashi 
+label:",positive,negative,negative,0.0,0.0
+126,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: allah yatemaki sarki allah ya kaika turakar dabo 
+label:",positive,positive,positive,1.0,1.0
+222,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: hhhh original i baya buya allah ya karawa baba lafiya da nisan kwanaya kuma kare shi daga sharri masu hassada da zubbace zubbace ameen thumma ameenmuch love mrpresident sir in u we trust again insha allah fatan alkairi 
+label:",positive,positive,positive,1.0,1.0
+469,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: munagodiya amma nasan koan baya nigeria mu anna kasar baza musamuba amma kuma haryanzu muna kishin kasarmu 
+label:",positive,neutral,neutral,0.0,0.0
+495,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: muna tafe don gane wa idanuwa abinci matee a zazzau️️️️ 
+label:",positive,positive,positive,1.0,1.0
+515,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: na duke tsohon ciniki kowa yazo duniya kai ya tarar noma tushen arziqi ️ 
+label:",positive,positive,positive,1.0,1.0
+523,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: allah ubangijin yayi rahama a gare shi allah ya kyautata makwancin sa ya gafarta mai zunuban sa allah ya kyautata tamu idan lokaci yayi 
+label:",positive,positive,positive,1.0,1.0
+789,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: allah ya kara miki lafia yija zamaninki da nisan kwana 
+label:",positive,positive,positive,1.0,1.0
+831,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: kalamansoyayya️da zaka tsara mace cikin sauki karanta su a nan 
+label:",positive,positive,positive,1.0,1.0
+868,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: congrats sarkin waka a dora daga inda aka tsaya 
+label:",positive,positive,positive,1.0,1.0
+870,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: a a mutuniyar fa yau ansa hijab gashi har kinyi kyau dole sema munje india gun 
+label:",positive,positive,positive,1.0,1.0
+898,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: munyi farin ciki da dawowansa 
+label:",positive,positive,positive,1.0,1.0
+1086,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: ba komai baba allah yasa mudace 
+label:",positive,positive,positive,1.0,1.0
+1284,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: nima fa wlhy inason wannan hular 
+label:",positive,positive,positive,1.0,1.0
+1322,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: allah kawo sauqi wannan qasa tamu 
+label:",positive,positive,positive,1.0,1.0
+1403,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: ya allah ka yaye mana wannan masifa bijahi rasulullah saw 
+label:",positive,negative,negative,0.0,0.0
+1494,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: kawae dae xamucigaba da kallon irinta a film but agske irin wannan soyayyar batayi existing ba 
+label:",positive,negative,negative,0.0,0.0
+1519,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: director abunda yakamata ayi kenan amma dan allah kada taska ya samu komi 
+label:",positive,negative,negative,0.0,0.0
+1756,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: in dai abba yayanki ne gsky kinyi saurin girma 
+label:",neutral,neutral,neutral,1.0,1.0
+1773,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: inama a niger nake 
+label:",neutral,negative,negative,0.0,0.0
+2098,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: oga kaima kana crypto ashe 
+label:",neutral,neutral,neutral,1.0,1.0
+2105,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: tabbas bbc wannan magana da baba manjo kukeyi wato shugaban kasar lanjeriya 
+label:",neutral,neutral,neutral,1.0,1.0
+2136,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: gaskiya mata sunpi 
+label:",neutral,positive,positive,0.0,0.0
+2160,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: wannan ba ngozi bace 
+label:",neutral,neutral,neutral,1.0,1.0
+2196,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: toh ai ma duk yan gari daya ne katsinawa 
+label:",neutral,neutral,neutral,1.0,1.0
+2267,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: toh anzo wajen duk fulani dake abuja da legas zasu gudu subar garuruwan saboda basa taba iyawa idan babu burodi da panta 
+label:",neutral,negative,negative,0.0,0.0
+2297,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: yarinya kawo mangoro 
+label:",neutral,neutral,neutral,1.0,1.0
+2384,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: okayyyy amman guda dubu nawa ake sha 
+label:",neutral,neutral,neutral,1.0,1.0
+2414,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: dama ankoma makaranta ne 
+label:",neutral,neutral,neutral,1.0,1.0
+2568,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: a hade kokuma a rabe 
+label:",neutral,neutral,neutral,1.0,1.0
+2577,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: barkan kuda wuni mohammed mubarak musa dan nigeria mazaunin uganda kampala ina har kunane man karen bayane gameda yan nigeria mazaunanna uganda kampala kuna iya men makagana kuku ma interview 
+label:",neutral,neutral,neutral,1.0,1.0
+2881,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: bbc hausa me yasa kuke wa ya barcelona haka 
+label:",neutral,negative,negative,0.0,0.0
+2883,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: kina kama da tiwa savage 
+label:",neutral,positive,positive,0.0,0.0
+2918,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: habadai su daso sunanan din 
+label:",neutral,neutral,neutral,1.0,1.0
+3372,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: point of correction qaryar da dai ya gayamasu 
+label:",neutral,negative,negative,0.0,0.0
+3395,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: a ina kenan 
+label:",neutral,neutral,neutral,1.0,1.0
+3572,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: gaskiya tallakan nigeria andaukemu bamusan abinda mukeyi ba malam idan zakutsaya tsaf kukawa tallakawa tsaro kutsaya kukawu kudaina fakewa dawasu 
+label:",negative,negative,negative,1.0,1.0
+4150,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: gaskiya mu ba irin wanann update din muke son ganiba ehen 
+label:",negative,negative,negative,1.0,1.0
+4410,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: diyan shaggu yan apc ko a ina idan anyi nasifa ga buhari shikenan ana kiyayya dashi na rantse da allah idan naga dan apc jinnake kamar in yankashi buhari allah yaisa 
+label:",negative,negative,negative,1.0,1.0
+4552,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: wannan gaskiya bamaso mun gaji 
+label:",negative,negative,negative,1.0,1.0
+4553,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: my bro wan die dan bakinciki 
+label:",negative,negative,negative,1.0,1.0
+4603,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: oversabi da ya mutu ai dan shegiya 
+label:",negative,negative,negative,1.0,1.0
+4610,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: ta muta dukan kawo wuka 
+label:",negative,negative,negative,1.0,1.0
+4653,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: gaskia be kyau ma mutanen kano ba a maimakon ya kara masu kuma sai ya debe masu 
+label:",negative,negative,negative,1.0,1.0
+4668,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: gwara masu cire shi wlh domin bbu wani abun arxikin da yake yi a nigeria wlh 
+label:",negative,negative,negative,1.0,1.0
+4688,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: hmmm shiya in allah yace zaiyi abin sa dan uwar mutin fa ba yadda zai yi amma akwai allah yasan gaskiya kuma ya na nan amada kata 
+label:",negative,neutral,neutral,0.0,0.0
+4817,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: sadiq s sadiq ke ce kika zama ɓuleliya haka rahma sadau wallahi zan bubburma maka hanu a hanci 
+label:",negative,negative,negative,1.0,1.0
+5085,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: shegeya hauka kabari harkaci zaben 
+label:",negative,negative,negative,1.0,1.0
+5161,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: tsabar maulace kawai irin ta malam bidia da kuma neman gindin zama 
+label:",negative,negative,negative,1.0,1.0
+5291,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Hausa statement below? Return only the labels. 
+
+text: ko kuma su suka raina kansu ba 
+label:",negative,neutral,neutral,0.0,0.0

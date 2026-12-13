@@ -1,0 +1,151 @@
+index,prompt_no,prompt,target,raw_output,filtered_output,chrf,bleu
+4,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Son Heung-min, Fernando Llorente and Kyle Walter-Peters of Tottenham beat Rochadale mercilessly in their yesterday's FA cup competition. 
+Igbo: . Return only the translated sentence.","Son Heung-min, Fernando Llorente na Kyle Walter-Peters nke Tottenham bụ ndị mmechiri ọnụ Rochadale n'asọmpị ụnyaahụ.","Son Heung-min, Fernando Llorente na Kyle Walter-Peters nke Tottenham meriri Rochdale n'enweghị obi ebere n'asọmpi FA cup ha n'ụnyaahụ.","Son Heung-min, Fernando Llorente na Kyle Walter-Peters nke Tottenham meriri Rochdale n'enweghị obi ebere n'asọmpi FA cup ha n'ụnyaahụ.",,
+130,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Nigerian youths have dared Buhari for calling them lazy youths.
+Igbo: . Return only the translated sentence.",Ntorobịa Naịjirịa amaala Buhari aka maka ịkpọ ha 'ndị umengwụ',Ndị ntorobịa Naịjirịa ekwuola Buhari okwu maka ịkpọ ha ndị ntorobịa umengwụ.,Ndị ntorobịa Naịjirịa ekwuola Buhari okwu maka ịkpọ ha ndị ntorobịa umengwụ.,,
+141,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: What Adesina said did not stop the people from pouring their grievances.
+Igbo: . Return only the translated sentence.",Ihe Adesina kwuru akwụsịghị ndị mmadụ ikwu ihe dị ha n'obi.,Ihe Adesina kwuru akwụsịghị ndị mmadụ ịwụpụ ọnụma ha.,Ihe Adesina kwuru akwụsịghị ndị mmadụ ịwụpụ ọnụma ha.,,
+149,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: The heads of commonwealth are meeting to find out whether the child of the king of Whales will represent the father as the head of that branch.
+Igbo: . Return only the translated sentence.",Ndị isi Commonwealth na-ezukọ ka ha wee chọpụta ma nwaeze Wales a ga-anọchite anya nne ya dika onyeisi ngalaba ahụ.,Ndị isi Commonwealth na-ezukọ ka ha chọpụta ma nwa eze Wales ga-anọchi nna ya dị ka onyeisi nke ngalaba ahụ.,Ndị isi Commonwealth na-ezukọ ka ha chọpụta ma nwa eze Wales ga-anọchi nna ya dị ka onyeisi nke ngalaba ahụ.,,
+169,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: The leader of those on excursion to all the nations in their group in order to make their resolution strong.
+Igbo: . Return only the translated sentence.","Onyeisi otu ndị a na-eme njem nleta na mba niile nọ na otu ahụ, iji mee nkwekọrịta ahụ guzosie ike.",Onyeisi ndị nọ n'njem gaa mba niile nọ n'otu ha iji mee ka mkpebi ha sie ike.,Onyeisi ndị nọ n'njem gaa mba niile nọ n'otu ha iji mee ka mkpebi ha sie ike.,,
+179,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Rochas Okorocha and Ogoni king, Godwin Gininwa
+Igbo: . Return only the translated sentence.","Rochas Okorocha na eze ndị Ogoni, King Godwin Gininwa","Rochas Okorocha na eze Ogoni, Godwin Gininwa","Rochas Okorocha na eze Ogoni, Godwin Gininwa",,
+217,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Those under treatment have arrested health workers.
+Igbo: . Return only the translated sentence.",Ndị na-anata ọgwụgwọ ejichiela ndị ọrụ ahụike,Ndị a na-agwọ ejide ndị ọrụ ahụike.,Ndị a na-agwọ ejide ndị ọrụ ahụike.,,
+219,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Masquerade attacked Father Ebube Muonso's parish.
+Igbo: . Return only the translated sentence.",Mmọnwụ wakporo ụlọụka Fada 'Ebube mụọnsọ',Mmanwụ wakporo parish Fada Ebube Muonso.,Mmanwụ wakporo parish Fada Ebube Muonso.,,
+240,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Those who were present at the scene confirmed that the youths of the village were persecuting commercial drivers and the congregation, collecting money, phones and other valuables from them.
+Igbo: . Return only the translated sentence.",Ndị nọ ebe ihe meere kwuru na ndị ntorobịa obodo ahụ na-esogbu ndị ọkwọụgbọala na ndịụka na-anapụ ha ego ma na-etikwa ụfọdụ ihe.,"Ndị nọ n'ebe ahụ kwadoro na ndị ntorobịa obodo ahụ na-esogbu ndị ọkwọ ụgbọ ala azụmahịa na ndị ụka, na-anara ha ego, ekwentị na ihe ndị ọzọ bara uru.","Ndị nọ n'ebe ahụ kwadoro na ndị ntorobịa obodo ahụ na-esogbu ndị ọkwọ ụgbọ ala azụmahịa na ndị ụka, na-anara ha ego, ekwentị na ihe ndị ọzọ bara uru.",,
+247,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Ezeife: The Igbos will reject Buhari again. 
+Igbo: . Return only the translated sentence.",Ezeife: Ndigbo ga-ajụ Buhari ọzọ,Ezeife: Ndị Igbo ga-ajụ Buhari ọzọ.,Ezeife: Ndị Igbo ga-ajụ Buhari ọzọ.,,
+259,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: My view is that we should go and ask God, who knows that if an Igbo emerges as the president that the Fulani, the Yoruba and the different parts of Nigeria will be satisfied because we will restructure the treasury of Nigeria for progress
+Igbo: . Return only the translated sentence.","Uche m bụ na anyị ga-aga rịọ Chineke, Onye mara na ọ bụrụ na onye Igbo were ọkwa dịka onyeisiala, obi ga-adị ndị Fulani mma, dị ndị Yoruba mma, dịkwara ndị mpaghara dị ichiche na Naijiria mma n'ihi na anyị ga-ahazigharị ọnọdụ akụnaụba Naijiria ka ọ ga n'ihu.","Echiche m bụ na anyị gaa jụọ Chineke, onye maara na ọ bụrụ na onye Igbo abụrụ onyeisi ala, ndị Fulani, ndị Yoruba na akụkụ Naịjirịa dị iche iche ga-eju afọ n'ihi na anyị ga-emezigharị akụ na ụba Naịjirịa maka ọganihu.","Echiche m bụ na anyị gaa jụọ Chineke, onye maara na ọ bụrụ na onye Igbo abụrụ onyeisi ala, ndị Fulani, ndị Yoruba na akụkụ Naịjirịa dị iche iche ga-eju afọ n'ihi na anyị ga-emezigharị akụ na ụba Naịjirịa maka ọganihu.",,
+315,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: An individual, Sanusi Lamido, the king of Kano and once the governor of central bank of Nigeria, was dissatisfied with the action of the government. 
+Igbo: . Return only the translated sentence.","Otu onye ihe a ndị gọọmentị mere na-ewute bụ Emir nke Kano Sanusi Lamido, bụ onye rụbụrụ ọrụ ka onye nhazi ụlọakụ ukwu na Naịjirịa.","Otu onye, Sanusi Lamido, eze Kano nke bụkwa gọvanọ ụlọ akụ isi Naịjirịa na mbụ, enweghị afọ ojuju n'omume gọọmentị.","Otu onye, Sanusi Lamido, eze Kano nke bụkwa gọvanọ ụlọ akụ isi Naịjirịa na mbụ, enweghị afọ ojuju n'omume gọọmentị.",,
+344,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Kemi Adeosun and Christine Lagarde, the chairman of IMF
+Igbo: . Return only the translated sentence.",Kemi Adeosun na Christine Lagarde bụ onyeisi oche na IMF,"Kemi Adeosun na Christine Lagarde, onyeisi IMF","Kemi Adeosun na Christine Lagarde, onyeisi IMF",,
+442,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Nnabuihe strongly affirmed that if Igbos in the ancient time had believed in dreads, they would given it a name
+Igbo: . Return only the translated sentence.",Nnabuihe kwusiri ike na ọ bụrụ na Igbo n'oge gboo nwere nkwenye n'isi dada ha kwesiri inye ya aha.,"Nnabuihe kwuru n'ike na ọ bụrụ na ndị Igbo n'oge ochie kwenyere na dreads, ha gaara enye ya aha.","Nnabuihe kwuru n'ike na ọ bụrụ na ndị Igbo n'oge ochie kwenyere na dreads, ha gaara enye ya aha.",,
+462,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: It was when this was shown that the government said that they will ban the buying and drinking of this cough syrup. 
+Igbo: . Return only the translated sentence.",Ọ bụ oge ihe onyonyo a pụtara ka gọọmentị kwuru na ha ga-amachị ọrịre na ọṅunụ ọgwụ ụkwara a.,Ọ bụ mgbe e gosiri nke a ka gọọmentị sịrị na ha ga-amachi ịzụta na ịṅụ ogwu ukwara a.,Ọ bụ mgbe e gosiri nke a ka gọọmentị sịrị na ha ga-amachi ịzụta na ịṅụ ogwu ukwara a.,,
+505,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Okija shrine
+Igbo: . Return only the translated sentence.",Arusi Ọkịja,Ebe arụsị Okija,Ebe arụsị Okija,,
+508,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: He said 'Different culture in Igbo land are dieing because of the Christianity that entered Igbo land, people have desecrated the forest of the spirits, no one is afraid of the forest any more. 
+Igbo: . Return only the translated sentence.","O kwuru na: 'Omenaala dị iche iche n'ala Igbo n'anwụ maka ụka Kraist batara n'ala Igbo, ndị mmadụ emetọọla ọtụtụ ọhịa mmụọ a, o nweghị onye na-atuzi egwu ọhịa a'","O kwuru, 'Omenala dị iche iche n'ala Igbo na-anwụ n'ihi okpukpe Kraịst nke bata n'ala Igbo, ndị mmadụ emerụla ọhịa ndị mmụọ, ọ dịghị onye na-atụ egwu ọhịa ọzọ.'","O kwuru, 'Omenala dị iche iche n'ala Igbo na-anwụ n'ihi okpukpe Kraịst nke bata n'ala Igbo, ndị mmadụ emerụla ọhịa ndị mmụọ, ọ dịghị onye na-atụ egwu ọhịa ọzọ.'",,
+537,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Then power suppliers were saying that they had no power to supply in Nigeria.
+Igbo: . Return only the translated sentence.","Mgbe ahụ, ndị na-eke ọkụ na-ekwu na ha enweghị nke ha ga-ekenye ụmụ Naịjirịa.	 	 ",Mgbe ahụ ndị na-enye ọkụ eletrik na-ekwu na ha enweghị ọkụ ha ga-enye na Naịjirịa.,Mgbe ahụ ndị na-enye ọkụ eletrik na-ekwu na ha enweghị ọkụ ha ga-enye na Naịjirịa.,,
+543,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Give your child the opportunity to breastfeed.
+Igbo: . Return only the translated sentence.",'Nye nwa gị ohere ka ọ mịta ara'	 	 ,Nye nwa gị ohere ịṅụ ara.,Nye nwa gị ohere ịṅụ ara.,,
+617,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: This maybe as a result of the hard drugs he drank.
+Igbo: . Return only the translated sentence.",Ihe a nwere ike si n'ọgwụ ike ọ ṅụrụ.	 	 ,Nke a nwere ike ịbụ n'ihi ọgwụ ike o ṅụrụ.,Nke a nwere ike ịbụ n'ihi ọgwụ ike o ṅụrụ.,,
+619,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Story has it that this kidnapper went to kidnap a drug seller but that person run away.
+Igbo: . Return only the translated sentence.",Akukọ kwuru na onye ntọ a gara ịtọ onye na-ere ọgwụ mana onye ahụ riri mbombo ọsọ.,Akụkọ na-ekwu na onye ohi mmadụ a gara ịchụ onye na-ere ọgwụ mana onye ahụ gbalaga.,Akụkọ na-ekwu na onye ohi mmadụ a gara ịchụ onye na-ere ọgwụ mana onye ahụ gbalaga.,,
+639,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Five girls from Regina Pacis, Onitsha, made the Igbos proud when they became the best in the world in 2018 Technovation competition 
+Igbo: . Return only the translated sentence.",Ụmụnwaanyị ise si n'ụlọakwụkwọ Regina Pacis dị n'Onịcha kpakwara ndị Igbo mgbe ha turu ugo n'asọmpi Technovation 2018 site n'ịbụ ọkaibe n'ụwa niile.,"Ụmụ agbọghọ ise si Regina Pacis, Onitsha, mere ka ndị Igbo nwee mpako mgbe ha bụrụ ndị kasị mma n'ụwa n'asọmpi Technovation nke afọ 2018.","Ụmụ agbọghọ ise si Regina Pacis, Onitsha, mere ka ndị Igbo nwee mpako mgbe ha bụrụ ndị kasị mma n'ụwa n'asọmpi Technovation nke afọ 2018.",,
+665,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: To prove that he did not kill her he would agree to marry the woman's corpse. 
+Igbo: . Return only the translated sentence.",Iji gosi na ọ bụghị ya gburu ya ọ ga-ekwenye ịlụ ozu nwaanyị ahụ,"Iji gosi na ọ gbaghị ya ọnwụ, ọ ga-ekwenye ịlụ ozu nwanyị ahụ.","Iji gosi na ọ gbaghị ya ọnwụ, ọ ga-ekwenye ịlụ ozu nwanyị ahụ.",,
+668,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: The man will proceed to do her burial ceremony 
+Igbo: . Return only the translated sentence.",Nwoke ahụ ga-agazi n'ihu mee mmemme akwamozu ya.,Nwoke ahụ ga-aga n'ihu ime emume lie ya.,Nwoke ahụ ga-aga n'ihu ime emume lie ya.,,
+679,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: He would be punished by doing all he should do in double folds.
+Igbo: . Return only the translated sentence.",A ga-enye ya ntaramahụhụ site n'ịhụ na o mezuru ihe ndị o kwesịrị ime n'ụzọ okpuku abụọ.,A ga-ata ya ahụhụ site n'ime ihe niile o kwesịrị ime okpukpu abụọ.,A ga-ata ya ahụhụ site n'ime ihe niile o kwesịrị ime okpukpu abụọ.,,
+706,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Within these six people and their running mates, there are three women; one is for presidency while the rest are running mates.
+Igbo: . Return only the translated sentence.","N'ime mmadụ isii a na ndị osote ha, e nwere ụmụnwaanyị atọ n'ime ha; otu na-azọ onyeisiala ebe ndị ọzọ na-azọ osote.","N'ime ndị mmadụ isii a na ndị ha na ha na-agba ọsọ, ndị inyom atọ nọ; otu na-achọ ịbụ onyeisi ala ebe ndị ọzọ bụ ndị ha na ha na-agba ọsọ.","N'ime ndị mmadụ isii a na ndị ha na ha na-agba ọsọ, ndị inyom atọ nọ; otu na-achọ ịbụ onyeisi ala ebe ndị ọzọ bụ ndị ha na ha na-agba ọsọ.",,
+712,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: He contested for presidency three times (2003, 2007 and 2011) before he won in 2015.
+Igbo: . Return only the translated sentence.","Ọ zọrọ ọkwa onyeisiala ugboro atọ (2003, 2007 na 2011) tupu ọ zọta ya n'afọ 2015","O gbara ọsọ ịbụ onyeisi ala ugboro atọ (2003, 2007 na 2011) tupu o merie n'afọ 2015.","O gbara ọsọ ịbụ onyeisi ala ugboro atọ (2003, 2007 na 2011) tupu o merie n'afọ 2015.",,
+734,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Who is Boy Ezekwesili?
+Igbo: . Return only the translated sentence.",Onye bụ Oby Ezekwesili?,Who bụ Boy Ezekwesili?,Who bụ Boy Ezekwesili?,,
+753,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: He was born in 1981
+Igbo: . Return only the translated sentence.",A mụrụ ya n'afọ 1981,A mụrụ ya n'afọ 1981,A mụrụ ya n'afọ 1981,,
+767,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: He was a lecturer at Bayero University, Kano
+Igbo: . Return only the translated sentence.",Ọ kuziburu nkuzi na mahadum Bayero dị na Kano,"Ọ bụ onye nkuzi na Mahadum Bayero, Kano","Ọ bụ onye nkuzi na Mahadum Bayero, Kano",,
+780,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: It's only Uche Nwosu that came for debate organized by BBC Igbo for Imo State governorship candidates. 
+Igbo: . Return only the translated sentence.",Naanị Uche Nwosu bịara nrụrịtaụka BBC igbo mere maka ọkwa gọvanọ n'Owere Imo steeti.,Ọ bụ naanị Uche Nwosu bịara mkparịta ụka BBC Igbo hazigharịrị maka ndị na-asọ mpi ịbụ gọvanọ Steeti Imo.,Ọ bụ naanị Uche Nwosu bịara mkparịta ụka BBC Igbo hazigharịrị maka ndị na-asọ mpi ịbụ gọvanọ Steeti Imo.,,
+885,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Nutrition: Excess fat does not mean that your child is healthy. 
+Igbo: . Return only the translated sentence.",Nutrition: Oke ibu abụghị na ahụ dị nwa gị,Nri: Abụba karịrị akarị apụtaghị na nwa gị nwere ahụike.,Nri: Abụba karịrị akarị apụtaghị na nwa gị nwere ahụike.,,
+933,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Norway won Nigeria with 3-0 in the first half which Nigeria could not get equalize till the final whistle of the competition 
+Igbo: . Return only the translated sentence.",Norway ji ọkpụ atọ merie Naịjirịa mgbe alara ezu m ike bụ nke Naịjirịa enwetaghị ụsa ya rụọ mgbe egbuchiri ya bụ asọmpi.,Norway meriri Naịjirịa 3-0 n'ọkara mbụ nke Naịjirịa enweghị ike ịkụghachi ruo mgbe ụda ọkpọ ikpeazụ nke asọmpi ahụ.,Norway meriri Naịjirịa 3-0 n'ọkara mbụ nke Naịjirịa enweghị ike ịkụghachi ruo mgbe ụda ọkpọ ikpeazụ nke asọmpi ahụ.,,
+971,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: The Ekiti state Police said that it happened and that they have arrested the man through the information they got.
+Igbo: . Return only the translated sentence.","Ndị uweojii Ekiti Steeti kwuru na nke a mere eme, na ha anwụchiela nwoke ahụ site na kepukepu ha nwetere.",Ndị ukwuu Steeti Ekiti kwuru na ọ mere ma ha ejidela nwoke ahụ site na ozi ha nwetara.,Ndị ukwuu Steeti Ekiti kwuru na ọ mere ma ha ejidela nwoke ahụ site na ozi ha nwetara.,,
+992,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: A doctor child trafficker has been arrested. 
+Igbo: . Return only the translated sentence.",Aka akparala dibia na-atụ mgbere ahia ụmụaka,E jidela dọkịta na-ere ụmụ mmadụ.,E jidela dọkịta na-ere ụmụ mmadụ.,,
+1013,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: INEC said that the names of those that registered for 2019 elections are in their computer.
+Igbo: . Return only the translated sentence.",Inec sị na aha ndị niile debere aha na ntuliaka 2019 dị na kọmputa ha.,INEC kwuru na aha ndị debanyere aha maka ntuli aka 2019 nọ n'ime kọmputa ha.,INEC kwuru na aha ndị debanyere aha maka ntuli aka 2019 nọ n'ime kọmputa ha.,,
+1021,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: It is the duty of the collation officers to carry the papers to where they are needed by hand. 
+Igbo: . Return only the translated sentence.",Ndị 'Collation Officer' ka ọ bụ ọrụ ha iburu akwụkwọ ndị a n'aka buga ebe a chọrọ ya.,Ọ bụ ọrụ ndị ọrụ nchikọta ịburu akwụkwọ ahụ n'aka gaa ebe a chọrọ ha.,Ọ bụ ọrụ ndị ọrụ nchikọta ịburu akwụkwọ ahụ n'aka gaa ebe a chọrọ ha.,,
+1036,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: But they can say they have not keyed the result of 2019 election in the server which shows that they have not finished their work.
+Igbo: . Return only the translated sentence.",Mana ha nwere ike ikwu na ha etinyebeghị mpụtara 2019 na ya bụ 'server' nke gosiri na ha arụchabeghị ọrụ ha.,Ma ha nwere ike ịsị na ha ebinyebeghị nsonaazụ ntuli aka 2019 n'ime sava nke na-egosi na ha emechabeghị ọrụ ha.,Ma ha nwere ike ịsị na ha ebinyebeghị nsonaazụ ntuli aka 2019 n'ime sava nke na-egosi na ha emechabeghị ọrụ ha.,,
+1062,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Take very good care of your brain with vine fruit.
+Igbo: . Return only the translated sentence.",Were Mkpụrụ osisi vine leta Ụbụrụisi n'ahụ gị mma,Lekọta ụbụrụ gị nke ọma site na mkpụrụ vine.,Lekọta ụbụrụ gị nke ọma site na mkpụrụ vine.,,
+1089,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: It is up to six years Mikel Obi touched the African cup of Nations. 
+Igbo: . Return only the translated sentence.",O ruola afọ isii Mikel Obi metụrụ Iko Mba Afịrịka aka.,Ọ ruola afọ isii Mikel Obi metụrụ iko African Cup of Nations aka.,Ọ ruola afọ isii Mikel Obi metụrụ iko African Cup of Nations aka.,,
+1137,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: This Buhari's speech has brought a lot of comments from people.
+Igbo: . Return only the translated sentence.",Mana Okwu Buhari a ebutela ọsịsa dị icheiche site n'aka ọtụtụ ndị mmadụ.	 	 ,Okwu Buhari a eweela ọtụtụ nkọwa sitere n'aka ndị mmadụ.,Okwu Buhari a eweela ọtụtụ nkọwa sitere n'aka ndị mmadụ.,,
+1150,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: other citizens of Nigeria said their mind on Twitter
+Igbo: . Return only the translated sentence.",Ụmụafọ Naịjirịa ndị ọzọ kwuru uche na tuwita;,ndị ọzọ bụ ụmụ amaala Naịjirịa kwuru uche ha na Twitter,ndị ọzọ bụ ụmụ amaala Naịjirịa kwuru uche ha na Twitter,,
+1198,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Is bride price important?
+Igbo: . Return only the translated sentence.",Ụgwọ isi nwaanyị ọ dị mkpa taa?,Ọ dị mkpa ịkwụ ụgwọ isi nwanyị?,Ọ dị mkpa ịkwụ ụgwọ isi nwanyị?,,
+1227,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: importance of postnatal care in the Igbo tradition
+Igbo: . Return only the translated sentence.",Uru ọmụgwọ bara n'omenala Igbo,mkpa nlekọta mgbe a mụsịrị nwa dị n'omenala Igbo,mkpa nlekọta mgbe a mụsịrị nwa dị n'omenala Igbo,,
+1249,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Dr. Nkechi Emma-Echiegu a lecturer at Ebonyi state university said it is the tradition.	
+Igbo: . Return only the translated sentence.",Dr Nkechi Emma-Echiegu bụ onye nkuzi na Ebonyi State University kwukwara na ọ bụ omenaala.,"Dr. Nkechi Emma-Echiegu, onye nkuzi na Mahadum Steeti Ebonyi, kwuru na ọ bụ omenala.","Dr. Nkechi Emma-Echiegu, onye nkuzi na Mahadum Steeti Ebonyi, kwuru na ọ bụ omenala.",,
+1263,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: the woman have married her son before.
+Igbo: . Return only the translated sentence.",Nwaanyị a lụbụrụ nwa ya nwoke,nwanyị ahụ aluola nwa ya nwoke mbụ.,nwanyị ahụ aluola nwa ya nwoke mbụ.,,
+1326,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Government shall be taken to court-Icsc.
+Igbo: . Return only the translated sentence.",Anyị ga-akpụpụ gọọmentị n'ụlọ ịkpe - ICSC,A ga-akpọga gọọmentị n'ụlọ ikpe-Icsc.,A ga-akpọga gọọmentị n'ụlọ ikpe-Icsc.,,
+1355,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: Are financial institutions stealing from Nigerian citizens?
+Igbo: . Return only the translated sentence.",Ndị ụlọakụ a na-ezu ụmụ Naịjirịa ohi?,Ụlọ ọrụ ego ọ na-ezuru ụmụ amaala Naịjirịa ohi?,Ụlọ ọrụ ego ọ na-ezuru ụmụ amaala Naịjirịa ohi?,,
+1399,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: here are the end products of cassava.
+Igbo: . Return only the translated sentence.",Lee nri di iche iche esi n'akpụ emepụta,nke a bụ ngwaahịa ikpeazụ nke akpụ.,nke a bụ ngwaahịa ikpeazụ nke akpụ.,,
+1488,3,"You are a translation expert. Translate the following English sentences to Igbo 
+English: codeine, sweet poison
+Igbo: . Return only the translated sentence.","Codeine, ọtọmegbum","codeine, nsi ụtọ","codeine, nsi ụtọ",,

@@ -1,0 +1,1127 @@
+index,prompt_no,prompt,target,raw_output,filtered_output,exact_match
+7,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Carla anapakua faili ya GB 200. Kwa kawaida anaweza kupakua GB 2 kila dakika, lakini akiwa 40% ya upakuaji, Windows hulazimisha kuanza upya ili kupakia visasisho, na huchukua dakika 20. Kisha Carla ni lazima aanze tena kupakua kuanzia mwanzoni. Itamchukua muda gani kupakuafaili hiyo? 
+Step-by-step Answer: ",160,"hili hapa ni jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta kiasi cha faili kilichopakuliwa kabla ya kompyuta kuanza upya.**
+carla alipakua 40% ya faili la gb 200.
+40% ya 200 gb = (40 / 100) * 200 = **80 gb**.
+
+**hatua ya 2: tafuta muda uliotumika kupakua sehemu ya kwanza.**
+kasi ya upakuaji ni gb 2 kwa dakika.
+muda = kiasi kilichopakuliwa / kasi ya upakuaji
+muda = 80 gb / 2 gb/dakika = **dakika 40**.
+
+**hatua ya 3: ongeza muda ambao kompyuta ilitumia kuanza upya.**
+muda wa kompyuta kuanza upya ni **dakika 20**.
+
+**hatua ya 4: tafuta muda wa kupakua faili zima kwa mara ya pili.**
+baada ya kompyuta kuanza upya, carla anaanza kupakua faili zima la gb 200 tangu mwanzo.
+muda = ukubwa wote wa faili / kasi ya upakuaji
+muda = 200 gb / 2 gb/dakika = **dakika 100**.
+
+**hatua ya 5: jumlisha muda wote pamoja ili kupata jawabu la mwisho.**
+jumla ya muda = (muda wa upakuaji wa kwanza) + (muda wa kuanza upya) + (muda wa upakuaji wa pili)
+jumla ya muda = dakika 40 + dakika 20 + dakika 100 = **dakika 160**.
+
+kwa hivyo, itamchukua carla jumla ya **dakika 160** (au saa 2 na dakika 40) kupakua faili hiyo.",40,0.0
+19,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Marissa anatembea masafa marefu ya maili 12. Alitumia saa 1 kutembea maili 4 za kwanza, kisha saa nyingine moja kutembea maili mbili zinazofuata. Iwapo anataka kasi yake ya wastani iwe maili 4 kwa saa, anahitaji kutembea kwa kasi (katika maili kwa saa) gani kwa umbali unaosalia? 
+Step-by-step Answer: ",6,"hapa kuna jinsi ya kutatua swali hili hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya muda anaohitaji marissa kukamilisha safari.**
+tunatumia kanuni ya kasi ya wastani:
+kasi ya wastani = jumla ya umbali / jumla ya muda
+ili kupata muda, tunapanga upya kanuni:
+jumla ya muda = jumla ya umbali / kasi ya wastani
+
+*   jumla ya umbali = maili 12
+*   kasi ya wastani inayolengwa = maili 4 kwa saa
+*   jumla ya muda = maili 12 / maili 4 kwa saa = **saa 3**
+
+hivyo, marissa anahitaji kumaliza safari nzima kwa saa 3.
+
+**hatua ya 2: kokotoa umbali na muda ambao tayari ametumia.**
+*   umbali aliokwisha tembea = maili 4 + maili 2 = **maili 6**
+*   muda aliokwisha tumia = saa 1 + saa 1 = **saa 2**
+
+**hatua ya 3: tafuta umbali na muda uliobaki.**
+*   umbali unaosalia = jumla ya umbali - umbali uliotembea
+    umbali unaosalia = maili 12 - maili 6 = **maili 6**
+*   muda unaosalia = jumla ya muda unaohitajika - muda uliotumika
+    muda unaosalia = saa 3 - saa 2 = **saa 1**
+
+**hatua ya 4: kokotoa kasi anayohitaji kutembea kwa umbali unaosalia.**
+tunatumia kanuni ya kasi:
+kasi = umbali / muda
+
+*   kasi inayohitajika = umbali unaosalia / muda unaosalia
+*   kasi inayohitajika = maili 6 / saa 1
+*   kasi inayohitajika = **maili 6 kwa saa**
+
+**jibu:**
+marissa anahitaji kutembea kwa kasi ya **maili 6 kwa saa** kwa umbali unaosalia ili kufikia lengo lake.",6,1.0
+23,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Mshumaa huyeyuka kwa sentimita 2 kila saa inayowaka. Mshumaa utapungua kwa sentimita ngapi baada ya kuwaka kuanzia saa 7:00 mchana hadi saa 11:00 jioni? 
+Step-by-step Answer: ",8,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya muda ambao mshumaa uliwaka.**
+
+*   muda wa kumaliza kuwaka: saa 11:00 jioni
+*   muda wa kuanza kuwaka: saa 7:00 mchana
+*   ili kupata muda, toa muda wa kuanza kutoka kwenye muda wa kumaliza:
+    saa 11:00 - saa 7:00 = masaa 4
+
+kwa hivyo, mshumaa uliwaka kwa jumla ya masaa 4.
+
+**hatua ya 2: tafuta jumla ya sentimita ambazo mshumaa ulipungua.**
+
+*   kiwango cha kuyeyuka: sentimita 2 kwa saa.
+*   muda uliowaka: masaa 4.
+*   zidisha muda uliowaka na kiwango cha kuyeyuka:
+    masaa 4 × sentimita 2/saa = sentimita 8
+
+**jibu:**
+mshumaa utapungua kwa **sentimita 8**.",8,1.0
+27,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Cynthia hukula kipande kimoja cha aiskrimu kila usiku. Yeye hununua katoni za aiskrimu zilizo na vipande 15 vya aiskrimu kwa kila katoni kwa bei ya $4.00 kwa kila katoni. Baada ya siku 60, atakuwa ametumia pesa ngapi kwenye aiskrimu? 
+Step-by-step Answer: ",16,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta idadi ya jumla ya vipande vya aiskrimu alivyokula kwa siku 60.**
+cynthia anakula kipande 1 cha aiskrimu kila siku. kwa hivyo, kwa siku 60, atakuwa amekula:
+1 (kipande kwa siku) × 60 (siku) = **vipande 60**
+
+**hatua ya 2: tafuta idadi ya katoni za aiskrimu anazohitaji kununua.**
+kila katoni ina vipande 15. ili kujua anahitaji katoni ngapi, gawanya jumla ya vipande kwa idadi ya vipande kwa kila katoni:
+60 (jumla ya vipande) ÷ 15 (vipande kwa katoni) = **katoni 4**
+
+**hatua ya 3: tafuta jumla ya pesa alizotumia.**
+kila katoni inagharimu $4.00. ili kupata gharama yote, zidisha idadi ya katoni kwa bei ya kila katoni:
+4 (katoni) × $4.00 (kwa katoni) = **$16.00**
+
+**jibu:** cynthia atakuwa ametumia **$16.00** kwenye aiskrimu baada ya siku 60.",60,0.0
+32,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John hutunza mbwa 10. Kila mbwa humchukua saa .5 kwa siku kutembeza na kushughulikia. Huwa anatumia saa ngapi kwa wiki kuwatunza mbwa hao? 
+Step-by-step Answer: ",35,"**hatua ya 1: tafuta jumla ya masaa anayotumia kwa siku.**
+idadi ya mbwa ni 10.
+muda kwa kila mbwa ni saa 0.5.
+jumla ya masaa kwa siku = idadi ya mbwa × muda kwa kila mbwa
+10 × 0.5 = masaa 5 kwa siku.
+
+**hatua ya 2: tafuta jumla ya masaa anayotumia kwa wiki.**
+kuna siku 7 katika wiki.
+jumla ya masaa kwa wiki = masaa kwa siku × idadi ya siku katika wiki
+5 × 7 = masaa 35 kwa wiki.
+
+**jibu:**
+john anatumia **masaa 35** kwa wiki kuwatunza mbwa hao.",35,1.0
+44,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Charlie anataka kuuza mishumaa ya nta ya nyuki. Kwa kila pauni ya nta ya nyuki, anaweza kutengeneza mishumaa 10. Pauni moja ya nta ya nyuki na tambi zote zinagharimu $10.00. Akiuza kila mshumaa kwa $2.00 kwa kila moja, jumla ya faida yake akitengeneza na kuuza mishumaa 20 itakuwa ngapi? 
+Step-by-step Answer: ",20,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya gharama ya kutengeneza mishumaa 20.**
+
+*   charlie anatengeneza mishumaa 10 kwa kila pauni 1 ya nta.
+*   ili kutengeneza mishumaa 20, atahitaji: mishumaa 20 / mishumaa 10 kwa pauni = **pauni 2 za nta**.
+*   gharama ya pauni moja ya nta ni $10.00.
+*   jumla ya gharama kwa pauni 2 ni: pauni 2 * $10.00 = **$20.00**.
+
+**hatua ya 2: tafuta jumla ya mapato kutokana na mauzo.**
+
+*   charlie anauza mishumaa 20.
+*   anauza kila mshumaa kwa $2.00.
+*   jumla ya mapato ni: mishumaa 20 * $2.00 = **$40.00**.
+
+**hatua ya 3: tafuta jumla ya faida.**
+
+*   faida huhesabiwa kwa kuchukua jumla ya mapato na kutoa jumla ya gharama.
+*   faida = $40.00 (mapato) - $20.00 (gharama)
+*   faida = **$20.00**
+
+jumla ya faida yake itakuwa **$20.00**.",2000,0.0
+46,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Candice aliweka karatasi 80 zenye vibandiko kwenye pochi lake kabla ya kuondoka kwenda kazini katika duka lake la kahawa. Akiwa njiani, alisimama katika duka na kununua kifurushi cha karatasi zenye Kibandiko; Akiwa kazini, aliweka katarasi moja yenye kibandiko kwenye vikombe 220 tofauti vya kahawa. Iwapo alikuwa amesalia na karatasi 23 zenye vibandiko kwa jumla, karatasi ngapi zenye vibandiko zilikuwa katika kifurushi alichonunua? 
+Step-by-step Answer: ",163,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya karatasi zote za vibandiko alizokuwa nazo kabla ya kuzitumia kazini.**
+
+ili kupata nambari hii, ongeza idadi ya karatasi alizotumia na idadi ya karatasi alizobaki nazo.
+*   karatasi alizotumia: 220
+*   karatasi zilizobaki: 23
+
+`220 + 23 = 243`
+
+kwa hivyo, candice alikuwa na jumla ya karatasi 243 za vibandiko kabla ya kuanza kuzitumia kwenye vikombe vya kahawa.
+
+**hatua ya 2: tafuta idadi ya karatasi za vibandiko zilikuwa katika kifurushi alichonunua.**
+
+jumla ya karatasi 243 inajumuisha karatasi 80 alizoanza nazo na zile alizonunua dukani. ili kupata idadi ya karatasi alizonunua, toa idadi aliyoanza nayo kutoka kwa jumla.
+*   jumla ya karatasi: 243
+*   karatasi alizoanza nazo: 80
+
+`243 - 80 = 163`
+
+**jibu:** kifurushi ambacho candice alinunua kilikuwa na karatasi **163** zenye vibandiko.",163,1.0
+53,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Makanika hutoza viwango tofauti katika kukarabati tairi za malori na magari. Kwa kila tairi ya lori ambayo imekarabatiwa, makanika atatoza $60 na kwa kila tairi ya gari ambayo imekarabatiwa, makanika atatoza $40. Alhamisi, makanika huyo alikarabati tairin 6 za lori na tairi 4 za gari. Ijumaa, makanika huyo alikarabati tairi 12 za gari na hakukarabati tairi zozote za lori. Mapato zaidi ambayo makanika huyo alipata siku ambayo alipata mapato mengi zaidi ni ngapi? 
+Step-by-step Answer: ",40,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: piga hesabu ya mapato ya alhamisi**
+
+*   mapato kutokana na tairi za lori: 6 tairi x $60 kwa kila tairi = $360
+*   mapato kutokana na tairi za gari: 4 tairi x $40 kwa kila tairi = $160
+*   **jumla ya mapato ya alhamisi: $360 + $160 = $520**
+
+**hatua ya 2: piga hesabu ya mapato ya ijumaa**
+
+*   mapato kutokana na tairi za lori: 0 tairi x $60 kwa kila tairi = $0
+*   mapato kutokana na tairi za gari: 12 tairi x $40 kwa kila tairi = $480
+*   **jumla ya mapato ya ijumaa: $0 + $480 = $480**
+
+**hatua ya 3: tafuta tofauti ya mapato**
+
+*   linganisha mapato ya siku zote mbili:
+    *   alhamisi: $520
+    *   ijumaa: $480
+*   siku aliyopata mapato mengi zaidi ni alhamisi.
+*   piga hesabu ya tofauti: $520 (alhamisi) - $480 (ijumaa) = $40
+
+**jibu:**
+mapato zaidi ambayo makanika huyo alipata ni **$40**.",40,1.0
+54,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Dada wa Doubtfire wanaendesha wakielekea nyumbani na watoto 7 wa paka waliochukua kutoka makao ya wanyama katika eneo lao kisha mama yao akawapigia simu kuwa paka wao wawili wa nyumba wamezaa watoto. Anasema kuwa Patchy, paka wa kwanza, ana watoto ambao idadi yao ni mara tatu ya watoto wa paka waliotwaa, huku Trixie, paka mwingine, ana watoto 12. Familia ya Doubtfire sasa ina watoto wangapi wa paka? 
+Step-by-step Answer: ",40,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1:** tambua idadi ya watoto wa paka waliochukuliwa kutoka makao ya wanyama.
+idadi yao ni **7**.
+
+**hatua ya 2:** kokotoa idadi ya watoto wa paka wa patchy. hii ni mara tatu ya idadi ya watoto wa paka waliochukuliwa.
+7 x 3 = **21**
+
+**hatua ya 3:** tambua idadi ya watoto wa paka wa trixie.
+idadi yao ni **12**.
+
+**hatua ya 4:** jumlisha idadi zote za watoto wa paka pamoja.
+7 (waliochukuliwa) + 21 (wa patchy) + 12 (wa trixie) = **40**
+
+**jibu:** familia ya doubtfire sasa ina jumla ya watoto **40** wa paka.",40,1.0
+61,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Janet anamnunulia binti yake bruki. Analipa $500 ya kitambaa cha kuitengeneza na kisha $800 nyingine ya mtengeneza vito wa kuitengeneza. Baada ya hapo, analipa 10% ya hiyo kuiwekea bima. Alilipa pesa ngapi kwa jumla? 
+Step-by-step Answer: ",1430,"step-by-step answer:
+**hatua ya 1: tafuta gharama ya awali ya bruki**
+jumlisha gharama ya kitambaa na gharama ya mtengeneza vito.
+$500 (kitambaa) + $800 (mtengeneza vito) = $1,300
+
+**hatua ya 2: tafuta gharama ya bima**
+bima ni 10% ya gharama ya awali.
+10% ya $1,300 = 0.10 * $1,300 = $130
+
+**hatua ya 3: tafuta jumla ya gharama zote**
+jumlisha gharama ya awali na gharama ya bima.
+$1,300 + $130 = $1,430
+
+**jibu:** janet alilipa **$1,430** kwa jumla.",1430,1.0
+65,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jim hutumia saa 2 kutazama televisheni na kisha kuamua kwenda kitandani na kusoma kitabu kwa nusu ya muda huo. Yeye hufanya hii mara 3 kwa wiki. Huwa anatumia saa ngapi kutazama televisheni na kusoma kitabu kwa wiki 4? 
+Step-by-step Answer: ",36,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta muda anaotumia kusoma kitabu kwa siku.**
+muda wa kutazama televisheni ni saa 2.
+muda wa kusoma kitabu ni nusu ya huo, kwa hivyo:
+saa 2 ÷ 2 = **saa 1**
+
+**hatua ya 2: tafuta jumla ya muda anaotumia kwa siku moja.**
+jumlisha muda wa kutazama televisheni na muda wa kusoma kitabu:
+saa 2 (tv) + saa 1 (kusoma) = **saa 3**
+
+**hatua ya 3: tafuta jumla ya muda anaotumia kwa wiki moja.**
+anarudia shughuli hii mara 3 kwa wiki, kwa hivyo:
+saa 3 kwa siku × siku 3 = **saa 9 kwa wiki**
+
+**hatua ya 4: tafuta jumla ya muda anaotumia kwa wiki 4.**
+zidisha muda wa wiki moja kwa wiki 4:
+saa 9 kwa wiki × wiki 4 = **saa 36**
+
+**jibu:** jim anatumia jumla ya **saa 36** kutazama televisheni na kusoma kitabu kwa wiki 4.",4,0.0
+69,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Bailey huanza kwa kiasi fulani cha pesa. Kisha hupokea marupurupu ya kila wiki ya $5 kwa wiki 8. Mwishoni mwa wiki 8, iwapo ana jumla ya $100, Bailey alianza na pesa ngapi? 
+Step-by-step Answer: ",60,"**hatua ya 1: tafuta jumla ya pesa za marupurupu alizopokea bailey.**
+bailey anapokea $5 kila wiki kwa muda wa wiki 8. ili kupata jumla ya pesa alizopokea, zidisha kiasi cha marupurupu ya kila wiki kwa idadi ya wiki.
+$5/wiki × wiki 8 = $40
+
+**hatua ya 2: toa jumla ya marupurupu kutoka kwa jumla ya pesa alizonazo mwishoni.**
+ili kupata kiasi cha pesa alichoanza nacho, toa jumla ya marupurupu ($40) kutoka kwa jumla ya pesa alizonazo mwishoni ($100).
+$100 (jumla ya mwisho) - $40 (jumla ya marupurupu) = $60
+
+**jibu:**
+bailey alianza na **$60**.",60,1.0
+76,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Cecilia amenunua mtoto mdogo wa umbwa. Kulingana na daktari wake wa wanyama, anahitaji kumlisha mtoto huyo wa mbwa kikombe 1 cha chakula cha mbwa kila siku kwa siku 180 za kwanza. Kisha anahitaji kumlisha mtoto huyo wa mbwa vikombe 2 vya chakula cha mbwa kila siku kwa maisha yake yote. Iwapo mfuko moja wa chakula cha mbwa una vikombe 110, Cecilia atatumia mifuko mingapi ya chakula cha mbwa kwa mwaka wa kwanza? 
+Step-by-step Answer: ",5,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya vikombe vya chakula vitakavyotumika kwa siku 180 za kwanza.**
+mtoto wa mbwa anakula kikombe 1 kwa siku.
+kikombe 1 kwa siku × siku 180 = **vikombe 180**
+
+**hatua ya 2: tafuta idadi ya siku zilizobaki katika mwaka wa kwanza.**
+mwaka mmoja una siku 365.
+siku 365 - siku 180 = **siku 185**
+
+**hatua ya 3: tafuta jumla ya vikombe vya chakula vitakavyotumika kwa siku 185 zilizobaki.**
+kwa siku zilizobaki, mbwa anakula vikombe 2 kwa siku.
+vikombe 2 kwa siku × siku 185 = **vikombe 370**
+
+**hatua ya 4: tafuta jumla ya vikombe vya chakula vitakavyotumika kwa mwaka mzima.**
+jumlisha vikombe kutoka hatua ya 1 na hatua ya 3.
+vikombe 180 + vikombe 370 = **vikombe 550**
+
+**hatua ya 5: tafuta jumla ya mifuko ya chakula itakayotumika.**
+gawanya jumla ya vikombe kwa idadi ya vikombe katika kila mfuko.
+vikombe 550 ÷ vikombe 110 kwa kila mfuko = **mifuko 5**
+
+cecilia atatumia **mifuko 5** ya chakula cha mbwa kwa mwaka wa kwanza.",5,1.0
+81,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Charlie alikuwa na vibandiko 10. Alinunua vibandiko 21 kwenye duka katika jengo la maduka na kupata vibandiko 23 vya siku yake ya kuzaliwa. Kisha Charlie alimpa dadake vibandiko 9 na akatumia 28 kupamba kadi ya salamu. Charlie amesalia na vibandiko vingapi? 
+Step-by-step Answer: ",17,"**hatua ya 1: tafuta jumla ya vibandiko vyote ambavyo charlie alikuwa navyo.**
+anza na idadi ya vibandiko alivyokuwa navyo awali, kisha ongeza vibandiko alivyopata.
+vibandiko vya awali: 10
+vibandiko alivyonunua: + 21
+vibandiko vya siku ya kuzaliwa: + 23
+jumla = 10 + 21 + 23 = 54
+charlie alikuwa na jumla ya vibandiko 54.
+
+**hatua ya 2: tafuta jumla ya vibandiko alivyotumia na kumpa dadake.**
+jumlisha idadi ya vibandiko alivyompa dadake na alivyotumia kupamba kadi.
+vibandiko alivyompa dadake: 9
+vibandiko alivyotumia kupamba: + 28
+jumla ya vilivyotumika = 9 + 28 = 37
+charlie alitumia jumla ya vibandiko 37.
+
+**hatua ya 3: tafuta idadi ya vibandiko vilivyobaki.**
+toa jumla ya vibandiko vilivyotumika kutoka kwa jumla ya vibandiko vyote alivyokuwa navyo.
+jumla ya vibandiko: 54
+jumla ya vilivyotumika: - 37
+vibandiko vilivyobaki = 54 - 37 = 17
+
+**jibu:**
+charlie amesalia na vibandiko **17**.",17,1.0
+83,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Dan anapanda vichaka 3 vya waridi. Kila kichaka cha waridi kina waridi 25. Kila waridi una miiba 8. Kuna miiba mingapi kwa jumla? 
+Step-by-step Answer: ",600,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya idadi ya waridi.**
+ili kupata jumla ya waridi, zidisha idadi ya vichaka kwa idadi ya waridi katika kila kichaka.
+3 (vichaka) × 25 (waridi kwa kila kichaka) = 75 waridi
+
+**hatua ya 2: tafuta jumla ya idadi ya miiba.**
+ili kupata jumla ya miiba, zidisha jumla ya waridi kwa idadi ya miiba kwenye kila waridi.
+75 (waridi) × 8 (miiba kwa kila waridi) = 600 miiba
+
+**jibu:**
+kuna miiba **600** kwa jumla.",600,1.0
+86,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Greg ameweka king'ora kilie mara tatu kwa siku kama kikumbusho. King'ora kikianza kulia, huwa kinaendelea kulia hadi Greg akizime. Mara ya kwanza kilipoanza kulia leo, kililia mara nne. Mara ya pili kilipoanza kulia, kililia mara tatu zaidi ya mara ya kwanza kilipolia. Mara ya tatu kilipolia, kililia nusu ya kilivyolia mara ya pili. King'ora hicho kililia mara ngapi kwa jumla? 
+Step-by-step Answer: ",22,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta idadi ya milio ya mara ya kwanza.**
+king'ora kililia mara 4 mara ya kwanza.
+*   milio ya mara ya kwanza = 4
+
+**hatua ya 2: tafuta idadi ya milio ya mara ya pili.**
+kililia mara tatu zaidi ya mara ya kwanza. hii inamaanisha ni milio ya mara ya kwanza jumlisha na mara tatu ya milio hiyo.
+*   milio ya mara ya pili = 4 + (3 * 4)
+*   milio ya mara ya pili = 4 + 12
+*   milio ya mara ya pili = 16
+
+**hatua ya 3: tafuta idadi ya milio ya mara ya tatu.**
+kililia nusu ya milio ya mara ya pili.
+*   milio ya mara ya tatu = 16 / 2
+*   milio ya mara ya tatu = 8
+
+**hatua ya 4: tafuta jumla ya milio yote.**
+jumlisha milio yote kutoka mara zote tatu.
+*   jumla = milio ya mara ya kwanza + milio ya mara ya pili + milio ya mara ya tatu
+*   jumla = 4 + 16 + 8
+*   jumla = 28
+
+**jibu la mwisho:**
+king'ora hicho kililia mara **28** kwa jumla.",28,0.0
+92,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Emily ana watoto 4 wanaojulikana kama Amy, Jackson, Corey, na James. Ami ana miaka 5 zaidi ya Jackson na miaka 2 mdogo kwa Corey. Iwapo James ana miaka 10 na ni mdogo kwa Corey kwa mwaka 1, Jackson ana umri wa miaka mingapi? 
+Step-by-step Answer: ",4,"jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta umri wa corey**
+tunajua kwamba james ana miaka 10 na ni mdogo kwa corey kwa mwaka 1.
+hii inamaanisha corey ni mzee kuliko james kwa mwaka 1.
+umri wa corey = umri wa james + 1
+umri wa corey = 10 + 1 = miaka 11.
+
+**hatua ya 2: tafuta umri wa amy**
+tunajua kwamba amy ni mdogo kwa corey kwa miaka 2.
+umri wa amy = umri wa corey - 2
+umri wa amy = 11 - 2 = miaka 9.
+
+**hatua ya 3: tafuta umri wa jackson**
+tunajua kwamba amy ana miaka 5 zaidi ya jackson.
+hii inamaanisha jackson ni mdogo kwa amy kwa miaka 5.
+umri wa jackson = umri wa amy - 5
+umri wa jackson = 9 - 5 = miaka 4.
+
+**jibu:** jackson ana umri wa miaka **4**.",4,1.0
+98,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Magari yamejipanga kwenye barabara. Baadhi ya magari hayo yanapita katika dakika 15 za kwanza za trafiki, kisha magari 20 zaidi yanapita katika dakika 15 zinazosalia za trafiki. Magari 5 kutoka kwenye laini yanaondoka kwenye barabara kuu ili yasiendshwe kwenye trafiki hiyo. Ikiwa awali kulikuwa na magari 30 kwenye barabara, ni magari mangapi yalipita trafiki katika dakika 15 za kwanza? 
+Step-by-step Answer: ",5,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: anza na jumla ya magari yote.**
+jumla ya magari yaliyokuwepo awali ni 30.
+
+**hatua ya 2: jumlisha magari ambayo hayakupita katika dakika 15 za kwanza.**
+hii inajumuisha magari yaliyopita katika dakika 15 za pili na yale yaliyoondoka kwenye barabara.
+magari yaliyopita katika dakika 15 za pili = 20
+magari yaliyoondoka kwenye foleni = 5
+jumla = 20 + 5 = 25
+
+**hatua ya 3: toa jumla hiyo kutoka kwa idadi ya magari yote ya awali.**
+ili kupata idadi ya magari yaliyopita katika dakika 15 za kwanza, toa idadi ya magari kutoka hatua ya 2 (25) kutoka kwa jumla ya magari ya awali (30).
+30 - 25 = 5
+
+**jibu:**
+magari **5** yalipita trafiki katika dakika 15 za kwanza.",15,0.0
+109,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kituo cha mafuta katika eneo lako linauza galoni ya mafuta kwa $3.00. Kampuni ya programu inatoa rejesho la fedha la $.20 kwa kila galoni ukiongeza mafuta katika kituo hiki. Mtu akinunua galoni 10 za mafuta, mafuta yao yatakuwa pesa ngapi baada ya tuzo za kurejeshewa pesa? 
+Step-by-step Answer: ",28,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta gharama ya jumla ya mafuta kabla ya rejesho la pesa.**
+bei ya galoni moja ni $3.00.
+idadi ya galoni zilizonunuliwa ni 10.
+gharama ya jumla = bei kwa galoni × idadi ya galoni
+$3.00 × 10 = $30.00
+
+**hatua ya 2: tafuta jumla ya pesa itakayorejeshwa.**
+rejesho kwa kila galoni ni $0.20.
+idadi ya galoni zilizonunuliwa ni 10.
+jumla ya rejesho = rejesho kwa galoni × idadi ya galoni
+$0.20 × 10 = $2.00
+
+**hatua ya 3: punguza rejesho la pesa kutoka kwa gharama ya jumla ili kupata bei ya mwisho.**
+gharama ya jumla ni $30.00.
+jumla ya rejesho ni $2.00.
+bei ya mwisho = gharama ya jumla - jumla ya rejesho
+$30.00 - $2.00 = $28.00
+
+**jibu:** baada ya tuzo za kurejeshewa pesa, mafuta yatagharimu **$28.00**.",2800,0.0
+118,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Afisa wa forodha katika bandari kuu ya ukaguzi wa SeaSide alihesabu kontena 2 za magari yaliyotolewa nje ya nchi, kila kontena ikiwa na magari 5 ndani yake. Siku iliyofuata, kontena zaidi zililetwa, na jumla ya idadi ya magari katika bandari hiyo ilikuwa 30. Piga hesabu ya idadi ya kontena ambazo zilinunuliwa kutoka nje ya nchi siku ya pili, ukichukulia kuwa kontena zote zilikuwa na magari 5. 
+Step-by-step Answer: ",4,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: piga hesabu ya idadi ya magari yaliyokuwepo siku ya kwanza.**
+idadi ya kontena siku ya kwanza ilikuwa 2, na kila kontena lilikuwa na magari 5.
+2 (kontena) × 5 (magari kwa kila kontena) = magari 10
+
+**hatua ya 2: tafuta idadi ya magari yaliyoletwa siku ya pili.**
+jumla ya magari yote baada ya siku ya pili ilikuwa 30. toa idadi ya magari ya siku ya kwanza kutoka kwa jumla hii.
+30 (jumla ya magari) - 10 (magari ya siku ya kwanza) = magari 20
+
+**hatua ya 3: piga hesabu ya idadi ya kontena zilizofika siku ya pili.**
+magari 20 yaliletwa siku ya pili, na kila kontena lilikuwa na magari 5. gawanya idadi ya magari kwa idadi ya magari kwa kila kontena.
+20 (magari) ÷ 5 (magari kwa kila kontena) = **kontena 4**
+
+**jibu:** idadi ya kontena zilizopokelewa kutoka nje ya nchi siku ya pili ni **4**.",4,1.0
+123,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Rosie anaweza kukimbia maili 10 kwa saa kwa saa 3 mfululizo. Baada ya hapo, atakimbia maili 5 kwa saa. Anaweza kukimbia maili ngapi kwa saa 7? 
+Step-by-step Answer: ",50,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta umbali ambao rosie anakimbia kwa saa 3 za kwanza.**
+*   kasi yake ni maili 10 kwa saa.
+*   anakimbia kwa saa 3.
+*   umbali = kasi × muda
+*   umbali = maili 10 × 3 = **maili 30**
+
+**hatua ya 2: tafuta muda uliobaki wa kukimbia.**
+*   jumla ya muda wa kukimbia ni saa 7.
+*   ameshakimbia kwa saa 3.
+*   muda uliobaki = jumla ya muda - muda uliotumika
+*   muda uliobaki = saa 7 - saa 3 = **saa 4**
+
+**hatua ya 3: tafuta umbali anaokimbia kwa muda uliobaki.**
+*   kasi yake mpya ni maili 5 kwa saa.
+*   anakimbia kwa saa 4 zilizobaki.
+*   umbali = kasi × muda
+*   umbali = maili 5 × 4 = **maili 20**
+
+**hatua ya 4: jumlisha umbali wote.**
+*   umbali wa kwanza + umbali wa pili = jumla ya umbali
+*   maili 30 + maili 20 = **maili 50**
+
+**jibu:** rosie anaweza kukimbia **maili 50** kwa saa 7.",7,0.0
+125,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Julia alikuwa anaandaa sherehe ya chakula cha jioni katika nyumba yake, ambapo alikuwa amelenga kupakulia watu mchuzi. Aligundua kuwa vijiko vyake vya plastiki vilikuwa vimeisha, hivyo alinunua kifurushi cha vijiko vipya. Baadaye, mume wake pia alinunua kifurushi cha vijiko 5 vipya na akapatia Julia. Wakati Julia alikuwa anaandaa mchuzi, alitumia vijiko vitatu kati ya vijiko vyote kuonja mchuzi wake. Baadaye, alipoenda kuandaa meza, alikuwa na jumla ya vijiko 12. Vijiko vingapi vilikuwa katika kifurushi ambacho Julia alinunua? 
+Step-by-step Answer: ",10,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: anza na idadi ya mwisho ya vijiko.**
+julia alibakiwa na jumla ya vijiko 12.
+
+**hatua ya 2: ongeza vijiko alivyotumia kuonja mchuzi.**
+kabla ya kubakiwa na vijiko 12, alikuwa ametumia vijiko 3. ili kupata idadi kamili ya vijiko alivyokuwa navyo kabla ya kutumia, tunajumlisha:
+12 + 3 = vijiko 15
+
+**hatua ya 3: toa vijiko ambavyo mume wake alinunua.**
+jumla ya vijiko 15 inajumuisha vile vilivyonunuliwa na julia na vile 5 vilivyonunuliwa na mume wake. ili kupata idadi ya vijiko kwenye kifurushi cha julia pekee, tunatoa vijiko 5 vya mume wake:
+15 - 5 = vijiko 10
+
+**jibu:**
+kifurushi ambacho julia alinunua kilikuwa na vijiko **10**.",10,1.0
+130,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Nissa anaajiri wafanyakazi 60 wa kimsimu kucheza mchezo wa elvu katika kijiji cha Santa cha idara ya duka lake. Theluthi moja yao wanaondoka baada ya watoto kuwatapikia, kisha 10 kati ya waliosalia wanaondoka baada ya watoto kuwapiga teke. Wangapi wamesalia? 
+Step-by-step Answer: ",30,"**hatua ya 1:** tafuta idadi ya wafanyakazi walioondoka kwanza. hii ni theluthi moja (1/3) ya jumla ya wafanyakazi 60.
+60 ÷ 3 = 20
+wafanyakazi 20 waliondoka.
+
+**hatua ya 2:** tafuta idadi ya wafanyakazi waliobaki baada ya kundi la kwanza kuondoka.
+60 - 20 = 40
+wafanyakazi 40 walibaki.
+
+**hatua ya 3:** kutoka kwa wafanyakazi 40 waliobaki, wengine 10 waliondoka.
+40 - 10 = 30
+
+**jibu:** wafanyakazi 30 wamesalia.",30,1.0
+131,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Matumizi ya Joseph mwezi wa Mei yalikuwa $500. Mwezi wa Juni, matumizi yake yalipungua kwa $60. Jumla ya matumizi yake kwa miezi hiyo miwili ilikuwa ngapi? 
+Step-by-step Answer: ",940,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta matumizi ya mwezi wa juni.**
+*   matumizi ya mwezi wa mei yalikuwa $500.
+*   matumizi yalipungua kwa $60 mwezi wa juni.
+*   kwa hivyo, matumizi ya juni ni: $500 - $60 = $440.
+
+**hatua ya 2: jumlisha matumizi ya miezi yote miwili.**
+*   matumizi ya mei = $500
+*   matumizi ya juni = $440
+*   jumla ya matumizi = matumizi ya mei + matumizi ya juni
+*   jumla = $500 + $440 = $940.
+
+**jibu:**
+jumla ya matumizi yake kwa miezi hiyo miwili ilikuwa **$940**.",940,1.0
+133,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jumatatu, Walt alitembea maili 4. Jumanne, alitembea mara 6 zaidi ya maili alizotembea Jumatatu. Jumla ya maili alizotembea Jumatatu hadi Jumatano zilikuwa maili 41. Alitembea maili ngapi siku ya Jumatano? 
+Step-by-step Answer: ",13,"**hatua ya 1: tafuta umbali alioutembea jumanne.**
+walt alitembea mara 6 zaidi ya maili alizotembea jumatatu.
+maili 4 (jumatatu) × 6 = maili 24 (jumanne)
+
+**hatua ya 2: jumlisha umbali wa jumatatu na jumanne.**
+jumlisha maili alizotembea siku ya jumatatu na jumanne ili kupata jumla ya siku hizo mbili.
+maili 4 (jumatatu) + maili 24 (jumanne) = maili 28
+
+**hatua ya 3: tafuta umbali alioutembea jumatano.**
+toa jumla ya maili za jumatatu na jumanne kutoka kwa jumla kuu ya maili zote alizotembea.
+maili 41 (jumla ya siku tatu) - maili 28 (jumla ya jumatatu na jumanne) = maili 13
+
+**jibu:**
+walt alitembea **maili 13** siku ya jumatano.",13,1.0
+134,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Tom huoshewa gari mara 4 kwa mwezi. Ikiwa kila akioshewa gari yeye hulipa $15, huwa analipa pesa ngapi kwa mwaka kuoshewa gari? 
+Step-by-step Answer: ",720,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta gharama ya kuosha gari kwa mwezi.**
+ikiwa tom anaosha gari mara 4 kwa mwezi na kila mara anatumia $15, basi gharama ya mwezi ni:
+4 (mara) × $15 (gharama kwa kila kuosha) = $60 kwa mwezi.
+
+**hatua ya 2: tafuta gharama ya kuosha gari kwa mwaka.**
+mwaka una miezi 12. kwa hivyo, ili kupata gharama ya mwaka mzima, tunazidisha gharama ya mwezi kwa idadi ya miezi katika mwaka:
+$60 (gharama kwa mwezi) × 12 (miezi) = $720 kwa mwaka.
+
+**jibu:**
+tom hulipa **$720** kwa mwaka kuoshewa gari.",720,1.0
+135,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Bobby rafikiye Brian ana michezo ya video ambayo ni kidogo na 5 kwa mara 3 ya michezo ya video ya Brian. Ikiwa Bria ana michezo 20 ya video lakini alipoteza 5 kabla ya ulinganisho kufanywa, Bobby ana michezo mingapi ya video? 
+Step-by-step Answer: ",40,"jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta idadi ya michezo ya video ambayo brian anayo sasa.**
+brian alianza na michezo 20 lakini akapoteza 5.
+20 - 5 = 15
+kwa hivyo, brian ana michezo 15 ya video wakati ulinganisho unafanywa.
+
+**hatua ya 2: zidisha idadi ya michezo ya brian kwa 3.**
+swali linasema idadi ya michezo ya bobby inahusiana na ""mara 3 ya michezo ya video ya brian"".
+15 * 3 = 45
+
+**hatua ya 3: punguza 5 kutoka kwa matokeo hayo.**
+swali linasema bobby ana michezo ambayo ni ""kidogo na 5"" kuliko nambari hiyo.
+45 - 5 = 40
+
+**jibu:**
+bobby ana michezo 40 ya video.",40,1.0
+136,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kuna vifarasi 27 waliosalia duniani. Theluthi moja yao wapo katika Nyanda za Juu za Uskoti. Theluthi mbili ya vifaransi wa Uskoti ni wa kike. Kuna vifarasi wangapi wa kike wa Uskoti? 
+Step-by-step Answer: ",6,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta idadi ya vifarasi waliopo uskoti.**
+chukua jumla ya vifarasi wote (27) na utafute theluthi moja (1/3) ya idadi hiyo.
+27 × (1/3) = 9
+kuna vifarasi 9 waliopo katika nyanda za juu za uskoti.
+
+**hatua ya 2: tafuta idadi ya vifarasi wa kike nchini uskoti.**
+chukua idadi ya vifarasi wa uskoti (9) na utafute theluthi mbili (2/3) ya idadi hiyo.
+9 × (2/3) = 6
+
+**jibu:** kuna vifarasi **6** wa kike wa uskoti.",6,1.0
+143,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John hununua maziwa kwa dola 2, mayai kwa dola 3, balbu za mataa kwa dola 3, vikombe kwa dola 3, na mitego ya mende kwa dola 4. Ikiwa kuna 10% ya ushuru kwa bidhaa zote zisizo za chakula, jumla ya gharama ilikuwa ngapi. 
+Step-by-step Answer: ",16,"**hatua kwa hatua:**
+
+**hatua ya 1: tafuta gharama ya bidhaa za chakula.**
+bidhaa za chakula ni maziwa na mayai.
+$2 (maziwa) + $3 (mayai) = $5
+
+**hatua ya 2: tafuta gharama ya bidhaa zisizo za chakula.**
+bidhaa zisizo za chakula ni balbu za mataa, vikombe, na mitego ya mende.
+$3 (balbu za mataa) + $3 (vikombe) + $4 (mitego ya mende) = $10
+
+**hatua ya 3: kokotoa kiasi cha ushuru.**
+ushuru ni 10% ya gharama ya bidhaa zisizo za chakula.
+10% ya $10 = 0.10 * $10 = $1
+
+**hatua ya 4: jumlisha gharama zote ili kupata jumla ya mwisho.**
+jumlisha gharama ya chakula, gharama ya zisizo za chakula, na ushuru.
+$5 (chakula) + $10 (zisizo za chakula) + $1 (ushuru) = $16
+
+**jibu:**
+jumla ya gharama ilikuwa **$16**.",16,1.0
+152,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Carl ananunua vifurushi kumi vya biskuti. Kila kifurushi cha biskuti kina biskuti sita ndani yake. Kila biskuti inagharimu $0.10. Carl atarudushiwa pesa ngapi iwapo atalipa kwa kutumia noti ya $10? 
+Step-by-step Answer: ",4,"hatua ya 1: tafuta idadi kamili ya biskuti.
+carl ananunua vifurushi 10, na kila kifurushi kina biskuti 6.
+10 (vifurushi) × 6 (biskuti kwa kila kifurushi) = biskuti 60.
+
+hatua ya 2: tafuta gharama ya jumla ya biskuti zote.
+kila biskuti inagharimu $0.10.
+60 (biskuti) × $0.10 (gharama ya biskuti moja) = $6.00.
+
+hatua ya 3: tafuta kiasi cha pesa atakachorudishiwa.
+carl analipa kwa noti ya $10, na gharama ya jumla ni $6.00.
+$10.00 (pesa alizolipa) - $6.00 (gharama ya jumla) = $4.00.
+
+jibu: carl atarudushiwa **$4.00**.",400,0.0
+155,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Bill huoka skonzi 300, kroisanti 120 za chokoleti, na bageti 60 kila siku. Kila skonzi ina urefu wa inchi 4, kila kroisanti ina urefu wa inchi 6, na kila bageti ina urefu wa futi mbili. Bill akiunganisha bidhaa hizo zote kwa mstari moja, mstari huo utakuwa na urefu wa futi ngapi? 
+Step-by-step Answer: ",280,"**hatua kwa hatua:**
+
+**hatua ya 1: tafuta urefu wote wa skonzi kwa inchi.**
+kuna skonzi 300, na kila moja ina urefu wa inchi 4.
+300 × inchi 4 = **inchi 1200**
+
+**hatua ya 2: tafuta urefu wote wa kroisanti kwa inchi.**
+kuna kroisanti 120, na kila moja ina urefu wa inchi 6.
+120 × inchi 6 = **inchi 720**
+
+**hatua ya 3: tafuta urefu wote wa bageti kwa futi.**
+kuna bageti 60, na kila moja ina urefu wa futi 2.
+60 × futi 2 = **futi 120**
+
+**hatua ya 4: badilisha urefu wa skonzi na kroisanti kutoka inchi kwenda futi.**
+tunajua kwamba futi 1 = inchi 12.
+*   **skonzi:** inchi 1200 ÷ 12 = **futi 100**
+*   **kroisanti:** inchi 720 ÷ 12 = **futi 60**
+
+**hatua ya 5: jumlisha urefu wote pamoja ili kupata urefu wa jumla.**
+jumlisha urefu wa skonzi, kroisanti, na bageti.
+futi 100 (skonzi) + futi 60 (kroisanti) + futi 120 (bageti) = **futi 280**
+
+**jibu:** mstari huo utakuwa na urefu wa **futi 280**.",280,1.0
+157,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Blake na Kelly wanashindana ili anayeweza kukimbia zaidi kwa dakika 15. Wameamua kushindana katika uwanja wa kandanda ulio na urefu wa yadi 100. Blake anakimbia kwenda na kurudi mara 15. Kelly anakimbia kwenda na kurudi mara moja, na kisha anaamua kuwa hataki kukimbia kando ya Blake, hivyo anaanza kukimbia kwenda kwa mstari wa yadi 40 kwenda na kurudi. Anafanya hii mara 34. Mshindi alikimbia umbali gani zaidi ya aliyeshindwa? 
+Step-by-step Answer: ",80,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya umbali aliokimbia blake.**
+*   uwanja una urefu wa yadi 100. kukimbia ""kwenda na kurudi"" ni mara mbili ya urefu huo.
+*   safari moja ya blake = yadi 100 (kwenda) + yadi 100 (kurudi) = yadi 200.
+*   blake alifanya hivi mara 15.
+*   jumla ya umbali wa blake = yadi 200 × 15 = **yadi 3000**.
+
+**hatua ya 2: tafuta jumla ya umbali aliokimbia kelly.**
+*   umbali wa kelly umegawanywa katika sehemu mbili.
+*   **sehemu ya kwanza:** alikimbia kwenda na kurudi mara moja kwenye uwanja wa yadi 100.
+    *   umbali = yadi 100 × 2 = yadi 200.
+*   **sehemu ya pili:** alikimbia kwenda na kurudi kwenye mstari wa yadi 40. safari moja ni yadi 40 × 2 = yadi 80.
+    *   alifanya hivi mara 34.
+    *   umbali = yadi 80 × 34 = yadi 2720.
+*   jumla ya umbali wa kelly = umbali wa sehemu ya kwanza + umbali wa sehemu ya pili.
+*   jumla ya umbali wa kelly = yadi 200 + yadi 2720 = **yadi 2920**.
+
+**hatua ya 3: linganisha umbali na utafute tofauti.**
+*   umbali wa blake = yadi 3000
+*   umbali wa kelly = yadi 2920
+*   blake alikimbia umbali mrefu zaidi, kwa hivyo yeye ndiye mshindi.
+*   tofauti ya umbali = umbali wa blake - umbali wa kelly
+*   tofauti = yadi 3000 - yadi 2920 = **yadi 80**.
+
+**jibu la mwisho:**
+mshindi alikimbia **yadi 80** zaidi ya aliyeshindwa.",80,1.0
+161,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Anakin na Locsin walienda kwenye ufuo leo. Anakin alishika pweza 10, farasi-maji 6, na juhabahari 3. Huku Locsin alishika pweza 5 chache zaidi ya wa Anakin, farasi-maji 3 chache zaidi ya wa Anakin, na juhubahari 2 zaidi ya wa Anakin. Wote wawili waliweza kushika samaki wangapi kwa jumla? 
+Step-by-step Answer: ",32,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya viumbe vya baharini vya anakin.**
+anakin alishika pweza 10, farasi-maji 6, na juhabahari 3.
+10 + 6 + 3 = 19
+*anakin alishika viumbe 19 vya baharini.*
+
+**hatua ya 2: tafuta idadi ya kila kiumbe ambacho locsin alishika.**
+*   **pweza:** alishika 5 chache zaidi ya anakin.
+    10 - 5 = 5 pweza
+*   **farasi-maji:** alishika 3 chache zaidi ya anakin.
+    6 - 3 = 3 farasi-maji
+*   **juhabahari:** alishika 2 zaidi ya anakin.
+    3 + 2 = 5 juhabahari
+
+**hatua ya 3: tafuta jumla ya viumbe vya baharini vya locsin.**
+jumlisha viumbe vyote ambavyo locsin alishika.
+5 + 3 + 5 = 13
+*locsin alishika viumbe 13 vya baharini.*
+
+**hatua ya 4: tafuta jumla kuu.**
+jumlisha idadi ya viumbe vya anakin na vya locsin.
+19 (vya anakin) + 13 (vya locsin) = 32
+
+**jibu la mwisho:**
+wote wawili waliweza kushika viumbe vya baharini **32** kwa jumla.",32,1.0
+165,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Kwa ajili ya siku yake ya kuzaliwa ya 30, Elvira alichagua kompyuta mpya iliyo na vifaa zaidi kama zawadi. Ana bajeti ya yuro 1500 aliyochangiwa na familia yake nzima na anadhani kuwa ataweza kubakisha pesa kiasi ya kununua nguo. Anaenda kwenye duka la kompyuta na kuchagua mashine inayogharimu yuro 1090 iliyo na skrini, kibodi na kipanya. Pia anachukua kitambazi kwa yuro 157, kichapishaji cha santuri kwa yuro 74 na kichapishaji kwa yuro 102. Atakuwa amesalia na pesa ngapi za kununua nguo yake? 
+Step-by-step Answer: ",77,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya gharama za vitu vyote alivyonunua.**
+kwanza, tunajumlisha bei ya kila kitu ambacho elvira alinunua.
+*   kompyuta: yuro 1090
+*   kitambazi: yuro 157
+*   kichapishaji cha santuri: yuro 74
+*   kichapishaji: yuro 102
+
+jumla ya gharama = 1090 + 157 + 74 + 102
+jumla ya gharama = **yuro 1423**
+
+**hatua ya 2: toa jumla ya gharama kutoka kwa bajeti yake.**
+sasa, tunatoa jumla ya matumizi kutoka kwa pesa alizokuwa nazo (bajeti).
+*   bajeti ya elvira: yuro 1500
+*   jumla ya gharama: yuro 1423
+
+pesa zilizobaki = bajeti - jumla ya gharama
+pesa zilizobaki = 1500 - 1423
+pesa zilizobaki = **yuro 77**
+
+**jibu:**
+elvira atakuwa amesalia na **yuro 77** za kununua nguo yake.",77,1.0
+169,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Pancho hutembea maili 20 kwa siku. Isipokuwa siku za wikendi ambapo huwa anatembea maili 10. Huwa anatembea maili ngapi kwa jumla kwa wiki? 
+Step-by-step Answer: ",120,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta idadi ya maili anazotembea wakati wa siku za kazi.**
+kuna siku 5 za kazi katika wiki (jumatatu hadi ijumaa).
+maili 20 kwa siku × siku 5 = **maili 100**
+
+**hatua ya 2: tafuta idadi ya maili anazotembea wakati wa wikendi.**
+kuna siku 2 za wikendi katika wiki (jumamosi na jumapili).
+maili 10 kwa siku × siku 2 = **maili 20**
+
+**hatua ya 3: jumlisha maili zote pamoja.**
+jumlisha maili za siku za kazi na maili za wikendi.
+maili 100 + maili 20 = **maili 120**
+
+**jibu:** pancho hutembea jumla ya **maili 120** kwa wiki.",120,1.0
+174,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Billy anamenya na kukata viazi akiwa anajiandaa kutengeneza saladi ya viazi kwa ajili ya nyama choma ya mkutano wa familia yake kubwa. Ni tukio kubwa, hivyo ana viazi 60 vya kushughulikia. Viazi vina ukubwa ambao takriban unatoshana, hivyo inachukua karibu muda swa kumenya na kukata kila kimoja. Inamchukua Billy dakika moja na nusu kumenya viazi, lakini sekunde 5 pekee kukikata. Itamchukua Billy muda gani kukamilisha kuandaa viazi hivyo? 
+Step-by-step Answer: ",95,"hili ni jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta muda unaotumika kushughulikia kiazi kimoja.**
+
+kwanza, tunahitaji kujumlisha muda wa kumenya na kukata kiazi kimoja. ili kufanya hivyo, ni lazima tuweke vipimo vya muda katika mfumo mmoja (sekunde).
+
+*   muda wa kumenya kiazi kimoja: dakika 1 na nusu = sekunde 90 (kwa sababu dakika 1 = sekunde 60, na nusu dakika = sekunde 30. hivyo, 60 + 30 = 90).
+*   muda wa kukata kiazi kimoja: sekunde 5.
+*   jumla ya muda kwa kiazi kimoja: sekunde 90 + sekunde 5 = **sekunde 95**.
+
+**hatua ya 2: tafuta jumla ya muda wa kuandaa viazi vyote 60.**
+
+sasa, zidisha muda unaotumika kwa kiazi kimoja na idadi yote ya viazi.
+
+*   jumla ya muda = muda kwa kiazi kimoja × idadi ya viazi
+*   jumla ya muda = sekunde 95 × viazi 60 = **sekunde 5700**.
+
+**hatua ya 3: badilisha jumla ya muda kuwa katika dakika na saa.**
+
+jibu la sekunde 5700 ni sahihi, lakini ni rahisi kulielewa likiwa katika dakika au masaa.
+
+*   kubadilisha kuwa dakika: gawanya jumla ya sekunde kwa 60 (kwa sababu kuna sekunde 60 katika dakika 1).
+    *   5700 ÷ 60 = **dakika 95**.
+*   kubadilisha kuwa masaa na dakika: dakika 95 ni sawa na dakika 60 (saa 1) pamoja na dakika 35 zilizobaki.
+    *   hivyo, dakika 95 = **saa 1 na dakika 35**.
+
+**jibu la mwisho:**
+
+itamchukua billy **saa 1 na dakika 35** kukamilisha kuandaa viazi hivyo.",35,0.0
+184,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Jerry anacheza dadu yenye pande sita. Ana uwezekano mgani mkubwa zaidi (katika asilimia) kuwa atabingirisha nambari kubwa kwa 3 zaidi ya kubingirisha nambari mbili za zushfwa mara mbili mfululizo? 
+Step-by-step Answer: ",25,"huu ni uchanganuzi na jibu la swali hilo kwa hatua kwa hatua.
+
+**hatua ya 1: tafuta uwezekano wa kubingirisha nambari kubwa kuliko 3.**
+*   dadu ya kawaida ina pande sita zenye nambari {1, 2, 3, 4, 5, 6}. haya ni jumla ya matokeo yote yanayowezekana.
+*   nambari ambazo ni kubwa kuliko 3 ni {4, 5, 6}. kuna matokeo 3 yanayofaa.
+*   uwezekano huhesabiwa kama (matokeo yanayofaa) / (jumla ya matokeo).
+*   uwezekano = 3 / 6 = 1/2.
+*   kubadilisha kuwa asilimia: (1/2) * 100 = **50%**.
+
+**hatua ya 2: tafuta uwezekano wa kubingirisha nambari mbili za zushfwa mfululizo.**
+*   nambari za zushfwa (even numbers) kwenye dadu ni {2, 4, 6}. kuna matokeo 3 yanayofaa kati ya 6.
+*   uwezekano wa kubingirisha nambari ya zushfwa katika mbingirisho mmoja ni 3/6 = 1/2.
+*   kwa kuwa anabingirisha mara mbili mfululizo, tunazidisha uwezekano wa kila tukio:
+    *   (uwezekano wa mbingirisho wa kwanza) * (uwezekano wa mbingirisho wa pili)
+    *   (1/2) * (1/2) = 1/4.
+*   kubadilisha kuwa asilimia: (1/4) * 100 = **25%**.
+
+**hatua ya 3: linganisha uwezekano wote wawili.**
+*   uwezekano wa kubingirisha nambari kubwa kuliko 3 ni 50%.
+*   uwezekano wa kubingirisha nambari mbili za zushfwa mfululizo ni 25%.
+*   ukilinganisha 50% na 25%, uwezekano mkubwa zaidi ni 50%.
+
+**jibu:**
+uwezekano mkubwa zaidi ni **50%**.",50,0.0
+194,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Violetta anataka kununua krayoni mpya. Anahitaji ziwe za rangi 5 tofauti na akawa tayari na $20 kufanya ununuzi huu. Bei ya krayoni moja ni $2. Atarudishiwa salio la pesa ngapi? 
+Step-by-step Answer: ",10,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta gharama ya jumla ya krayoni.**
+violetta anahitaji kununua krayoni 5. bei ya kila krayoni ni $2.
+ili kupata gharama yote, zidisha idadi ya krayoni kwa bei ya krayoni moja.
+5 (krayoni) × $2 (bei ya moja) = $10
+
+**hatua ya 2: tafuta salio la pesa.**
+violetta alikuwa na $20. alitumia $10 kununua krayoni.
+ili kupata salio, toa gharama ya jumla kutoka kwa kiasi cha pesa alichokuwa nacho.
+$20 - $10 = $10
+
+**jibu:**
+violetta atarudishiwa salio la **$10**.",10,1.0
+196,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Pauni 200 za karoti zinafaa kusambazwa kwa mikahawa 40 katika jiji fulani. Kila mkahawa unafaa kupokea pauni 2 za karoti. Pauni ngapi za karoti hazitatumika? 
+Step-by-step Answer: ",120,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya karoti zitakazotumika.**
+zidisha idadi ya mikahawa kwa kiasi cha karoti ambacho kila mkahawa utapokea.
+mikahawa 40 × pauni 2 za karoti = pauni 80
+
+**hatua ya 2: tafuta kiasi cha karoti ambacho hakitatumika.**
+toa jumla ya karoti zilizotumika (kutoka hatua ya 1) kutoka kwa jumla ya karoti zilizopo.
+pauni 200 - pauni 80 = pauni 120
+
+**jibu:** pauni **120** za karoti hazitatumika.",120,1.0
+198,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Elaine awali alikuwa na kadi 20 za Pokemon. Baada ya mwezi, alikusanya mara tatu zaidi ya idadi hiyo. Katika mwezi wa pili, kadi alizokusanya zilikuwa chache kwa kadi alizokusanya mwezi wa kwanza na 20. Mwezi wa tatu, alikusanya mara mbili ya jumla ya kadi za pokemon alizokusanya mwezi wa kwanza na wa pili. Kwa sasa ana jumla ya kadi ngapi za pokemon? 
+Step-by-step Answer: ",320,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: idadi ya kadi za awali**
+elaine alianza na kadi 20.
+*   **kadi za awali = 20**
+
+**hatua ya 2: kadi zilizokusanywa mwezi wa kwanza**
+alikusanya mara tatu ya idadi ya kadi za awali.
+*   20 (kadi za awali) * 3 = 60
+*   **kadi za mwezi wa kwanza = 60**
+
+**hatua ya 3: kadi zilizokusanywa mwezi wa pili**
+alikusanya kadi ambazo ni chache kwa 20 kuliko alizokusanya mwezi wa kwanza.
+*   60 (kadi za mwezi wa kwanza) - 20 = 40
+*   **kadi za mwezi wa pili = 40**
+
+**hatua ya 4: kadi zilizokusanywa mwezi wa tatu**
+alikusanya mara mbili ya jumla ya kadi za mwezi wa kwanza na wa pili.
+*   kwanza, jumlisha kadi za mwezi wa kwanza na wa pili: 60 + 40 = 100
+*   kisha, zidisha jumla hiyo kwa mbili: 100 * 2 = 200
+*   **kadi za mwezi wa tatu = 200**
+
+**hatua ya 5: jumla ya kadi zote**
+jumlisha kadi zote alizokuwa nazo na alizokusanya.
+*   20 (awali) + 60 (mwezi wa 1) + 40 (mwezi wa 2) + 200 (mwezi wa 3) = 320
+
+**jibu la mwisho:**
+elaine sasa ana jumla ya kadi **320** za pokemon.",320,1.0
+202,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Josie anapanda zabibu kwenye shamba lake la ekari 10. Kila ekari huzalisha tani 5 za zabibu kila mwaka, na kila tani ya zabibu hutengeneza mitungi 2 ya divai. Shamba lake huzalisha mitungi mingapi ya mvinyo kwa mwaka? 
+Step-by-step Answer: ",100,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya tani za zabibu zinazozalishwa.**
+ili kupata jumla ya tani, zidisha idadi ya ekari kwa kiasi cha tani kinachozalishwa kwa kila ekari.
+
+*   ekari 10 (ukubwa wa shamba)
+*   tani 5 (zinazozalishwa kwa kila ekari)
+
+10 ekari × tani 5/ekari = **tani 50 za zabibu**
+
+**hatua ya 2: tafuta jumla ya mitungi ya divai inayotengenezwa.**
+sasa, zidisha jumla ya tani za zabibu kwa idadi ya mitungi ya divai inayotengenezwa kwa kila tani.
+
+*   tani 50 za zabibu (jumla ya uzalishaji)
+*   mitungi 2 ya divai (inayotengenezwa kwa kila tani)
+
+tani 50 × mitungi 2/tani = **mitungi 100 ya divai**
+
+**jibu:** shamba la josie huzalisha **mitungi 100** ya mvinyo kwa mwaka.",100,1.0
+204,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Janet alikuwa na kalamu 22 za kijani na kalamu 10 za manjano. Kisha alinunua mifuko 6 ya kalamu za buluu na mifuko 2 ya kalamu nyekundu. Kulikuwa na kalamu 9 katika kila mfuko wa buluu na kalamu 6 katika kila mfuko wa kalamu nyekundu. Sasa Janet ana kalamu ngapi kwa jumla? 
+Step-by-step Answer: ",98,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya kalamu za buluu.**
+janet alinunua mifuko 6 ya kalamu za buluu, na kila mfuko ulikuwa na kalamu 9.
+6 (mifuko) × 9 (kalamu kwa kila mfuko) = **kalamu 54 za buluu**
+
+**hatua ya 2: tafuta jumla ya kalamu nyekundu.**
+pia alinunua mifuko 2 ya kalamu nyekundu, na kila mfuko ulikuwa na kalamu 6.
+2 (mifuko) × 6 (kalamu kwa kila mfuko) = **kalamu 12 nyekundu**
+
+**hatua ya 3: jumlisha idadi ya kalamu zote pamoja.**
+sasa, jumlisha kalamu zote alizonazo: za kijani, za manjano, za buluu, na nyekundu.
+22 (kijani) + 10 (manjano) + 54 (buluu) + 12 (nyekundu) = **98**
+
+**jibu:**
+janet ana jumla ya kalamu **98**.",98,1.0
+213,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Akiwa katika duka la dola, Sloane anahesabu wateja 100 wakiingia kwenye duka hilo. Siku inayofuata, anahesabu wateja 50 zaidi ya walioingia siku ya kwanza. Ikiwa jumla ya idadi ya wateja kufikia siku ya tatu ilikuwa 500, alihesabu wateja wangapi siku ya tatu? 
+Step-by-step Answer: ",250,"hivi ndivyo jinsi ya kupata jibu hatua kwa hatua:
+
+**hatua ya 1: tafuta idadi ya wateja wa siku ya kwanza.**
+idadi ya wateja walioingia siku ya kwanza ilikuwa 100.
+*   wateja siku ya 1 = **100**
+
+**hatua ya 2: tafuta idadi ya wateja wa siku ya pili.**
+siku ya pili, kulikuwa na wateja 50 zaidi ya siku ya kwanza.
+100 (wateja wa siku ya kwanza) + 50 = 150
+*   wateja siku ya 2 = **150**
+
+**hatua ya 3: jumlisha idadi ya wateja wa siku ya kwanza na ya pili.**
+ili kupata jumla ya wateja kwa siku mbili za kwanza, jumlisha wateja wa siku ya 1 na siku ya 2.
+100 + 150 = 250
+*   jumla ya wateja kwa siku mbili za kwanza = **250**
+
+**hatua ya 4: tafuta idadi ya wateja wa siku ya tatu.**
+jumla ya idadi ya wateja kwa siku zote tatu ilikuwa 500. ili kupata idadi ya wateja wa siku ya tatu, toa jumla ya wateja wa siku mbili za kwanza kutoka kwa jumla kuu.
+500 (jumla ya siku tatu) - 250 (jumla ya siku mbili za kwanza) = 250
+*   wateja siku ya 3 = **250**
+
+**jibu la mwisho:**
+sloane alihesabu wateja **250** siku ya tatu.",250,1.0
+218,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Umri wa Adrian ni mara tatu zaidi ya umri wa Harriet, na umri wa Harriet ni nusu ya umri wa Zack. Piga hesabu ya umri wa wastani wa wote watatu baada ya miaka mitatu iwapo umri wa Harriet wa sasa ni miaka 21. 
+Step-by-step Answer: ",45,"hatua kwa hatua:
+
+**hatua ya 1: tafuta umri wao wa sasa.**
+
+*   **umri wa harriet:** umepewa kuwa ni **miaka 21**.
+*   **umri wa adrian:** ni mara tatu ya umri wa harriet.
+    *   3 × 21 = **miaka 63**.
+*   **umri wa zack:** umri wa harriet ni nusu ya umri wa zack, kwa hivyo umri wa zack ni mara mbili ya umri wa harriet.
+    *   2 × 21 = **miaka 42**.
+
+**hatua ya 2: tafuta umri wao baada ya miaka mitatu.**
+
+*   **umri wa adrian:** 63 + 3 = **miaka 66**.
+*   **umri wa harriet:** 21 + 3 = **miaka 24**.
+*   **umri wa zack:** 42 + 3 = **miaka 45**.
+
+**hatua ya 3: piga hesabu ya umri wao wa wastani.**
+
+*   **jumla ya umri wao:** ongeza umri wao wote baada ya miaka mitatu.
+    *   66 + 24 + 45 = **135**.
+*   **umri wa wastani:** gawanya jumla ya umri wao kwa idadi ya watu (3).
+    *   135 / 3 = **45**.
+
+**jibu:**
+umri wa wastani wa wote watatu baada ya miaka mitatu utakuwa **miaka 45**.",45,1.0
+219,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Wanafunzi wanne walipata jumla ya alama 251 katika mchezo wa ubao. Naomi alipata alama 68 kati ya hizo. Yuri alipata alama 10 zaidi ya nusu ya alama za Naomi na Brianna alipata alama 17 zaidi ya Naomi. Jojo alipata alama ngapi? 
+Step-by-step Answer: ",54,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta alama za yuri.**
+kwanza, tafuta nusu ya alama za naomi, kisha ongeza 10.
+*   nusu ya alama za naomi: 68 ÷ 2 = 34
+*   alama za yuri: 34 + 10 = 44
+
+**hatua ya 2: tafuta alama za brianna.**
+ongeza 17 kwenye alama za naomi.
+*   alama za brianna: 68 + 17 = 85
+
+**hatua ya 3: jumlisha alama za wanafunzi watatu (naomi, yuri, na brianna).**
+*   jumla: 68 (naomi) + 44 (yuri) + 85 (brianna) = 197
+
+**hatua ya 4: tafuta alama za jojo.**
+toa jumla ya alama za wanafunzi watatu kutoka kwa jumla kuu ya alama zote.
+*   alama za jojo: 251 - 197 = 54
+
+**jibu:** jojo alipata alama **54**.",54,1.0
+221,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Tangi ya maji imejazwa na lita 120 ya maji. Celine alitumia lita 90 ya maji kutoka kwa tangi hiyo kunyunyuzia shamba lake. Kisha aliweza kuteka maji ya mvua ambayo ni mara mbili zaidi ya maji ambayo yalikuwa yamesalia. Kwa sasa kuna lita ngapi za maji kwenye tangi hiyo? 
+Step-by-step Answer: ",90,"hapa kuna jibu la kina la swali hilo, hatua kwa hatua:
+
+**hatua ya 1: tafuta kiasi cha maji kilichobaki kwenye tangi.**
+*   kiasi cha maji mwanzoni kilikuwa lita 120.
+*   celine alitumia lita 90.
+*   ili kupata maji yaliyobaki, tunatoa maji yaliyotumika kutoka kwa maji ya mwanzoni.
+    *   lita 120 - lita 90 = **lita 30**
+
+**hatua ya 2: tafuta kiasi cha maji ya mvua yaliyotekwa.**
+*   maji ya mvua yaliyotekwa ni mara mbili ya maji yaliyokuwa yamesalia.
+*   maji yaliyosalia ni lita 30.
+*   ili kupata maji ya mvua, tunazidisha maji yaliyosalia kwa 2.
+    *   lita 30 × 2 = **lita 60**
+
+**hatua ya 3: tafuta jumla ya maji yaliyopo kwenye tangi sasa.**
+*   ili kupata jumla ya maji kwa sasa, tunajumlisha maji yaliyokuwa yamesalia na maji ya mvua yaliyotekwa.
+*   jumla = maji yaliyobaki + maji ya mvua
+    *   lita 30 + lita 60 = **lita 90**
+
+**jibu la mwisho:**
+kwa sasa, kuna **lita 90** za maji kwenye tangi hiyo.",90,1.0
+235,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: John anaagiza pizza za kushiriki na marafiki zake. Kuna marafiki 20 kwa jumla, na John anahitaji kuhakikisha kila mmoja anaweza kupata vipande 4. Pizza zinauzwa zikiwa na vipande 8 pekee. John anahitaji kuagiza Pizza ngapi? 
+Step-by-step Answer: ",10,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta idadi kamili ya watu watakaokula pizza.**
+idadi ya marafiki ni 20. pamoja na john mwenyewe, idadi kamili ya watu ni:
+20 (marafiki) + 1 (john) = watu 21
+
+**hatua ya 2: tafuta jumla ya vipande vya pizza vinavyohitajika.**
+kila mtu anahitaji kupata vipande 4. kwa hivyo, jumla ya vipande vinavyohitajika ni:
+watu 21 × vipande 4 kwa kila mtu = vipande 84
+
+**hatua ya 3: tafuta idadi ya pizza anazohitaji kuagiza.**
+kila pizza moja ina vipande 8. ili kupata idadi ya pizza, gawanya jumla ya vipande vinavyohitajika kwa idadi ya vipande kwa kila pizza:
+vipande 84 ÷ vipande 8 kwa kila pizza = pizza 10.5
+
+**hatua ya 4: fanya maamuzi ya mwisho.**
+kwa kuwa haiwezekani kuagiza nusu (0.5) ya pizza, john anahitaji kuongeza na kuagiza pizza kamili inayofuata.
+hivyo, john anahitaji kuagiza **pizza 11**.",11,0.0
+236,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Ram hutumia kalamu nyingi. Aligundua kuwa anaweza kuokoa pesa kwa kuchanganya wino kutoka kwa kalamu tano zilizo tupu ili kutengeneza kalamu moja. Akinunua kalamu 25 na kisha akazitumia kutengeneza kalamu mpya wino ukipungua, atakuwa na kalamu ngapi kwa jumla? 
+Step-by-step Answer: ",31,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: kalamu za awali**
+ram anaanza na kalamu **25**. hizi ndizo kalamu za kwanza anazotumia hadi wino kuisha.
+
+**hatua ya 2: kutengeneza kalamu mpya (kundi la kwanza)**
+baada ya kutumia kalamu 25 za mwanzo, anabaki na maganda 25 matupu. anatumia maganda haya kutengeneza kalamu mpya. kwa kuwa anatumia maganda 5 kutengeneza kalamu 1, tunahesabu:
+25 (maganda matupu) ÷ 5 = **5 kalamu mpya**
+
+**hatua ya 3: kutengeneza kalamu mpya (kundi la pili)**
+sasa ram anatumia zile kalamu 5 mpya hadi wino wake uishe. anabakiwa na maganda mengine 5 matupu. anatumia maganda haya kutengeneza kalamu zaidi:
+5 (maganda matupu) ÷ 5 = **1 kalamu mpya**
+
+**hatua ya 4: kujumlisha idadi yote ya kalamu**
+ili kupata jumla ya kalamu alizoweza kutumia, tunajumlisha idadi ya kalamu kutoka kila hatua:
+*   kalamu za awali: 25
+*   kalamu kutoka kundi la kwanza: 5
+*   kalamu kutoka kundi la pili: 1
+
+jumla = 25 + 5 + 1 = **31**
+
+**jibu la mwisho:**
+kwa jumla, ram atakuwa na kalamu **31** za kutumia.",31,1.0
+246,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Msanii wa mapambo wa Jean hutoza $250 kila saa. Anahitaji mapambo ghali mno kwa filamu anayofanya na huwa inachukua saa 6 kufanya kila siku na anahitaji ifanywe mara 4 kwa wiki. Filamu hiyo inachukua wiki 5 kukamilisha. Baada ya filamu hiyo kuisha msanii wa mapambo humpa Jean kipunguzo cha 10% kwa sababu ya kiwango cha kazi alichofanya. Jean alimlipa pesa ngapi? 
+Step-by-step Answer: ",27000,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya saa alizofanya kazi**
+
+*   anatumia saa 6 kwa siku.
+*   anatumia siku 4 kwa wiki.
+*   anatumia wiki 5 kwa filamu nzima.
+*   jumla ya saa = (saa kwa siku) × (siku kwa wiki) × (idadi ya wiki)
+*   jumla ya saa = 6 × 4 × 5 = **saa 120**
+
+**hatua ya 2: tafuta gharama yote kabla ya punguzo**
+
+*   anatoza $250 kwa saa.
+*   alifanya kazi kwa saa 120.
+*   gharama yote = (jumla ya saa) × (malipo kwa saa)
+*   gharama yote = 120 × $250 = **$30,000**
+
+**hatua ya 3: kokotoa kiasi cha punguzo**
+
+*   punguzo ni 10% ya gharama yote.
+*   kiasi cha punguzo = (gharama yote) × (asilimia ya punguzo)
+*   kiasi cha punguzo = $30,000 × 10%
+*   kiasi cha punguzo = $30,000 × (10 / 100) = **$3,000**
+
+**hatua ya 4: tafuta malipo ya mwisho baada ya punguzo**
+
+*   malipo ya mwisho = (gharama yote) - (kiasi cha punguzo)
+*   malipo ya mwisho = $30,000 - $3,000 = **$27,000**
+
+**jibu:** jean alilipwa **$27,000**.",27000,1.0
+247,5,"For mathematical questions provided in Swahili language. Supply the accurate numeric step by step answer to the provided question. 
+
+Question: Isabelle alinunua vifaa vya sherehe kwa ajili ya sherehe ya siku ya kuzaliwa ya dadake mdogo. Alitumia $12 kununua viambato vya keki, $43 kununua zawadi za siku ya kuzaliwa, $15 kununua mapambo, $4 kufanya mialiko, na $22 kununua mifuko ya zawadi ya wageni. Anagawanya gharama hivyo sawasawa mara tatu na wazazi wake wawili. Kila mmoja alilipa dola ngapi? 
+Step-by-step Answer: ",32,"hapa kuna jibu la hatua kwa hatua:
+
+**hatua ya 1: tafuta jumla ya gharama zote.**
+jumlisha gharama za vifaa vyote vya sherehe:
+*   viambato vya keki: $12
+*   zawadi: $43
+*   mapambo: $15
+*   mialiko: $4
+*   mifuko ya zawadi: $22
+
+jumla ya gharama = $12 + $43 + $15 + $4 + $22 = **$96**
+
+**hatua ya 2: gawanya jumla ya gharama kwa idadi ya watu.**
+isabelle anagawanya gharama na wazazi wake wawili. hiyo inamaanisha gharama inagawanywa kati ya watu watatu (isabelle + mama + baba).
+gharama kwa kila mtu = jumla ya gharama / idadi ya watu
+$96 / 3 = **$32**
+
+**jibu:**
+kila mmoja alilipa **$32**.",32,1.0

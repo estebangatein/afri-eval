@@ -1,0 +1,301 @@
+index,prompt_no,prompt,target,raw_output,filtered_output,f1,acc
+94,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ụtụtụ ọma igbo bụ igbo ndị ọma nji eme ọnụ anam asị ka ụbọchị taa maara anyị mma o 
+label:",positive,positive,positive,1.0,1.0
+96,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: oburo asi sir eziokwu bu ndu 
+label:",positive,positive,positive,1.0,1.0
+155,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: chineke nke igwe onye di ka gi ♫♫ 
+label:",positive,positive,positive,1.0,1.0
+236,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: gbachie ya nkịtị ọma kwánụ ihe dimma imelu ofụma 
+label:",positive,positive,positive,1.0,1.0
+384,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: onye keru uwa imela imela imela imela imela ooooo imela oooo imela ooo eze ebube imela 
+label:",positive,positive,positive,1.0,1.0
+395,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: chai nwanyi oma ị kwuru ihe metụrụ m nobi 
+label:",positive,positive,positive,1.0,1.0
+489,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: o togboro nili onyenzoputam nechubochi ahu jisus ezem o siwo nili bilie o meriwo ndiiroya onyenmeri nke ike ochichiri ya na ndi nsoya gachi ebighebi o bilie o bilie haleluya o bilie 
+label:",positive,positive,positive,1.0,1.0
+503,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ♪anyi ga ebuli aha ya elu♪ 
+label:",positive,positive,positive,1.0,1.0
+883,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: o bu onye m ga kọ mme so ọma chineke abu ọma ka m jirir bia niru gị chineke mo abụ otuto ka m jiri bia niru gị sorom na e to ya na e to ya mma o dị mma sorom to be ya mma o dị mma ndị nke chineke ne ya a ga ma kọ ihe chukwu mere m ooo nelu ụwa 
+label:",positive,positive,positive,1.0,1.0
+963,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ezigbo nwa ehhhhh 
+label:",positive,positive,positive,1.0,1.0
+1030,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: nwanyi mara nma otutu oma 
+label:",positive,positive,positive,1.0,1.0
+1152,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: e meaniri ihe a 
+label:",neutral,neutral,neutral,1.0,1.0
+1186,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: nnaa eh ihe a odiro egwu 
+label:",neutral,neutral,neutral,1.0,1.0
+1195,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: afam anyi afuro akpukpo ukwu mpa anyi noge mgbe anyi turu vote na the last election oso gaeme 
+label:",neutral,negative,negative,0.0,0.0
+1269,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ozigbo nne o buru na ichoro ka m sendiere gi oma cab just gwam ka m choba 
+label:",neutral,neutral,neutral,1.0,1.0
+1290,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ego eji agbalu ani na nellys newton oba 
+label:",neutral,neutral,neutral,1.0,1.0
+1294,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ichoro ka nnem jiri m mere okwuchukwu ndu ya niile 
+label:",neutral,negative,negative,0.0,0.0
+1353,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: a nwoke e jila aju ara nwoke raju ara nne ya ya ñuwa nke enyi ya nwanyi nwoke ñucha nke enyi ya nwanyi ya ñuma nke nwunye ya 
+label:",neutral,neutral,neutral,1.0,1.0
+1434,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: hero way cha cha cha igbo kwenu boy comin truu umu ️ lagos state 
+label:",neutral,positive,positive,0.0,0.0
+1459,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ndị village nọ ọlụ na her gear box nke ya abụrụ go going gone 
+label:",neutral,negative,negative,0.0,0.0
+1532,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: another thing be say ndị aṣọ rock bụ ya nisi 
+label:",neutral,negative,negative,0.0,0.0
+1593,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: yes onye na ri hi aka nike 
+label:",neutral,positive,positive,0.0,0.0
+1655,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ọ gịnị na eme 
+label:",neutral,neutral,neutral,1.0,1.0
+1745,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: onye ga na ewepuru m agwo nulo 
+label:",neutral,negative,negative,0.0,0.0
+1788,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: chineke wtf wtf oga its his fault ngwa liverpool nko 
+label:",neutral,negative,negative,0.0,0.0
+1867,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ike obosi and eze obosi igwe chidubem iweka yesterday at the burial of late pa ekwueme 
+label:",neutral,neutral,neutral,1.0,1.0
+1895,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ndi ufodu lo na nwata amaro ihe mana nwata na amata ihe na oge munoyedi ogbolumani 
+label:",neutral,neutral,neutral,1.0,1.0
+2053,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: so tomorrow is may nsogbu dikwa 
+label:",neutral,negative,negative,0.0,0.0
+2298,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: nwoke bugodu oloye na isi onwe yaa 
+label:",neutral,neutral,neutral,1.0,1.0
+2361,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: onowu obi dajụọ gị 
+label:",neutral,positive,positive,0.0,0.0
+2433,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: go and sleep natachi o onye nwe ndu neli ego ya 
+label:",neutral,positive,positive,0.0,0.0
+2487,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: afor oru market aboh mbaise 
+label:",neutral,neutral,neutral,1.0,1.0
+2489,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: kanyi jikota oge ndi igbo 
+label:",neutral,positive,positive,0.0,0.0
+2519,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: sir ike ozo agwula m peee 
+label:",neutral,negative,negative,0.0,0.0
+2562,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ọ kalu iji afifia nkwụ wee gwọọ ajụ amara i bụkwanụ local man 
+label:",neutral,negative,negative,0.0,0.0
+2681,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: erica added palmoil to her indomie jehovah ndị ngwa na palmoil bụ and 
+label:",neutral,negative,negative,0.0,0.0
+2768,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ike unu agwu gom 
+label:",negative,negative,negative,1.0,1.0
+2791,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: hahahahaha onarieeee ‍️‍️‍️oso ga eme ugbuaa 
+label:",negative,positive,positive,0.0,0.0
+2809,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: haha anya adiro gi mma lol 
+label:",negative,positive,positive,0.0,0.0
+2811,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ndi ugly ji ikwa oku mere compliment ma kwa ihe ndi ozo bu ezigbo agwa ndi mara mma ma akpia oku mana ha ji ego n onu 
+label:",negative,negative,negative,1.0,1.0
+2847,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: obi adịghị mma 
+label:",negative,negative,negative,1.0,1.0
+2925,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ihe nkea a fugbo gi 
+label:",negative,negative,negative,1.0,1.0
+2929,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ndị aka araldite 
+label:",negative,negative,negative,1.0,1.0
+2978,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: na e wastiri mmadu time 
+label:",negative,negative,negative,1.0,1.0
+3012,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: except in awka ‍️ ndi emehe 
+label:",negative,negative,negative,1.0,1.0
+3193,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: okwa ka ha dosaa m mba o aju m ekwensu na ndi oru ya 
+label:",negative,positive,positive,0.0,0.0
+3345,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: egzactly way ndị mgbu 
+label:",negative,negative,negative,1.0,1.0
+3512,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: lol ndị mkpụmkpụ 
+label:",negative,negative,negative,1.0,1.0
+3527,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: ihere adịghị eme gị ‍️ 
+label:",negative,negative,negative,1.0,1.0
+3597,3,"You are an assistant able to detect sentiments in tweets. 
+
+Given the sentiment labels Neutral, Positive or Negative; what is the sentiment of the Igbo statement below? Return only the labels. 
+
+text: mazi a osikwa nooo lab result anyi atagbuola onwe anyi nafufu 
+label:",negative,negative,negative,1.0,1.0

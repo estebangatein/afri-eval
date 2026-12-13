@@ -1,0 +1,201 @@
+index,prompt_no,prompt,target,raw_output,filtered_output,f1,acc
+14,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ni mimi pekee nilikua nayo uh, ushawahi endeleza dhibiti za majaribio katika chumba cha 'miniature altitude'. 
+Hypothesis: Kulikuwa na wachache wetu waliokimbiza wasimamizi kwa ajili ya mtihani.",2,neutral,1,0.0,0.0
+20,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kuna makadirio ya mtiririko wa fedha kwenye dawati yangu na, um, uh, ni kwa na kama vile Cutty, ndiyo jina la mteja. 
+Hypothesis: Hatuna wateja wowote walioitwa Cutty.",2,contradiction,2,1.0,1.0
+26,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: walipingana kuhusa ni akina nani walikuwa vijana wa mikono na ni akina nani walikuwa vijana wa kushinda nyumbani. Ilikuwa... 
+Hypothesis: Hawakuweza kukubaliana nani anayetakiwa kufanya kazi katika shamba la pamba na nani anapaswa kupiga sakafu deki.",1,neutral,1,1.0,1.0
+34,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Hata kama ndege ile ilikuwa inateketea, kwa nini, ingekuwa uh, teketea and ingeweza kuyeyuka kwa sehemu ya risasi ili mionzi kuvuja. 
+Hypothesis: Mionzi ingeweza kuvuja kutoka sehemu ya uongozi baada ya ndege kuchomeka.",0,neutral,1,0.0,0.0
+46,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Nataka kusema ya kwamba hakuwa na hatari yoyote ya kuingia na bomu kwa sababu haiwezi kulipuka, licha ya vile ingeanguka kwenye ardhi. 
+Hypothesis: Bomu hiyo haikuwa na nafasi ya kulipuka.",0,entailment,0,1.0,1.0
+49,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Na jinsi gani inavyofanana hasa na ninachojaribu kufanya. 
+Hypothesis: Najaribu kufanya hivi, kwa wazi.",0,neutral,1,0.0,0.0
+52,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Lakini hata hivyo, wanyama wangekuwa huru wakati wote, hasa mbuzi. 
+Hypothesis: Mbuzi zilitoroka mara kwa mara.",0,contradiction,2,0.0,0.0
+71,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Jameni, uko na shinda ya pekee ulivyoundwa. 
+Hypothesis: Kuna tatizo lililosababishwa namtandao huu usio wa kawaida.",0,neutral,1,0.0,0.0
+75,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: oh lakini hata hivyo watoto wangu sasa wana miaka ishirini na ishirini na nne, hivyo sihitaji 
+Hypothesis: Sihitaji kwa sababu watoto wangu wana zaidi ya umri wa miaka ishirini.",0,contradiction,2,0.0,0.0
+108,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ndio, alitoa wazo la kupata uh um jinsi ungetumia. 
+Hypothesis: Alipendekeza kununua ombwe.",2,neutral,1,0.0,0.0
+124,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kwa mfano, kwa kiwango cha juu kabisa, jeni zote hugeuka zambarau. 
+Hypothesis: Kuna uwezekano kwa chembe za urithi kugeuza rangi.",0,entailment,0,1.0,1.0
+132,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Na kuna, nadhani, kidokezo cha molekuli ambacho hifadhi cha maumbile kinaendelea kujishughulisha na utawala unaoweza kuendeleza kwa seti inayoenea ya mstari. 
+Hypothesis: Bayongahewa yenyewe hubadilika sana.",0,neutral,1,0.0,0.0
+141,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: [ Hii nchi imekuwa] iliyozaliwa katika Uhuru na kuwekwa wakfu kwa pendekezo kwamba watu wote wameumbwa sawa. 
+Hypothesis: Maelezo juu ya pendekezo hili yalirekodiwa katika nyaraka kadhaa za nyongeza",1,neutral,1,1.0,1.0
+152,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: (Kwa hasira) Hapana, hapana, sitaki ufe! 
+Hypothesis: Nitasikitika mno ikiwa utakufa!",1,neutral,1,1.0,1.0
+157,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Katika utawala wa machafuko, bahari ya kijani ya kumetameta hupungua. 
+Hypothesis: Bahari ilijaa samaki wadogo waliopigapiga dau.",1,neutral,1,1.0,1.0
+174,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Sonja mtoto huyo alianza kuiga kelele za binti yake. 
+Hypothesis: Hakuna aliyekuwa na tantrum.",2,neutral,1,0.0,0.0
+177,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Katika miaka hamsini na mitano inayoongoza kwenye vita vya wenyewe kwa wenyewe, Mahakama ilitumia nguvu hii kwa uhaba sana. 
+Hypothesis: Mahakama ilikuwa inatumia hii nguvu katika miaka iliyotangulia vita  vya wenyewe kwa wenyewe.",0,entailment,0,1.0,1.0
+193,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mimi ni mjumbe wa Mfalme kwa sehemu hizi zisiyosahilishawa mno, na jamaa wa karibu wa Bwana Sunderland. 
+Hypothesis: Mtukufu allinituma hapa karibu wiki moja iliyopita.",1,neutral,1,1.0,1.0
+200,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Nilipaswa kujua zaidi kuliko kuja karibu sana na Jamaica usiku. 
+Hypothesis: tuliwasili Jamaika na mke wangu mchana.",2,neutral,1,0.0,0.0
+201,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mawazo ya damu zilikuwa hapa na kule alipokuwa akipumzika  kitandani. 
+Hypothesis: Damu ilitiririka ndotoni isiyofahamika juu ya kitanda chake cha siku.",2,neutral,1,0.0,0.0
+211,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Sichulii paki la mfalme kwa urahisi. 
+Hypothesis: NImepatia mawazo mazito utumishi wa mfalme.",0,neutral,1,0.0,0.0
+223,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ukunjaji wa uso ulikunyanza kipaji chake. 
+Hypothesis: Alikuwa na hisia ya ugonjwa tumboni.",1,neutral,1,1.0,1.0
+238,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Nimekuwa nikimwinda huu mwaka na uliopita. 
+Hypothesis: Nimekuwa nikimfuatilia kwa karibu wiki hivi.",2,neutral,1,0.0,0.0
+310,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Matokeo yake, watunga uamuzi wa serikali na mameneja wanatumia njia mpya za kufikiria, kwa kuzingatia njia tofauti za kufanikisha malengo, na kutumia habari mpya kuongoza maamuzi. 
+Hypothesis: Wawakilishaji wa serikali wanajaribu kuongeza mamlaka yao kwa kufikiria vitofauti.",1,neutral,1,1.0,1.0
+333,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Teknolojia imeunganishwa sana na mchakato wa biashara katika mashirika haya kwa sababu teknolojia inaonekana kama njia ya kuwezesha biashara, si chombo tu . 
+Hypothesis: Programu ya kupanga ya kiwango cha juu ni mojawapo ya teknolojia muhimu biashara zinazingatia.",1,neutral,1,1.0,1.0
+335,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Teknolojia imeunganishwa sana na mchakato wa biashara katika mashirika haya kwa sababu teknolojia inaonekana kama njia ya kuwezesha biashara, si chombo tu . 
+Hypothesis: biashara hii yazingatia zaidi kwa teknolojia",0,neutral,1,0.0,0.0
+344,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kulingana na tathmini hii ya hatari, Centrelink ilianzisha mikakati maalum ya kuzuia lengo la kuelimisha walengwa na waajiri juu ya mahitaji ya kuripoti mapato. 
+Hypothesis: Centrelink ilikuwa na mikakati mingi kufundisha watu jinsi ya kuripoti mapato.",0,neutral,1,0.0,0.0
+355,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mchezo unapofanyika kwa hoteli na malipo mengine, uthibitishaji wa tripu halisi utafanywa. 
+Hypothesis: Safari yenyewe itatibitishwa kutumia gharama za mkahawa.",0,neutral,1,0.0,0.0
+361,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Katika ufanisi wa kupima, ukamilifu hauwezi kupatikana. 
+Hypothesis: Hauwezi kuwa mkamilifu.",0,neutral,1,0.0,0.0
+385,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Licha ya miaka miwili ya uchunguzi, FBI haikuweza kupata mfanyakazi wa ushirikiano au kujua utambulisho wake wa kweli. 
+Hypothesis: FBI hawangeweza kujua jamaa huyo alikuwa nani.",0,entailment,0,1.0,1.0
+398,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Barua pepe ya mchambuzi yaonyesha ya kwamba alikuwa anachanganya safu pana la onyo na vizuizi vya kisheria kuhusu kusambazwa kwa habari na sheria kuhusu matumizi ya habari iliyotoka kwa vituo vya uppekuzi na wakala wa wahalifu. 
+Hypothesis: Ripoti ya mchambuzi ilikuwa imevurugika sana kwamba hakuna mtu anayeweza kuiisoma.",1,neutral,1,1.0,1.0
+399,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Baadhi ya maafisa waliteuliwa kusaidia katika uokoaji wa Stairwell; wengine walichaguliwa kuharakisha uokoaji ndani ya plaza, Concourse, na stesheni ya PATH. 
+Hypothesis: Maafisa walipata kazi zao wenyewe.",0,contradiction,2,0.0,0.0
+408,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Utafutaji wa data zilizopo kwa urahisi zinaweza kufungua leseni ya dereva, usajili wa gari, na orodha ya simu. 
+Hypothesis: Wachunguzi pia waliomba ruhusa ya upatikanaji wa hifadhidata za kitaaluma.",1,neutral,1,1.0,1.0
+421,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Indianapolis ni mahali pema zaidi kwa waigizaji kufanya kazi kwa watu wengi 
+Hypothesis: Ikiwa wewe ni muigizaji, unapaswa kuzingatia kuhamia Indianapolis.",0,neutral,1,0.0,0.0
+444,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kama mtoto nilopokuwa nikikua miaka ya 5O's, mojawapo ya kumbukumbu zangu zenye furaha ilikuwa kuhudhuria uzalishaji wa Ukumbi wa Civic. 
+Hypothesis: Nilichukia kwenda kwenye maonyesho ya michezo kama mtoto, hiyo ndiyo sababu nilikuwa mwanasayansi.",2,contradiction,2,1.0,1.0
+460,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Tafadhali usisonge kwenye orodha yetu ya wafadhili iliyopotea. 
+Hypothesis: Orodha ya wafadhili wakale imechapishwa kwa ajili ya dunia kuiona, hivyo niamini hutaki aibu kama hiyo!",1,neutral,1,1.0,1.0
+462,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Upatikanaji wa viwanja vyetu utafunguliwa kwa mtu yeyote mwenye kompyuta na modem. 
+Hypothesis: Watu hawahitaji chochote ili kupata ardhi.",2,contradiction,2,1.0,1.0
+469,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: MAPYA YALIYOWASILI, KILA ZAWADI LINALETA TOFAUTI! 
+Hypothesis: Kila zawadi inayotolewa  huhesabiwa kwa kitu",0,neutral,1,0.0,0.0
+477,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mapato ya tiketi haikimu gharama za programu hizi. 
+Hypothesis: Inaonekana kwamba gharama ya miradi hizi hazita lipiwa na faida kutoka kwa tiketi.",0,entailment,0,1.0,1.0
+487,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Kutazama msichana aliyevaa koti nyeupe la manyoya na buti. 
+Hypothesis: Msichana huvaa nguo nyeupe.",0,entailment,0,1.0,1.0
+495,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Hivi karibuni, katika kesi ya biashara huko New York, Klayman alijikuta kwa upande mwingine wa mashtaka ya ubaguzi wa kikabila. 
+Hypothesis: Klayman alileta mashtaka ya ukabila Calfornia.",2,neutral,1,0.0,0.0
+509,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Vyombo vya habari vya chuo kikuu kongwe na kubwa zaidi duniani - Oxford - imetangaza tu kuwa inafuta orodha yake ya mashairi. 
+Hypothesis: Chuo kikuu imejitolea kulinda orodha ya mashairi na kuapa kuwa haitawahi ipiga marufuku.",2,contradiction,2,1.0,1.0
+519,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Lamar Alexander aliangusha jitihada yake ya urais. 
+Hypothesis: Angalau mtu mmoja alikata tamaa kwa lengo lake la kuwa rais.",0,entailment,0,1.0,1.0
+522,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Juu ya rekodi hii ya uhuru wa kiraia ni matumizi mabaya ya FBI katika uchunguzi wa awali wa ofisi ya White House, na kinachokuja kujulikana kama Filegate. 
+Hypothesis: White House hutumia FBI kupeleleza wagombea wa kisiasa.",1,neutral,1,1.0,1.0
+529,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Malalamiko yalilenga matatizo ya mizigo, wahudumu wa ndege, usafiri wa ndege ulioyofutiliwa, ukatili katika kulipisha. 
+Hypothesis: Watu walilalamika kuhusu mizigo.",0,entailment,0,1.0,1.0
+532,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Lawrence Singleton,mwenye sifa mbaya ya ubakaji alivamia mwathiriwa mikono na alizuia miaka nane zelani,alizuiliwa tena kwa kumuuua mwanamke mwingine Florida. 
+Hypothesis: Ilikuwa dhahiri kwa kila mtu kuwa wakati wake gerezani ulikuwa umemrekebisha kabisa.",2,contradiction,2,1.0,1.0
+542,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Mtu anaweza kufikiria mwendeshaji wa buldoza kama vile anapokuwa katika barabara ya maendeleo mapya yanayoonyeshwa na msanidi  Vipi, Loyd ... 
+Hypothesis: Huwezi fikiria mtuzi wa tinga tinga.",2,contradiction,2,1.0,1.0
+557,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Zaidi ya hayo, ina maneno tu ambayo yanajulikana kuwa yatokea katika karne ya ishirini, kwa mujibu wa Maandalizi, lakini imetoa matamshi ya kijeshi ya karne ya kwanza ya 20. 
+Hypothesis: Kumekua na lahaja tofauti kabla ya miaka karne ishirini",1,neutral,1,1.0,1.0
+560,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Ikiwa mtu alikuwa na toleo la 1984, anaweza kuwa na hasira ya kununua kitabu hiki badala ya cha ziada kifupi (na cha chini). 
+Hypothesis: Kiongeza ni cha bei nafuu kuliko kitabu.",0,neutral,1,0.0,0.0
+585,3,"Given the following premise and hypothesis in Swahili, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: Juu ya haya yote, tuna ukweli usiofurahisha kuwa kuandika kwa ustandi kwa kweli wakati mwingine hukumbukwa, kuchanganya tatizo. 
+Hypothesis: Watu ni rahisi sana kukumbuku uandishi mbaya.",2,neutral,1,0.0,0.0

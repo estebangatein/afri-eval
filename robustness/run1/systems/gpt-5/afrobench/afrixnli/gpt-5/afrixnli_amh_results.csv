@@ -1,0 +1,201 @@
+index,prompt_no,prompt,target,raw_output,filtered_output,f1,acc
+2,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: እንግዲህ , እኔ ስለ እሱ እያሰብኩኝ አልነበረም , ነገር ግን እኔ በጣም ተስፋ ቆርጨ ነበር, እና, እኔ እንደገና ከእርሱ ጋር ማውራት ጀመርኩ። 
+Hypothesis: ጥሩ ንግግር አድርገናል።",1,neutral,1,1.0,1.0
+11,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ስለዚህ ለምን እንደሆነ እኔ እርግጠኛ አይደለሁም። 
+Hypothesis: ይህ የሆነው ለምን እንደሆነ አላውቅም።",0,entailment,0,1.0,1.0
+25,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ነገር ግን እንደ የመስክ ሠራተኞች እና የቤት ልጆች ማን እንደሆኑ በሚለው ተከፋፍለው ነበር፣ እሱ እንደዚህ ዓይነት ነበር-- 
+Hypothesis: የመስክ ሠራተኛ ማን እንደሆነና በቤት ውስጥ ማን መሆን እንዳለበት ሊስማሙ አልቻሉም።",0,entailment,0,1.0,1.0
+78,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: አዎ በማንኛውም ጊዜ በሥራ ላይ ሊሆኑ የሚችሉ ሰዎች ወይም ውሳኔ ማድረግ ካለባቸው ውሳኔያቸው ሊደበዝዝ የሚችሉ ሰዎች 
+Hypothesis: አዎ፣ ምርጡን የፍርድ ጥሪ ሰዎች ማድረግ ላይችሉ ይችላሉ።",0,contradiction,2,0.0,0.0
+82,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: አይ እነሱ አሁንም እነሱ አሁንም በጉብኝት ላይ ናቸው እነሱ ከ 60 ዎቹ መገባደጃ ጀምሮ በጉብኝት ላይ ናቸው 
+Hypothesis: መጎብኘት ይወዳሉ።",1,neutral,1,1.0,1.0
+91,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በሳምንት ሁለት ቀን የቀን እንክብካቤ የሚሰጠው ለአረጋውያን ዜጐች የቀን እንክብካቤ ተብሎ በመጠራት ነው ነገር ግን ወደ አረጋውያን ዜጐች ማዕከል ትሄዳለች። 
+Hypothesis: በሳምንት ከሁለት ጊዜ በላይ እንዲሄዱ ይፈቅዳሉ አረጋዊያ ዜጐች ይህንን ማድረግ የሚችሉ ከሆነ።",1,contradiction,2,0.0,0.0
+92,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በሳምንት ሁለት ቀን የቀን እንክብካቤ የሚሰጠው ለአረጋውያን ዜጐች የቀን እንክብካቤ ተብሎ በመጠራት ነው ነገር ግን ወደ አረጋውያን ዜጐች ማዕከል ትሄዳለች። 
+Hypothesis: አዛውንት ቀን እንክብካቤ ተብሎ ይመላከታል ነገር ግን አዛውንት ማዕከል ተብሎ ይጠራል ።",0,contradiction,2,0.0,0.0
+100,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: እና አሀ ነገር ግን በድንገት መጣ ከሆነ ቦታ ከየት እንደመጣ አላውቅም ነገር ግን 
+Hypothesis: በፍጥነት ይመጣል ነገር ግን እኔ ከየት ሊሆን እንደሚችል የሚመጣው አውቃለሁ።",1,contradiction,2,0.0,0.0
+105,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: አዎ እሷ ታላቅ ነበረች ታውቃለህ እሷ 
+Hypothesis: እሷ ግሩም  እንደሆነበረች ታውቃለች ብየ አስባለሁ ።",1,neutral,1,1.0,1.0
+113,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በጣም መጥፎ ነው እዚያ ከቤታችን ሦስት ብሎክ ርቆ በሚገኝ አውራ ጐዳና ላይ ተኩስ ነበረ። 
+Hypothesis: በቤቴ አቅራቢያ የተኩስ ልውውጥ ተደርጓል፣ በእውነቱ እዚህ አካባቢ ጥሩ አይደለም።",0,neutral,1,0.0,0.0
+119,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: እዚያ ለመቆየት እየሞከርኩ ነው። 
+Hypothesis: እኔ እተወዋለሁ እና ተመልሸ አልመለከትም።",2,contradiction,2,1.0,1.0
+121,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: የምንገባበት በር ወደ መጪው የቴክኖሎጂ ዘመን ። 
+Hypothesis: ትራንዚስተሮችን እንገነባለን፣ ስለዚህ የወደፊት ሕይወታችን በሰው ሰራሽ ልህቀት(ኤአይ) እንዲመራ።",1,neutral,1,1.0,1.0
+144,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: እሱን ይበልጥ ማመስገን ይኖርብኝ ይሆን? 
+Hypothesis: ስለ ውድቀቶቹ ልመታው እንደሚያስፈልገኝ እርግጠኛ ነኝ።",2,neutral,1,0.0,0.0
+215,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በችኮላ ማፈግፈግ እንዳለበት ተረዳ። 
+Hypothesis: በተመሳሳይ ቦታ ቢቈይ ይገኝ ነበር።",1,neutral,1,1.0,1.0
+228,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በዝግታ እየተራመደ በተመሸገው ግድግዳ ጥግ ጥግ ሄዶ በታላቁ መግቢያ አልፎ ወደ ግቢው ገባ። 
+Hypothesis: ታላላቆቹ መግቢያዎች ተቆልፈው ስለነበር በአጥሩ ላይ ዘሎ ወደ ቅጥር ግቢው ገባ።",2,contradiction,2,1.0,1.0
+245,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: እነዚህ ክፍት አየር ገበያዎች እራሱ በቤጂንግ ውስጥ ለመግዛት በጣም የሚስቡ ቦታዎች ናቸው። 
+Hypothesis: የቤጂንግ ጥብቅ ህጎች በከተማው ገደብ ውስጥ ክፍት የአየር ገበያዎችን ይከለክላሉ።",2,contradiction,2,1.0,1.0
+257,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: እናም ቈንጆ የባሕር ዳርቻቸው ከእንግዲህ የእነሱ ብቻ አለመሆኑን ቢያውቁም መቻቻል እና አጋዥ ሆነው ይቆያሉ፡፡ 
+Hypothesis: ቀደም ሲል የአምስት መቶ ማይል የባህር ዳርቻ ግንባር ነበራቸው።",1,neutral,1,1.0,1.0
+294,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: የናፍፕሊዮ የወደብ ከተማ አካባቢውን ለመጎብኘት ትክክለኛውን መሰረት ያደረገ ነው, ወይም በጉብኝትዎ ላይ ምሳ ለመመገብ የሚያስችል ቦታ ሊሆን ይችላል:: 
+Hypothesis: ናፍፒሊዮ ጥሩ አመለካከት አለው ።",1,neutral,1,1.0,1.0
+299,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በፕሪንስንግራክት ኦቶ ፍራንክ እና ቤተሰቡ ከመገኘታቸው በፊት ከሁለት ዓመት በላይ በንግድ ቤታቸው ሰገነት ውስጥ ተደብቀዋል። 
+Hypothesis: ኦቶ ፍራንክ ናዚወች እስከሚያገኙት ድረስ ተደብቆ ነበር",1,neutral,1,1.0,1.0
+316,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በአሁኑ ጊዜ በመካሄድ ላይ ያሉ ወይም የታቀዱ ሌሎች ጥረቶች የሚከተሉትን ያካትታሉ 
+Hypothesis: ለወደፊት ያቀድነው ሌላ ነገር ምንም የለንም",2,contradiction,2,1.0,1.0
+321,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ከዚያም የመጀመሪያውን ጉብኝት ያደረገው ተመሳሳይ ተወካይ ለጥያቄዎች መልስ ለመስጠት እና በጥያቄው ናሙና ውስጥ የተመለከቱትን ማንኛውንም ችግሮች ለመወያየት አዲሱን አገልግሎት አቅራቢ በድጋሚ ይጎበኛል 
+Hypothesis: ተወካዩ ለአንድ ሰአት ጎበኘ",1,neutral,1,1.0,1.0
+327,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ለምሳሌ፣ አንድ ያጠናነው ድርጅት ኩባንያው አዳዲስ ንግዶችን በፍጥነት እንዲዋሃድ እና እያደገ የሚሄደውን የንግድ ፍላጎት ለማሟላት እንዲስተካከል የሚጠይቁ ሁለት ውህደት አጋጥሞታል 
+Hypothesis: ምንም እንኳን ሁለት ውህደቶች ቢኖሩም፣ ኩባንያው የኩባንያቸውን የስልጣን ተዋረድ እንደገና ማዋቀር አያስፈልግም",2,contradiction,2,1.0,1.0
+348,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: የደቡብ ካሮላይና የትብብር ጥረት ለቀጣዩ ዓመት ሌላ ስኬት አስገኝቷል 
+Hypothesis: በደቡብ ካሮላይና ውስጥ ማንም ሰው አብሮ አልሰራም",2,contradiction,2,1.0,1.0
+356,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ሆቴል እና የተወሰኑ ሌሎች ክፍያዎች ሲገጣጠሙ ትክክለኛው ጉዞ ማረጋገጫ ይደረጋል 
+Hypothesis: ጉዞ በትክክል መኖሩ ወይም አለመኖሩን ለማረጋገጥ ምንም መንገድ የለም",2,contradiction,2,1.0,1.0
+365,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ለሀምዚ እና ሚህዳርን በ2000 ቤቱን ያከራየው አብሯቸው የሚኖረው ግለሰብ ህግ አክባሪና ከፖሊስ እና   FBI ጋር ራቅ ያለ ቀረቤታ ያለው ነው 
+Hypothesis: ሃዝሚ እና ሚህዳር ቤት ተከራዩ ",0,entailment,0,1.0,1.0
+372,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ከትክክለኛው የፍተሻ ማጣሪያ ጋር ተያያዥነት ያለውን ብቸኛው የደህንነት ደረጃ በተመለከተ ስለ ማንኛቸውም ምንም የተለየ ነገር የለም 
+Hypothesis: በፍተሻ ማጣራት ወቅት አስደንጋጭ ማስረጃዎች ተገኝተዋል",2,neutral,1,0.0,0.0
+377,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ካላድ ሁለተኛ እትም አቅርቧል፣ ማለትም ሦስቱም አብረው ወደ ካራቺ ተጉዘዋል 
+Hypothesis: ካላድ በጥቅምት ወር ሦስቱ ወደ ካራቺ አብረው የሄዱት 50% ዕድል እንደነበራቸው ተናግሯል",1,neutral,1,1.0,1.0
+385,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: የሁለት አመት ምርመራ ቢደረግም, FBI የስራ ባልደረባውን ማግኘት ወይም እውነተኛ ማንነቱን ማወቅ አልቻለም 
+Hypothesis: ኤፍቢአይ (FBI)  ሰውዬው ማን እንደነበር ማወቅ አልቻለም",0,entailment,0,1.0,1.0
+406,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: የመግባባት አለመቻል በአለም ንግድ ማእከል፣ፔንታጎን እና ሱመርሴት አውራጃ ፔንስልቬንያ፣የብልሽት ቦታዎች፣በርካታ ወኪል ድርጅቶች እና በበርካታ ገዥወች ምላሽ የሰጡበት ወሳኝ ክፍል ነበር 
+Hypothesis: በዓለም ንግድ ማእከል ሰዎች ለመግባባት ተቸግረው ነበር ምክንያቱም መብራት ስለጠፋ እና የስልክ መስመሮች ስለቆሙ ነው",1,neutral,1,1.0,1.0
+408,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በቀላሉ ከሚገኙ የመረጃ ቋቶች ዉስጥ የመንጃ ፍቃዱን፣ የመኪና ምዝገባውን እና የስልክ ዝርዝሩን ማግኘት ይቻል ነበር 
+Hypothesis: መርማሪዎች ሙያዊ የመረጃ ቋቶችን ለማግኘትም ጠይቀዋል",1,neutral,1,1.0,1.0
+430,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ዋጋችንን ዝቅ ካደረግን፣ ይህንን ተልዕኮ ለማሳካት እንዲረዳን ወደ እርስዎ መተን፣ የኛ ታዳሚ አባላት፣ ትንሽ አስተዋፅዖ እንዲሰጡን መጠየቅ አለብን 
+Hypothesis: ያለእርስዎ ገንዘብ እኛ የእውነት ከፈለግን ዋጋችንን ዝቅ ማድረግ እንችላለን ነገርግን አለቃችን ምቾቱን ይወዳል",2,contradiction,2,1.0,1.0
+432,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: 00 ወደ 400 ለሚጠጉ የኢንዲያናፖሊስ አካባቢ ልጆች መመሪያ፣ ማበረታቻ እና ፈቃድ እንድንሰጥ ረድቶናል 
+Hypothesis: ለቸር ለገሳወቻችን ምስጋና ይግባቸውና ለኢንዲያናፖሊስ ወላጅ አልባ ህፃናት ኮንሰርት እንድትሰራ ቤዮንሴን መጋበዝ ቻልን",1,neutral,1,1.0,1.0
+435,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: መጀመሪያ ላይ ግለሰቦች ዓመታዊ ያልተገደበ $1,000 ወይም ከዚያ በላይ ለመንግሥት ጸሐፊ ክበብ፣ ወይም $500 ወይም ከዚያ በላይ ለመንግሥት ጸሐፊ ተባባሪዎች ስጦታ በማድረግ መሳተፍ ይችላሉ 
+Hypothesis: ግለሰቦች የ $50 ትንሽ እርዳታ ካደረጉ በኋላ መሳተፍ ይችላሉ",2,contradiction,2,1.0,1.0
+451,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በቀላሉ የታችኛውን ክፍል ይንቀሉት, የሚመለከተውን አማራጭ ያረጋግጡ, አስፈላጊ ከሆነ በአድራሻዎ ላይ ማንኛውንም ለውጥ ያድርጉ እና በተዘጋው ፖስታ ውስጥ ይላኩት 
+Hypothesis: ያንተ ኣድራሻ ያለበት ነጭ ፖስታ ተቀምጦልሃል",1,neutral,1,1.0,1.0
+460,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: እባኮትን አንለግስም ላሉት ሰወች መልዕክት እንዳትልክላቸው 
+Hypothesis: አንለግም ያሉት ሰወች ሥም ዝርዝራቸው ለአለም እንዲታይ ታትሟል፣ ስለዚህ እመኑኝ፣ እንደዛ ማፈር አትፈልጉም",1,neutral,1,1.0,1.0
+468,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: አዲስ የመጡ እቃወች እያንዳንዱ ስጦታ ልዩነት ያመጣል 
+Hypothesis: ሁሉም ስጦታዎች በየወሩ መጽሔታችን ውስጥ ይመዘገባሉ እና ማስታወቂያቸው ይወጣል",1,neutral,1,1.0,1.0
+472,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise:  $365,000  ግባችን ላይ ለመድረስ ከጓደኞቻችን እና እንደርስዎ ካሉ ተከታዮቻችን ብዙ ይቀረናል 
+Hypothesis: በእውነቱ የገንዘብ ግባችንን በሦስት እጥፍ እንደምናሳድግ ተስፋ እናደርጋለን",1,neutral,1,1.0,1.0
+502,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: እንክብካቤ በአትሌቲክስ አፈጻጸም ላይ የበለጠ ጉልህ ተጽእኖ ስላለው ብቻ ግን ተፈጥሮ ለዘብተኛ ሆናለች ማለት አይደለም 
+Hypothesis: የአትሌቲክስ አቅም ከጄኔቲክስ ይልቅ በልምምድ የበለጠ ይጎዳል",0,neutral,1,0.0,0.0
+510,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ለሰው ልጅ የማጽናኛ ሽልማት ግን አለ 
+Hypothesis: የማጽናኛ ሽልማቱ ለእያንዳንዱ ሰው ነጻ ሁለት የፍጥነት ማደባለቂያ ነው",1,neutral,1,1.0,1.0
+514,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በእነዚህ ድረ፡ገጾች  ላይ ለውርርድ የሚደረጉ ዝግጅቶች ስፖርቶች ብቻ አይደሉም 
+Hypothesis: እነዚህ ድረ፡ገጾች  በስፖርት ዝግጅቶች ላይ ያለ ውርርድ ብቻ ይቀበላሉ",2,contradiction,2,1.0,1.0
+524,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በዚህ አሳዛኝ የሲቪል ነጻነት መዝገብ ላይ በዋይት ሀውስ የመጀመሪያ የጉዞ ቢሮ ምርመራ  FBIን አላግባብ መጠቀም  እና ፋይልጌት እየተባለ መጠራቱ ነው 
+Hypothesis: ዋይት ሀውስ ኤፍቢአይ በ አግባቡ ይጠቀማል",2,contradiction,2,1.0,1.0
+525,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: ቱንግ በንብረት ተንታኞች ላይ እርምጃ እንደሚወስድ ቃል ገብቷል፣ ነገር ግን ብዙዎች የእሱ ጩኸት ከንክሻው የከፋ እንደሚሆን ያስባሉ 
+Hypothesis: ቱንግ ስለ ንብረት ገማቾች ግድ የለውም",2,contradiction,2,1.0,1.0
+550,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በትሀሳኡሩስ ውስጥ እንደዚህ ያለ ትርጉም ማግኘት አልቻልኩም  
+Hypothesis: ትሀሳኡሩስ ውስጥ ተመለከትኩ እና ትርጓሜ አላገኘሁም",0,neutral,1,0.0,0.0
+560,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: አንድ ሰው የ1984 እትም ካለው፣ ከአጭር ጊዜ (እና ብዙም ውድ ያልሆነ) ማሟያ ከመግዛት ይልቅ ይህን መጽሐፍ በመግዛቱ ቅር ሊለው ይችላል 
+Hypothesis: አቅርቦቱ ከመጽሐፉ ርካሽ ነው",0,contradiction,2,0.0,0.0
+567,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በመጨረሻም ፣ አንድ ሰው የተለየ ትርጉም ካለው ማራዘም መጠንቀቅ አለበት 
+Hypothesis: አዘጋጆች የተቀጠሩት በተለምዶ ይህን አይነት ስህተት ለመያዝ ነው",1,neutral,1,1.0,1.0
+569,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በመጨረሻም ፣ አንድ ሰው የተለየ ትርጉም ካለው ማራዘም መጠንቀቅ አለበት 
+Hypothesis: ረዘም ያለ መግለጫ ለመስጠት ሲሞክር ትርጉሙ ሊለወጥ ይችላል",0,neutral,1,0.0,0.0
+570,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በሙቀት እራስህን እንዲያዞርህ አድርግ 
+Hypothesis: በሰዎች ጭንቅላት ላይ ሙቀት መጨመር ትኩረታቸውን እና ተመስጧቸውን ለማሻሻል ጥሩ መንገድ ነው",2,neutral,1,0.0,0.0
+586,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: በዚህ ሁሉ ላይ፣ ልብ የሚነካ ጽሁፍ አንዳንድ ጊዜ የማይረሳና ችግሩን የሚያባብስ የመሆን የማያስደስት እውነታ አለን 
+Hypothesis:  በጥሩ ሁኔታ የተጻፈ ጽሁፎች ብዙ ጊዜ ከመጥፎ የእጅ ጽሁፎች  ይልቅ ለማስታወስ ይቀላሉ",0,neutral,1,0.0,0.0
+591,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: አንዳንድ ጊዜ እባብ የመሰለ ነው 
+Hypothesis: አንዳንዴ ለመለየት በጣም አስቸጋሪ ሊሆን ይችላል",0,neutral,1,0.0,0.0
+599,3,"Given the following premise and hypothesis in Amharic, identify if the premise entails, contradicts, or is neutral towards the hypothesis. Please respond with exact 'entailment', 'contradiction', or 'neutral'. 
+
+Premise: አንድ የቴኔሲ መረጃ ሰጭ የውሻ አየር በማለት ሞቃታማ፣ ዝናብ አልባ የአየር ሁኔታ ለመግለፅ ተጠቅሟል፣ ይህም የውሻ ቀናትን ከሚለው አገላለጽ የነሐሴን ደረቅ የአየር ሁኔታ የሚያመለክት ሊሆን ይችላል 
+Hypothesis: በነሃሴ ወር  የአየር ሁኔታው ​​​​ሞቃታማ እና ዝናብ የሌለበት ነው",0,neutral,1,0.0,0.0

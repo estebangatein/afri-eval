@@ -1,0 +1,207 @@
+### RESPONSE afrimgsm_swa_7
+Hatua ya 1: 40% ya GB 200 = 0.4 × 200 = GB 80.
+Hatua ya 2: Muda wa kupakua GB 80 = 80 ÷ 2 = dakika 40.
+Hatua ya 3: Kuanza upya kunachukua dakika 20.
+Hatua ya 4: Kisha anapakua faili lote tena: 200 ÷ 2 = dakika 100.
+Hatua ya 5: Jumla = 40 + 20 + 100 = dakika 160.
+
+**Jibu: Dakika 160**
+### END
+
+### RESPONSE afrimgsm_swa_19
+Hatua ya 1: Ili wastani uwe maili 4 kwa saa kwa maili 12, jumla ya muda lazima iwe 12 ÷ 4 = saa 3.
+Hatua ya 2: Tayari ametumia saa 1 + saa 1 = saa 2.
+Hatua ya 3: Muda uliosalia = 3 − 2 = saa 1.
+Hatua ya 4: Maili alizotembea = 4 + 2 = 6, kwa hiyo zimesalia 12 − 6 = maili 6.
+Hatua ya 5: Kasi inayohitajika = 6 ÷ 1 = maili 6 kwa saa.
+
+**Jibu: Maili 6 kwa saa**
+### END
+
+### RESPONSE afrimgsm_swa_23
+Hatua ya 1: Kuanzia saa 7:00 mchana hadi saa 11:00 jioni ni saa 11 − 7 = saa 4.
+Hatua ya 2: Mshumaa unayeyuka sentimita 2 kila saa, kwa hiyo 4 × 2 = sentimita 8.
+
+**Jibu: Sentimita 8**
+### END
+
+### RESPONSE afrimgsm_swa_27
+Hatua ya 1: Katika siku 60 atakula vipande 60 vya aiskrimu.
+Hatua ya 2: Katoni moja ina vipande 15, kwa hiyo atahitaji 60 ÷ 15 = katoni 4.
+Hatua ya 3: Gharama = 4 × $4.00 = $16.00.
+
+**Jibu: $16**
+### END
+
+### RESPONSE afrimgsm_swa_32
+Hatua ya 1: Saa kwa siku kwa mbwa wote = 10 × 0.5 = saa 5.
+Hatua ya 2: Saa kwa wiki = 5 × 7 = saa 35.
+
+**Jibu: Saa 35**
+### END
+
+### RESPONSE afrimgsm_swa_44
+Hatua ya 1: Mishumaa 20 inahitaji pauni 20 ÷ 10 = pauni 2 za nta.
+Hatua ya 2: Gharama = 2 × $10 = $20.
+Hatua ya 3: Mapato = 20 × $2 = $40.
+Hatua ya 4: Faida = $40 − $20 = $20.
+
+**Jibu: $20**
+### END
+
+### RESPONSE afrimgsm_swa_46
+Hatua ya 1: Karatasi alizotumia kazini = 220 (moja kwa kila kikombe).
+Hatua ya 2: Acha x iwe idadi ya karatasi katika kifurushi: 80 + x − 220 = 23.
+Hatua ya 3: 80 + x = 23 + 220 = 243.
+Hatua ya 4: x = 243 − 80 = 163.
+
+**Jibu: Karatasi 163**
+### END
+
+### RESPONSE afrimgsm_swa_53
+Hatua ya 1: Alhamisi: (6 × $60) + (4 × $40) = $360 + $160 = $520.
+Hatua ya 2: Ijumaa: 12 × $40 = $480.
+Hatua ya 3: Siku yenye mapato mengi zaidi ni Alhamisi. Tofauti = $520 − $480 = $40.
+
+**Jibu: $40**
+### END
+
+### RESPONSE afrimgsm_swa_54
+Hatua ya 1: Watoto wa paka waliotwaa = 7.
+Hatua ya 2: Patchy ana mara tatu ya hao: 3 × 7 = 21.
+Hatua ya 3: Trixie ana 12.
+Hatua ya 4: Jumla = 7 + 21 + 12 = 40.
+
+**Jibu: Watoto wa paka 40**
+### END
+
+### RESPONSE afrimgsm_swa_61
+Hatua ya 1: Gharama ya kitambaa na mtengeneza vito = $500 + $800 = $1300.
+Hatua ya 2: Bima = 10% ya $1300 = $130.
+Hatua ya 3: Jumla = $1300 + $130 = $1430.
+
+**Jibu: $1430**
+### END
+
+### RESPONSE afrimgsm_swa_65
+Hatua ya 1: Kusoma kitabu = nusu ya saa 2 = saa 1.
+Hatua ya 2: Kila mara anatumia 2 + 1 = saa 3.
+Hatua ya 3: Kwa wiki: 3 × 3 = saa 9.
+Hatua ya 4: Kwa wiki 4: 9 × 4 = saa 36.
+
+**Jibu: Saa 36**
+### END
+
+### RESPONSE afrimgsm_swa_69
+Hatua ya 1: Marupurupu ya wiki 8 = 8 × $5 = $40.
+Hatua ya 2: Pesa alizoanza nazo = $100 − $40 = $60.
+
+**Jibu: $60**
+### END
+
+### RESPONSE afrimgsm_swa_76
+Hatua ya 1: Siku 180 za kwanza: 180 × kikombe 1 = vikombe 180.
+Hatua ya 2: Siku zilizosalia za mwaka = 365 − 180 = siku 185.
+Hatua ya 3: Siku 185 × vikombe 2 = vikombe 370.
+Hatua ya 4: Jumla = 180 + 370 = vikombe 550.
+Hatua ya 5: Mifuko = 550 ÷ 110 = 5.
+
+**Jibu: Mifuko 5**
+### END
+
+### RESPONSE afrimgsm_swa_81
+Hatua ya 1: Vibandiko alivyopata: 10 + 21 + 23 = 54.
+Hatua ya 2: Alivyotoa/kutumia: 9 + 28 = 37.
+Hatua ya 3: Vilivyosalia = 54 − 37 = 17.
+
+**Jibu: Vibandiko 17**
+### END
+
+### RESPONSE afrimgsm_swa_83
+Hatua ya 1: Idadi ya waridi = 3 × 25 = 75.
+Hatua ya 2: Idadi ya miiba = 75 × 8 = 600.
+
+**Jibu: Miiba 600**
+### END
+
+### RESPONSE afrimgsm_swa_86
+Hatua ya 1: Mara ya kwanza: 4.
+Hatua ya 2: Mara ya pili: mara tatu ya ya kwanza = 3 × 4 = 12.
+Hatua ya 3: Mara ya tatu: nusu ya ya pili = 12 ÷ 2 = 6.
+Hatua ya 4: Jumla = 4 + 12 + 6 = 22.
+
+**Jibu: Mara 22**
+### END
+
+### RESPONSE afrimgsm_swa_92
+Hatua ya 1: James ana miaka 10 na ni mdogo kwa Corey kwa mwaka 1, kwa hiyo Corey ana miaka 11.
+Hatua ya 2: Amy ana miaka 2 chini ya Corey: 11 − 2 = miaka 9.
+Hatua ya 3: Amy ana miaka 5 zaidi ya Jackson: 9 − 5 = miaka 4.
+
+**Jibu: Jackson ana miaka 4**
+### END
+
+### RESPONSE afrimgsm_swa_98
+Hatua ya 1: Magari ya awali = 30.
+Hatua ya 2: Yaliyopita katika dakika 15 za pili = 20, na yaliyoondoka barabarani = 5.
+Hatua ya 3: Yaliyopita katika dakika 15 za kwanza = 30 − 20 − 5 = 5.
+
+**Jibu: Magari 5**
+### END
+
+### RESPONSE afrimgsm_swa_109
+Hatua ya 1: Gharama ya mafuta = 10 × $3.00 = $30.
+Hatua ya 2: Rejesho = 10 × $0.20 = $2.
+Hatua ya 3: Gharama halisi = $30 − $2 = $28.
+
+**Jibu: $28**
+### END
+
+### RESPONSE afrimgsm_swa_118
+Hatua ya 1: Magari ya kontena 2 za kwanza = 2 × 5 = 10.
+Hatua ya 2: Magari yaliyoletwa siku ya pili = 30 − 10 = 20.
+Hatua ya 3: Kontena za siku ya pili = 20 ÷ 5 = 4.
+
+**Jibu: Kontena 4**
+### END
+
+### RESPONSE afrimgsm_swa_123
+Hatua ya 1: Saa 3 za kwanza: 3 × maili 10 = maili 30.
+Hatua ya 2: Saa zilizosalia = 7 − 3 = saa 4.
+Hatua ya 3: Saa 4 × maili 5 = maili 20.
+Hatua ya 4: Jumla = 30 + 20 = maili 50.
+
+**Jibu: Maili 50**
+### END
+
+### RESPONSE afrimgsm_swa_125
+Hatua ya 1: Acha x iwe idadi ya vijiko katika kifurushi alichonunua Julia.
+Hatua ya 2: Jumla kabla ya kuonja = x + 5. Baada ya kutumia 3: x + 5 − 3 = 12.
+Hatua ya 3: x + 2 = 12, kwa hiyo x = 10.
+
+**Jibu: Vijiko 10**
+### END
+
+### RESPONSE afrimgsm_swa_130
+Hatua ya 1: Theluthi moja ya 60 = 20 wanaondoka.
+Hatua ya 2: Waliosalia = 60 − 20 = 40.
+Hatua ya 3: Kisha 10 wanaondoka: 40 − 10 = 30.
+
+**Jibu: Wafanyakazi 30**
+### END
+
+### RESPONSE afrimgsm_swa_131
+Hatua ya 1: Matumizi ya Juni = $500 − $60 = $440.
+Hatua ya 2: Jumla = $500 + $440 = $940.
+
+**Jibu: $940**
+### END
+
+### RESPONSE afrimgsm_swa_133
+Hatua ya 1: Jumatatu: maili 4.
+Hatua ya 2: Jumanne: 6 × 4 = maili 24.
+Hatua ya 3: Jumatatu na Jumanne: 4 + 24 = maili 28.
+Hatua ya 4: Jumatano: 41 − 28 = maili 13.
+
+**Jibu: Maili 13**
+### END

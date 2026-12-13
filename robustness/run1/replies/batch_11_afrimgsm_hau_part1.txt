@@ -1,0 +1,205 @@
+### RESPONSE afrimgsm_hau_2
+Mataki na 1: Jimillar kuɗin da Josh ya kashe = $80,000 + $50,000 = $130,000.
+Mataki na 2: Darajar gidan ta ƙaru da 150%, don haka sabuwar daraja = $80,000 × (1 + 1.5) = $80,000 × 2.5 = $200,000.
+Mataki na 3: Riba = $200,000 − $130,000 = $70,000.
+
+Amsa: **$70,000**
+### END
+
+### RESPONSE afrimgsm_hau_3
+Mataki na 1: Yana gudu sau 3 a mako.
+Mataki na 2: Kowane gudu mita 60 ne, don haka 3 × 60 = 180.
+
+Amsa: **mita 180**
+### END
+
+### RESPONSE afrimgsm_hau_4
+Mataki na 1: Kowace kaza tana cin kofi 3 a rana. Ga kaji 20: 20 × 3 = kofi 60.
+Mataki na 2: Abincin safe da na rana = 15 + 25 = kofi 40.
+Mataki na 3: Abincin ƙarshen rana = 60 − 40 = kofi 20.
+
+Amsa: **kofi 20**
+### END
+
+### RESPONSE afrimgsm_hau_7
+Mataki na 1: 40% na 200 GB = 80 GB.
+Mataki na 2: Saukar da 80 GB a 2 GB a minti ɗaya = minti 40.
+Mataki na 3: Sake farawa na Window = minti 20.
+Mataki na 4: Sake sauke dukan 200 GB daga farko = 200 ÷ 2 = minti 100.
+Mataki na 5: Jimilla = 40 + 20 + 100 = minti 160.
+
+Amsa: **Zai ɗauki minti 160 (awa 2 da minti 40)**
+### END
+
+### RESPONSE afrimgsm_hau_9
+Mataki na 1: Sa'o'i 40 na farko: 40 × $10 = $400.
+Mataki na 2: Sa'o'in obatayim = 45 − 40 = sa'o'i 5.
+Mataki na 3: Albashin obatayim a kowace awa = $10 × 1.2 = $12.
+Mataki na 4: Albashin obatayim = 5 × $12 = $60.
+Mataki na 5: Jimilla = $400 + $60 = $460.
+
+Amsa: **$460**
+### END
+
+### RESPONSE afrimgsm_hau_20
+Mataki na 1: An zubar da lita 1 daga cikin lita 10 na ruwan lemu, saura lita 9.
+Mataki na 2: Ruwa a cikin lemun = 2/3 × 9 = lita 6.
+Mataki na 3: Ruwa a cikin abarba = 3/5 × 15 = lita 9.
+Mataki na 4: Jimilla = 6 + 9 = lita 15.
+
+Amsa: **lita 15**
+### END
+
+### RESPONSE afrimgsm_hau_21
+Mataki na 1: Ɗan Raymond yanzu yana da shekaru 23.
+Mataki na 2: Don haka an haifi ɗan shekaru 23 da suka wuce.
+(Shekarun Raymond: 31 + 6 = 37; yana da shekaru 37 − 23 = 14 lokacin da aka haifi ɗansa.)
+
+Amsa: **Shekaru 23 da suka wuce**
+### END
+
+### RESPONSE afrimgsm_hau_24
+Mataki na 1: $19.50 shine 100% − 25% = 75% na farashin asali.
+Mataki na 2: Farashin asali = $19.50 ÷ 0.75 = $26.
+
+Amsa: **$26**
+### END
+
+### RESPONSE afrimgsm_hau_27
+Mataki na 1: Kowane kwali yana da ice cream 15, kuma tana ci ɗaya kowane dare.
+Mataki na 2: Kwanaki 60 ÷ 15 = kwali 4.
+Mataki na 3: 4 × $4.00 = $16.
+
+Amsa: **$16.00**
+### END
+
+### RESPONSE afrimgsm_hau_30
+Mataki na 1: Jimillar sassan resho = 7 + 11 = 18.
+Mataki na 2: Kowane sashi = 162 ÷ 18 = 9.
+Mataki na 3: Shekarun Allen yanzu = 11 × 9 = 99.
+Mataki na 4: Bayan shekaru 10 = 99 + 10 = 109.
+
+Amsa: **Shekaru 109**
+### END
+
+### RESPONSE afrimgsm_hau_34
+Mataki na 1: Rabin na Raymond = 40 ÷ 2 = 20.
+Mataki na 2: Haruna = 20 + 5 = 25.
+Mataki na 3: Siobhan = 25 − 2 = 23.
+
+Amsa: **23**
+### END
+
+### RESPONSE afrimgsm_hau_39
+Mataki na 1: Gudun sassarfa = mil 3 a awa; wannan rabin gudun gudu ne, don haka gudu = mil 6 a awa.
+Mataki na 2: Gudu ninki 4 na tafiya ne, don haka tafiya = 6 ÷ 4 = mil 1.5 a awa.
+Mataki na 3: Lokacin gudu = 1/3 × 6 = awa 2; tafiya = 2/3 × 6 = awa 4.
+Mataki na 4: Nisan gudu = 2 × 6 = mil 12; nisan tafiya = 4 × 1.5 = mil 6.
+Mataki na 5: Jimilla = 12 + 6 = mil 18.
+
+Amsa: **mil 18**
+### END
+
+### RESPONSE afrimgsm_hau_43
+Mataki na 1: Jaka tana da gram 300 da amfani sau 5, don haka kowane amfani = 300 ÷ 5 = gram 60.
+Mataki na 2: Kowane amfani (gram 60) = calories 250.
+Mataki na 3: Calories da suka rage = 2000 − 1800 = 200.
+Mataki na 4: 200 ÷ 250 = 0.8 na amfani ɗaya; 0.8 × 60 = gram 48.
+
+Amsa: **gram 48**
+### END
+
+### RESPONSE afrimgsm_hau_48
+Mataki na 1: ƙafa 4 = 4 × 12 = inci 48.
+Mataki na 2: 48 ÷ 6 = 8.
+
+Amsa: **Guntu 8**
+### END
+
+### RESPONSE afrimgsm_hau_52
+Mataki na 1: Nauyin littattafan ban dariya 30 = 30 × 1/4 = fam 7.5.
+Mataki na 2: Saura da zai cire = 15 − 7.5 = fam 7.5.
+Mataki na 3: Kayan wasa = 7.5 ÷ 1/2 = 15.
+
+Amsa: **Kayan wasa 15**
+### END
+
+### RESPONSE afrimgsm_hau_53
+Mataki na 1: Alhamis: (6 × $60) + (4 × $40) = $360 + $160 = $520.
+Mataki na 2: Juma'a: 12 × $40 = $480.
+Mataki na 3: Alhamis ta fi samun kuɗi. Bambanci = $520 − $480 = $40.
+
+Amsa: **$40 (a ranar Alhamis)**
+### END
+
+### RESPONSE afrimgsm_hau_56
+Mataki na 1: Kuɗin kowane zuwa = $7 + $7 = $14.
+Mataki na 2: $42 ÷ $14 = 3.
+
+Amsa: **Sau 3**
+### END
+
+### RESPONSE afrimgsm_hau_68
+Mataki na 1: Mata = 60, maza = 2 × 60 = 120.
+Mataki na 2: Jimillar ɗalibai = 60 + 120 = 180.
+Mataki na 3: Malamai = 180 ÷ 5 = 36.
+
+Amsa: **Malamai 36**
+### END
+
+### RESPONSE afrimgsm_hau_70
+Mataki na 1: Azuzuwan ranakun mako = 5 × 5 = 25.
+Mataki na 2: Jimillar azuzuwa a mako = 25 + 8 = 33.
+Mataki na 3: Ɗalibai = 33 × 15 = 495.
+Mataki na 4: Kuɗi = 495 × $15 = $7,425.
+
+Amsa: **$7,425**
+### END
+
+### RESPONSE afrimgsm_hau_79
+Mataki na 1: Rangwame = 30% na $100 = $30.
+Mataki na 2: Kuɗin da ya kashe = $100 − $30 = $70.
+
+Amsa: **$70**
+### END
+
+### RESPONSE afrimgsm_hau_83
+Mataki na 1: Furanni = 3 × 25 = 75.
+Mataki na 2: Ƙayoyi = 75 × 8 = 600.
+
+Amsa: **Ƙayoyi 600**
+### END
+
+### RESPONSE afrimgsm_hau_84
+Mataki na 1: Bari rashin nasara = x; nasara = x + 8.
+Mataki na 2: x + (x + 8) = 22, don haka 2x = 14, x = 7.
+Mataki na 3: Nasara = 7 + 8 = 15.
+
+Amsa: **Wasanni 15**
+### END
+
+### RESPONSE afrimgsm_hau_86
+Mataki na 1: Karo na farko = 4.
+Mataki na 2: Karo na biyu = 3 × 4 = 12.
+Mataki na 3: Karo na uku = 12 ÷ 2 = 6.
+Mataki na 4: Jimilla = 4 + 12 + 6 = 22.
+
+Amsa: **Sau 22**
+### END
+
+### RESPONSE afrimgsm_hau_94
+Mataki na 1: Karnuka = 60.
+Mataki na 2: Kuliyoyi = 2 × 60 = 120.
+Mataki na 3: Zomaye = (60 + 120) − 12 = 168.
+Mataki na 4: Jimilla = 60 + 120 + 168 = 348.
+
+Amsa: **Dabbobi 348**
+### END
+
+### RESPONSE afrimgsm_hau_106
+Mataki na 1: Ganuwa mai kauri inci 1 tana rage kowace girma da inci 2 (ɗaya a kowane gefe): 5 − 2 = 3, 6 − 2 = 4, 4 − 2 = 2.
+Mataki na 2: Girman ciki na akwati ɗaya = 3 × 4 × 2 = 24 inci mai kubik.
+Mataki na 3: Akwatuna 3 = 3 × 24 = 72.
+
+Amsa: **Inci mai kubik 72**
+### END

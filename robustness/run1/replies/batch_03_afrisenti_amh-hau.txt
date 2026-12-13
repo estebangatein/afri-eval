@@ -1,0 +1,300 @@
+### RESPONSE afrisenti_amh_10
+Positive
+### END
+### RESPONSE afrisenti_amh_161
+Negative
+### END
+### RESPONSE afrisenti_amh_190
+Negative
+### END
+### RESPONSE afrisenti_amh_193
+Neutral
+### END
+### RESPONSE afrisenti_amh_245
+Neutral
+### END
+### RESPONSE afrisenti_amh_328
+Neutral
+### END
+### RESPONSE afrisenti_amh_357
+Negative
+### END
+### RESPONSE afrisenti_amh_362
+Negative
+### END
+### RESPONSE afrisenti_amh_380
+Negative
+### END
+### RESPONSE afrisenti_amh_383
+Negative
+### END
+### RESPONSE afrisenti_amh_438
+Negative
+### END
+### RESPONSE afrisenti_amh_473
+Neutral
+### END
+### RESPONSE afrisenti_amh_539
+Negative
+### END
+### RESPONSE afrisenti_amh_558
+Neutral
+### END
+### RESPONSE afrisenti_amh_560
+Positive
+### END
+### RESPONSE afrisenti_amh_589
+Negative
+### END
+### RESPONSE afrisenti_amh_624
+Positive
+### END
+### RESPONSE afrisenti_amh_667
+Neutral
+### END
+### RESPONSE afrisenti_amh_676
+Negative
+### END
+### RESPONSE afrisenti_amh_704
+Neutral
+### END
+### RESPONSE afrisenti_amh_784
+Neutral
+### END
+### RESPONSE afrisenti_amh_798
+Neutral
+### END
+### RESPONSE afrisenti_amh_835
+Negative
+### END
+### RESPONSE afrisenti_amh_848
+Positive
+### END
+### RESPONSE afrisenti_amh_851
+Negative
+### END
+### RESPONSE afrisenti_amh_871
+Positive
+### END
+### RESPONSE afrisenti_amh_910
+Positive
+### END
+### RESPONSE afrisenti_amh_930
+Negative
+### END
+### RESPONSE afrisenti_amh_950
+Positive
+### END
+### RESPONSE afrisenti_amh_957
+Negative
+### END
+### RESPONSE afrisenti_amh_987
+Neutral
+### END
+### RESPONSE afrisenti_amh_1019
+Negative
+### END
+### RESPONSE afrisenti_amh_1063
+Negative
+### END
+### RESPONSE afrisenti_amh_1074
+Negative
+### END
+### RESPONSE afrisenti_amh_1079
+Neutral
+### END
+### RESPONSE afrisenti_amh_1091
+Positive
+### END
+### RESPONSE afrisenti_amh_1116
+Negative
+### END
+### RESPONSE afrisenti_amh_1322
+Negative
+### END
+### RESPONSE afrisenti_amh_1354
+Negative
+### END
+### RESPONSE afrisenti_amh_1597
+Positive
+### END
+### RESPONSE afrisenti_amh_1604
+Negative
+### END
+### RESPONSE afrisenti_amh_1631
+Negative
+### END
+### RESPONSE afrisenti_amh_1669
+Neutral
+### END
+### RESPONSE afrisenti_amh_1671
+Neutral
+### END
+### RESPONSE afrisenti_amh_1707
+Negative
+### END
+### RESPONSE afrisenti_amh_1729
+Negative
+### END
+### RESPONSE afrisenti_amh_1736
+Negative
+### END
+### RESPONSE afrisenti_amh_1777
+Negative
+### END
+### RESPONSE afrisenti_amh_1799
+Positive
+### END
+### RESPONSE afrisenti_amh_1953
+Negative
+### END
+### RESPONSE afrisenti_hau_113
+Negative
+### END
+### RESPONSE afrisenti_hau_126
+Positive
+### END
+### RESPONSE afrisenti_hau_222
+Positive
+### END
+### RESPONSE afrisenti_hau_469
+Positive
+### END
+### RESPONSE afrisenti_hau_495
+Positive
+### END
+### RESPONSE afrisenti_hau_515
+Neutral
+### END
+### RESPONSE afrisenti_hau_523
+Positive
+### END
+### RESPONSE afrisenti_hau_789
+Positive
+### END
+### RESPONSE afrisenti_hau_831
+Positive
+### END
+### RESPONSE afrisenti_hau_868
+Positive
+### END
+### RESPONSE afrisenti_hau_870
+Positive
+### END
+### RESPONSE afrisenti_hau_898
+Positive
+### END
+### RESPONSE afrisenti_hau_1086
+Positive
+### END
+### RESPONSE afrisenti_hau_1284
+Positive
+### END
+### RESPONSE afrisenti_hau_1322
+Positive
+### END
+### RESPONSE afrisenti_hau_1403
+Negative
+### END
+### RESPONSE afrisenti_hau_1494
+Negative
+### END
+### RESPONSE afrisenti_hau_1519
+Positive
+### END
+### RESPONSE afrisenti_hau_1756
+Neutral
+### END
+### RESPONSE afrisenti_hau_1773
+Neutral
+### END
+### RESPONSE afrisenti_hau_2098
+Neutral
+### END
+### RESPONSE afrisenti_hau_2105
+Neutral
+### END
+### RESPONSE afrisenti_hau_2136
+Positive
+### END
+### RESPONSE afrisenti_hau_2160
+Negative
+### END
+### RESPONSE afrisenti_hau_2196
+Neutral
+### END
+### RESPONSE afrisenti_hau_2267
+Negative
+### END
+### RESPONSE afrisenti_hau_2297
+Neutral
+### END
+### RESPONSE afrisenti_hau_2384
+Neutral
+### END
+### RESPONSE afrisenti_hau_2414
+Neutral
+### END
+### RESPONSE afrisenti_hau_2568
+Neutral
+### END
+### RESPONSE afrisenti_hau_2577
+Neutral
+### END
+### RESPONSE afrisenti_hau_2881
+Negative
+### END
+### RESPONSE afrisenti_hau_2883
+Positive
+### END
+### RESPONSE afrisenti_hau_2918
+Neutral
+### END
+### RESPONSE afrisenti_hau_3372
+Neutral
+### END
+### RESPONSE afrisenti_hau_3395
+Neutral
+### END
+### RESPONSE afrisenti_hau_3572
+Negative
+### END
+### RESPONSE afrisenti_hau_4150
+Negative
+### END
+### RESPONSE afrisenti_hau_4410
+Negative
+### END
+### RESPONSE afrisenti_hau_4552
+Negative
+### END
+### RESPONSE afrisenti_hau_4553
+Negative
+### END
+### RESPONSE afrisenti_hau_4603
+Negative
+### END
+### RESPONSE afrisenti_hau_4610
+Negative
+### END
+### RESPONSE afrisenti_hau_4653
+Negative
+### END
+### RESPONSE afrisenti_hau_4668
+Negative
+### END
+### RESPONSE afrisenti_hau_4688
+Neutral
+### END
+### RESPONSE afrisenti_hau_4817
+Negative
+### END
+### RESPONSE afrisenti_hau_5085
+Negative
+### END
+### RESPONSE afrisenti_hau_5161
+Negative
+### END
+### RESPONSE afrisenti_hau_5291
+Negative
+### END
