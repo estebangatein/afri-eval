@@ -11,10 +11,13 @@
 set -euo pipefail
 
 # ---------- where the data lives on the cluster (edit if needed) ----------
-MAIN_OUT_SRC="/scratch-shared/$USER/judge_outputs"           # main study verdicts
-MAIN_IN_SRC="/scratch-shared/$USER/judge_inputs"             # prompts sent to judges (optional)
-RESULTS_SRC="/scratch-shared/$USER/results"                  # metrics_*.json, master_summary.csv
-ROB_OUT_SRC="$HOME/robustness_results/judge_outputs"         # robustness verdicts
+# Each line tries several places and keeps the first that exists.
+pick() { for d in "$@"; do [ -d "$d" ] && { echo "$d"; return; }; done; echo "$1"; }
+MAIN_OUT_SRC=$(pick "$HOME/judge_outputs" "$HOME/snellius_pipeline/judge_outputs" "$HOME/results/judge_outputs" "/scratch-shared/$USER/judge_outputs")   # main study verdicts
+MAIN_IN_SRC=$(pick "$HOME/judge_inputs" "$HOME/snellius_pipeline/judge_inputs" "/scratch-shared/$USER/judge_inputs")      # prompts sent to judges (optional)
+RESULTS_SRC=$(pick "$HOME/results" "$HOME/snellius_pipeline/results" "/scratch-shared/$USER/results")                     # metrics_*.json, master_summary.csv
+ROB_OUT_SRC=$(pick "$HOME/robustness_results/judge_outputs" "$HOME/claude_robustness/judge_outputs")                         # robustness verdicts
+# To force a folder, replace a line with e.g.  MAIN_OUT_SRC="/home/you/some/folder"
 # ---------------------------------------------------------------------------
 
 REPO_URL="${REPO_URL:-https://github.com/estebangatein/llm-judge-african-langs.git}"
@@ -33,8 +36,9 @@ echo "  (sizes are before compression; JSONL usually shrinks 5-10x with gzip)"
 if [ "${1:-}" = "--check" ]; then
     echo
     echo "Other places that might hold judge outputs (first 20):"
-    find "$HOME" /scratch-shared/"$USER" /projects 2>/dev/null -maxdepth 4 -type d \
-         \( -name judge_outputs -o -name results -o -name judge_inputs \) 2>/dev/null | head -20
+    find "$HOME" /scratch-shared/"$USER" -maxdepth 4 -type d \
+         \( -name 'judge_outputs*' -o -name 'results*' -o -name 'judge_inputs*' \) 2>/dev/null \
+         | grep -v anon_release | while read -r d; do printf "  %-8s %s\n" "$(du -sh "$d" 2>/dev/null | cut -f1)" "$d"; done | head -25
     exit 0
 fi
 
