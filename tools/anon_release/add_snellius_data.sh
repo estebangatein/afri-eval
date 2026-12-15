@@ -55,8 +55,7 @@ copy_gz() {   # $1 = source dir, $2 = destination dir inside the repo
     mkdir -p "$dst"
     cp -a "$src"/. "$dst"/
     find "$dst" \( -name '__pycache__' -o -name '.ipynb_checkpoints' \) -prune -exec rm -rf {} +
-    find "$dst" -type f \( -name '*.jsonl' -o -name '*.json' -o -name '*.csv' \) -size +1M -print0 \
-        | xargs -0 -r gzip -f -9
+    find "$dst" -type f \( -name '*.jsonl' -o -name '*.json' -o -name '*.csv' \) -size +1M -exec gzip -f -9 {} +
 }
 copy_gz "$MAIN_OUT_SRC" data/judge_outputs
 copy_gz "$MAIN_IN_SRC"  data/judge_inputs
@@ -89,5 +88,5 @@ for top in data/results data/robustness_judge_outputs data/judge_inputs data/jud
 done
 
 echo
-echo "DONE. Repo size on disk: $(du -sh --exclude=.git . | cut -f1)"
+echo "DONE. Data size: $(du -sh data | cut -f1)"
 echo "Open https://github.com/estebangatein/llm-judge-african-langs to check the data/ folder."
