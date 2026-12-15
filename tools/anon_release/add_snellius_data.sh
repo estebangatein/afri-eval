@@ -49,7 +49,7 @@ fi
 cd "$WORK"
 git config user.name  "Anonymous"
 git config user.email "anonymous@example.com"
-git pull --ff-only
+git pull --no-rebase --no-edit
 
 # ---------- 2. copy + gzip ----------
 copy_gz() {   # $1 = source dir, $2 = destination dir inside the repo
@@ -86,7 +86,7 @@ for top in data/results data/robustness_judge_outputs data/judge_inputs data/jud
         if ! git diff --cached --quiet; then
             git commit -q -m "Add $(echo "$d" | sed 's:/*$::')"
             echo "pushing $d ($(du -sh "$d" | cut -f1))"
-            git push -q origin main
+            git pull -q --no-rebase --no-edit origin main && git push -q origin main
         fi
     done
 done
