@@ -13,11 +13,11 @@ set -euo pipefail
 # ---------- where the data lives on the cluster (edit if needed) ----------
 # Each line tries several places and keeps the first that exists.
 pick() { for d in "$@"; do [ -d "$d" ] && { echo "$d"; return; }; done; echo "$1"; }
-MAIN_OUT_SRC=$(pick "$HOME/judge_outputs" "$HOME/snellius_pipeline/judge_outputs" "$HOME/results/judge_outputs" "/scratch-shared/$USER/judge_outputs")   # main study verdicts
-MAIN_IN_SRC=$(pick "$HOME/judge_inputs" "$HOME/snellius_pipeline/judge_inputs" "/scratch-shared/$USER/judge_inputs")      # prompts sent to judges (optional)
-RESULTS_SRC=$(pick "$HOME/results" "$HOME/snellius_pipeline/results" "/scratch-shared/$USER/results")                     # metrics_*.json, master_summary.csv
-ROB_OUT_SRC=$(pick "$HOME/robustness_results/judge_outputs" "$HOME/claude_robustness/judge_outputs")                         # robustness verdicts
-# To force a folder, replace a line with e.g.  MAIN_OUT_SRC="/home/you/some/folder"
+MAIN_OUT_SRC="${MAIN_OUT_SRC:-$(pick "$HOME/judge_outputs" "$HOME/snellius_pipeline/judge_outputs" "$HOME/results/judge_outputs" "/scratch-shared/$USER/judge_outputs")}"   # main study verdicts
+MAIN_IN_SRC="${MAIN_IN_SRC:-$(pick "$HOME/judge_inputs" "$HOME/snellius_pipeline/judge_inputs" "/scratch-shared/$USER/judge_inputs")}"      # prompts sent to judges (optional)
+RESULTS_SRC="${RESULTS_SRC:-$(pick "$HOME/results" "$HOME/snellius_pipeline/results" "/scratch-shared/$USER/results")}"                     # metrics_*.json, master_summary.csv
+ROB_OUT_SRC="${ROB_OUT_SRC:-$(pick "$HOME/robustness_results/judge_outputs" "$HOME/claude_robustness/judge_outputs")}"                         # robustness verdicts
+# To force a folder, run e.g.  MAIN_OUT_SRC=/path/to/judge_outputs bash add_snellius_data.sh
 # ---------------------------------------------------------------------------
 
 REPO_URL="${REPO_URL:-https://github.com/estebangatein/llm-judge-african-langs.git}"
